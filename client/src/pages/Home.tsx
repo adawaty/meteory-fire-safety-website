@@ -76,7 +76,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-secondary via-secondary/95 to-primary/20 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/images/meteory-hero-firefighters.webp')] bg-cover bg-center opacity-20"></div>
+        <div className="absolute inset-0 bg-[url('/images/meteory-full-product-line.webp')] bg-cover bg-center opacity-15"></div>
         <div className="relative container py-24 md:py-32">
           <div className="max-w-3xl">
             <Badge className="mb-6 bg-primary/20 text-white border-white/30">
