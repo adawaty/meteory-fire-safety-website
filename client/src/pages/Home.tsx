@@ -90,34 +90,36 @@ export default function Home() {
         </video>
         {/* Fallback background image */}
         <div className="absolute inset-0 bg-[url('/images/meteory-full-product-line.webp')] bg-cover bg-center opacity-15 [video~&]:hidden"></div>
-        {/* Dark overlay for better text readability */}
-        <div className="absolute inset-0 bg-gradient-to-r from-secondary/80 via-secondary/60 to-transparent"></div>
+        {/* Strong dark overlay for excellent text readability */}
+        <div className="absolute inset-0 bg-black/70"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/60"></div>
         <div className="relative container py-24 md:py-32">
           <div className="max-w-3xl">
-            <Badge className="mb-6 bg-primary/20 text-white border-white/30">
-              Over 45 Years of Excellence
+            <Badge className="mb-6 bg-primary text-white border-0 px-4 py-2 text-sm font-bold shadow-lg">
+              ✓ ISO 9001 Certified | 45+ Years Excellence | Egyptian Quality Mark
             </Badge>
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-              Lifetime Protection from Fire
+            <h1 className="text-5xl md:text-7xl font-extrabold mb-6 leading-tight text-white drop-shadow-2xl">
+              Egypt's #1 Fire Safety Solutions Provider
             </h1>
-            <p className="text-xl md:text-2xl mb-8 text-white/90">
-              Meteory promotes safety & security to protect life and property across major
-              industries including residential, commercial facilities, energy sectors, aviation,
-              healthcare, education, government and hospitality.
+            <p className="text-2xl md:text-3xl mb-4 text-white font-semibold drop-shadow-lg">
+              Protect Your Business, Save Lives, Ensure Compliance
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
-                <Link href="/products">
-                  Explore Products <ArrowRight className="ml-2 h-5 w-5" />
+            <p className="text-lg md:text-xl mb-8 text-white/95 leading-relaxed">
+              Trusted by 1000+ Egyptian businesses including hospitals, airports, hotels, and government facilities. Complete fire protection systems, certified equipment, and expert installation.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 mb-8">
+              <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold text-lg px-8 py-6 shadow-2xl hover:shadow-primary/50 transition-all">
+                <Link href="/contact">
+                  Get Free Quote Now <ArrowRight className="ml-2 h-6 w-6" />
                 </Link>
               </Button>
               <Button
                 asChild
                 size="lg"
                 variant="outline"
-                className="bg-white/10 border-white/30 text-white hover:bg-white/20"
+                className="bg-white text-gray-900 border-0 hover:bg-white/90 font-bold text-lg px-8 py-6 shadow-xl transition-all"
               >
-                <Link href="/contact">Get a Quote</Link>
+                <a href="tel:+20222905050">📞 Call Now: +20 2 22905050</a>
               </Button>
             </div>
           </div>
