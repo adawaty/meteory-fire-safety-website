@@ -32,7 +32,7 @@ export default function Industries() {
         "Operating room fire safety",
         "Emergency evacuation systems",
       ],
-      image: "/images/fSGCWbaqvEFv.jpg",
+      image: "/images/meteory-product-showcase.webp",
     },
     {
       name: "Aviation",
@@ -45,7 +45,7 @@ export default function Industries() {
         "Airport terminal protection",
         "Aviation-grade fire extinguishers",
       ],
-      image: "/images/1qnVIeielmAp.jpg",
+      image: "/images/meteory-fire-extinguisher-red.webp",
     },
     {
       name: "Hospitality",
@@ -58,7 +58,7 @@ export default function Industries() {
         "Emergency lighting and signage",
         "Sprinkler systems",
       ],
-      image: "/images/ra3wFYg0waVe.jpg",
+      image: "/images/meteory-showroom.webp",
     },
     {
       name: "Power Generation",
@@ -71,7 +71,7 @@ export default function Industries() {
         "Cable tray fire barriers",
         "Generator fire safety systems",
       ],
-      image: "/images/mdl65bhYCGgT.webp",
+      image: "/images/meteory-store-display.webp",
     },
     {
       name: "Oil & Gas",
@@ -84,7 +84,7 @@ export default function Industries() {
         "Explosion suppression",
         "Offshore platform fire safety",
       ],
-      image: "/images/mG2erWdIzpyV.png",
+      image: "/images/meteory-mobile-unit.webp",
     },
     {
       name: "Construction Sites",
@@ -97,7 +97,7 @@ export default function Industries() {
         "Fire watch services",
         "Hot work permits and monitoring",
       ],
-      image: "/images/rsGt6huVcMdb.jpg",
+      image: "/images/meteory-wheeled-extinguisher.webp",
     },
     {
       name: "Telecommunication & Data Centers",
@@ -110,7 +110,7 @@ export default function Industries() {
         "Server room fire protection",
         "Cable management fire safety",
       ],
-      image: "/images/fSGCWbaqvEFv.jpg",
+      image: "/images/meteory-product-showcase.webp",
     },
     {
       name: "Cultural & Historical Properties",
@@ -123,7 +123,7 @@ export default function Industries() {
         "Minimal-damage suppression",
         "Heritage-sensitive installations",
       ],
-      image: "/images/1qnVIeielmAp.jpg",
+      image: "/images/meteory-fire-extinguisher-red.webp",
     },
     {
       name: "Education",
@@ -136,7 +136,7 @@ export default function Industries() {
         "Dormitory fire safety",
         "Fire safety training programs",
       ],
-      image: "/images/ra3wFYg0waVe.jpg",
+      image: "/images/meteory-showroom.webp",
     },
     {
       name: "Transportation",
@@ -149,7 +149,7 @@ export default function Industries() {
         "Vehicle fire suppression",
         "Transit station fire safety",
       ],
-      image: "/images/mdl65bhYCGgT.webp",
+      image: "/images/meteory-store-display.webp",
     },
     {
       name: "Government",
@@ -162,7 +162,7 @@ export default function Industries() {
         "Government facility compliance",
         "Critical infrastructure protection",
       ],
-      image: "/images/mG2erWdIzpyV.png",
+      image: "/images/meteory-mobile-unit.webp",
     },
   ];
 

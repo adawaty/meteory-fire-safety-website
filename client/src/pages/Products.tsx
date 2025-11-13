@@ -14,7 +14,7 @@ export default function Products() {
       icon: Shield,
       description:
         "Meteory fire extinguishers are certified and rigorously tested to provide the required protection for your property in any emergency.",
-      image: "/images/rsGt6huVcMdb.jpg",
+      image: "/images/meteory-fire-extinguisher-red.webp",
       types: [
         "CO₂ Fire Extinguishers",
         "Dry Powder Fire Extinguishers",
@@ -38,7 +38,7 @@ export default function Products() {
       icon: Box,
       description:
         "METEORY Fire cabinets are built to be durable, sturdy, and blend in aesthetically. They are all ISO mark approved.",
-      image: "/images/ra3wFYg0waVe.jpg",
+      image: "/images/meteory-showroom.webp",
       types: [
         "Single Door Fire Cabinets",
         "Double Door Fire Cabinets",
@@ -62,7 +62,7 @@ export default function Products() {
       icon: Flame,
       description:
         "Advanced fire suppression systems designed for industrial and commercial applications.",
-      image: "/images/mdl65bhYCGgT.webp",
+      image: "/images/meteory-store-display.webp",
       types: [
         "Automatic Sprinkler Systems",
         "Gaseous Suppression Systems",
@@ -86,7 +86,7 @@ export default function Products() {
       icon: Bell,
       description:
         "Comprehensive fire alarm, mass notification, and evacuation systems for early detection and safe evacuation.",
-      image: "/images/fSGCWbaqvEFv.jpg",
+      image: "/images/meteory-product-showcase.webp",
       types: [
         "Addressable Fire Alarm Panels",
         "Smoke Detectors",
@@ -110,7 +110,7 @@ export default function Products() {
       icon: Wrench,
       description:
         "Mobile fire-fighting solutions for remote locations, construction sites, and industrial facilities.",
-      image: "/images/mG2erWdIzpyV.png",
+      image: "/images/meteory-mobile-unit.webp",
       types: [
         "Trailer-Mounted Fire Pumps",
         "Skid-Mounted Fire Systems",
@@ -134,7 +134,7 @@ export default function Products() {
       icon: Shield,
       description:
         "Professional firefighting and rescue equipment for first responders and safety teams.",
-      image: "/images/1qnVIeielmAp.jpg",
+      image: "/images/meteory-wheeled-extinguisher.webp",
       types: [
         "Fire Hoses and Nozzles",
         "Fire Blankets",

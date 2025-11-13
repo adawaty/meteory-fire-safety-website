@@ -30,21 +30,21 @@ export default function Home() {
       title: "Fire Extinguishers",
       description:
         "Certified fire extinguishers including CO₂, Dry Powder, Water, Foam, Clean Agent and Wet Chemical types.",
-      image: "/images/rsGt6huVcMdb.jpg",
+      image: "/images/meteory-product-showcase.webp",
       link: "/products#extinguishers",
     },
     {
       title: "Fire Cabinets",
       description:
         "Durable, ISO-approved fire cabinets with aesthetic design and chrome-plated handles.",
-      image: "/images/ra3wFYg0waVe.jpg",
+      image: "/images/meteory-showroom.webp",
       link: "/products#cabinets",
     },
     {
       title: "Suppression Systems",
       description:
         "Advanced fire suppression systems for industrial and commercial applications.",
-      image: "/images/mdl65bhYCGgT.webp",
+      image: "/images/meteory-store-display.webp",
       link: "/products#systems",
     },
   ];
@@ -76,7 +76,7 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-secondary via-secondary/95 to-primary/20 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/images/1qnVIeielmAp.jpg')] bg-cover bg-center opacity-20"></div>
+        <div className="absolute inset-0 bg-[url('/images/meteory-hero-firefighters.webp')] bg-cover bg-center opacity-20"></div>
         <div className="relative container py-24 md:py-32">
           <div className="max-w-3xl">
             <Badge className="mb-6 bg-primary/20 text-white border-white/30">
