@@ -76,7 +76,22 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-secondary via-secondary/95 to-primary/20 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/images/meteory-full-product-line.webp')] bg-cover bg-center opacity-15"></div>
+        {/* Video Background */}
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover opacity-20"
+          poster="/images/meteory-full-product-line.webp"
+        >
+          <source src="https://cdn.pixabay.com/video/2024/01/15/197305-905738050_large.mp4" type="video/mp4" />
+          {/* Fallback for browsers that don't support video */}
+        </video>
+        {/* Fallback background image */}
+        <div className="absolute inset-0 bg-[url('/images/meteory-full-product-line.webp')] bg-cover bg-center opacity-15 [video~&]:hidden"></div>
+        {/* Dark overlay for better text readability */}
+        <div className="absolute inset-0 bg-gradient-to-r from-secondary/80 via-secondary/60 to-transparent"></div>
         <div className="relative container py-24 md:py-32">
           <div className="max-w-3xl">
             <Badge className="mb-6 bg-primary/20 text-white border-white/30">
