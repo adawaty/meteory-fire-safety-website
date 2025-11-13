@@ -30,21 +30,21 @@ export default function Home() {
       title: "Fire Extinguishers",
       description:
         "Certified fire extinguishers including CO₂, Dry Powder, Water, Foam, Clean Agent and Wet Chemical types.",
-      image: "/images/meteory-product-showcase.webp",
+      image: "/images/meteory-full-product-line.webp",
       link: "/products#extinguishers",
     },
     {
       title: "Fire Cabinets",
       description:
         "Durable, ISO-approved fire cabinets with aesthetic design and chrome-plated handles.",
-      image: "/images/meteory-showroom.webp",
+      image: "/images/fire-hose-cabinet.jpg",
       link: "/products#cabinets",
     },
     {
       title: "Suppression Systems",
       description:
         "Advanced fire suppression systems for industrial and commercial applications.",
-      image: "/images/meteory-store-display.webp",
+      image: "/images/meteory-suppression-system.jpg",
       link: "/products#systems",
     },
   ];

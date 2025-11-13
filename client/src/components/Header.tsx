@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "wouter";
-import { Menu, X, Phone, Mail } from "lucide-react";
+import { Menu, X, Phone, Mail, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { APP_LOGO, APP_TITLE } from "@/const";
 
@@ -16,90 +16,117 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80 border-b border-border">
-      {/* Top bar with contact info */}
-      <div className="bg-secondary text-secondary-foreground">
-        <div className="container flex items-center justify-between py-2 text-sm">
-          <div className="flex items-center gap-4">
-            <a href="tel:+20222905050" className="flex items-center gap-2 hover:text-primary transition-colors">
+    <header className="sticky top-0 z-50 w-full bg-white shadow-md">
+      {/* Top bar with contact info - Professional dark background */}
+      <div className="bg-gradient-to-r from-gray-900 to-gray-800 text-white">
+        <div className="container flex items-center justify-between py-2.5 text-sm">
+          <div className="flex items-center gap-6">
+            <a 
+              href="tel:+20222905050" 
+              className="flex items-center gap-2 hover:text-primary transition-colors font-medium"
+            >
               <Phone className="h-4 w-4" />
               <span className="hidden sm:inline">+20 2 22905050</span>
             </a>
-            <a href="mailto:info@meteory-eg.com" className="flex items-center gap-2 hover:text-primary transition-colors">
+            <a 
+              href="mailto:info@meteory-eg.com" 
+              className="flex items-center gap-2 hover:text-primary transition-colors font-medium"
+            >
               <Mail className="h-4 w-4" />
-              <span className="hidden sm:inline">info@meteory-eg.com</span>
+              <span className="hidden md:inline">info@meteory-eg.com</span>
             </a>
           </div>
-          <div className="text-xs hidden md:block">
-            Over 45 Years of Fire Safety Excellence
+          <div className="flex items-center gap-2 text-xs font-semibold">
+            <ShieldCheck className="h-4 w-4 text-primary" />
+            <span className="hidden md:inline">ISO 9001 Certified | 45+ Years Excellence</span>
+            <span className="md:hidden">ISO Certified</span>
           </div>
         </div>
       </div>
 
-      {/* Main navigation */}
+      {/* Main navigation - Clean white background */}
       <div className="container">
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-20 items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
-            <img src={APP_LOGO} alt={APP_TITLE} className="h-10 w-auto" />
-            <span className="font-bold text-xl text-foreground hidden sm:inline">
-              {APP_TITLE}
-            </span>
+          <Link href="/" className="flex items-center space-x-3 hover:opacity-90 transition-opacity">
+            <img src={APP_LOGO} alt={APP_TITLE} className="h-12 w-auto" />
+            <div className="flex flex-col">
+              <span className="font-bold text-2xl text-gray-900 leading-tight hidden sm:inline">
+                {APP_TITLE}
+              </span>
+              <span className="text-xs text-gray-600 font-medium hidden lg:inline">
+                Fire Safety Solutions
+              </span>
+            </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-6">
+          <nav className="hidden md:flex items-center space-x-1">
             {navigation.map((item) => (
-              <Link
-                key={item.name}
-                href={item.href}
-                className="text-sm font-medium text-foreground hover:text-primary transition-colors"
-              >
-                {item.name}
+              <Link key={item.name} href={item.href}>
+                <a className="px-4 py-2 text-gray-700 hover:text-primary hover:bg-gray-50 rounded-md transition-all font-medium text-sm">
+                  {item.name}
+                </a>
               </Link>
             ))}
-            <Button asChild size="sm" className="ml-4">
-              <Link href="/contact">Get a Quote</Link>
-            </Button>
           </nav>
+
+          {/* CTA Button - Desktop */}
+          <div className="hidden md:flex items-center gap-3">
+            <Button 
+              asChild 
+              size="lg" 
+              className="bg-primary hover:bg-primary/90 text-white font-semibold shadow-lg hover:shadow-xl transition-all"
+            >
+              <Link href="/contact">
+                Get Free Quote
+              </Link>
+            </Button>
+          </div>
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            className="md:hidden p-2 rounded-md hover:bg-gray-100 transition-colors"
             aria-label="Toggle menu"
           >
             {isMenuOpen ? (
-              <X className="h-6 w-6" />
+              <X className="h-6 w-6 text-gray-900" />
             ) : (
-              <Menu className="h-6 w-6" />
+              <Menu className="h-6 w-6 text-gray-900" />
             )}
           </button>
         </div>
+      </div>
 
-        {/* Mobile Navigation */}
-        {isMenuOpen && (
-          <div className="md:hidden py-4 border-t">
-            <nav className="flex flex-col space-y-4">
-              {navigation.map((item) => (
-                <Link
-                  key={item.name}
-                  href={item.href}
-                  className="text-sm font-medium text-foreground hover:text-primary transition-colors"
+      {/* Mobile Navigation */}
+      {isMenuOpen && (
+        <div className="md:hidden border-t border-gray-200 bg-white shadow-lg">
+          <nav className="container py-4 flex flex-col space-y-2">
+            {navigation.map((item) => (
+              <Link key={item.name} href={item.href}>
+                <a
+                  className="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary rounded-md transition-colors font-medium"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}
-                </Link>
-              ))}
-              <Button asChild size="sm" className="w-full">
-                <Link href="/contact" onClick={() => setIsMenuOpen(false)}>
-                  Get a Quote
+                </a>
+              </Link>
+            ))}
+            <div className="pt-4 px-4">
+              <Button 
+                asChild 
+                size="lg" 
+                className="w-full bg-primary hover:bg-primary/90 text-white font-semibold"
+              >
+                <Link href="/contact">
+                  Get Free Quote
                 </Link>
               </Button>
-            </nav>
-          </div>
-        )}
-      </div>
+            </div>
+          </nav>
+        </div>
+      )}
     </header>
   );
 }
