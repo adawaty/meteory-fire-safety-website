@@ -6,11 +6,11 @@ import { Award, Factory, Globe, Users, Target, Eye } from "lucide-react";
 
 export default function About() {
   const milestones = [
-    { year: "1979", event: "Company Founded" },
-    { year: "2001", event: "Flagship Laboratory Opened" },
-    { year: "2010", event: "ISO 9001 Certification Achieved" },
-    { year: "2015", event: "International Expansion to UAE & Spain" },
-    { year: "2024", event: "Serving 10+ Countries Globally" },
+    { year: "1970s", event: "Company Roots Established" },
+    { year: "1980", event: "Became Specialized Distributor/Importer from Italy & Germany" },
+    { year: "1986", event: "Built Factory with State-of-the-Art Assembly Lines" },
+    { year: "2000s", event: "Flagship Laboratory Launched - ISO 9001 Certified" },
+    { year: "Today", event: "Top 3 in Market - Regional Integrated Solutions Provider" },
   ];
 
   const partners = [
@@ -51,21 +51,13 @@ export default function About() {
             <div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">Who We Are</h2>
               <p className="text-lg text-muted-foreground mb-4">
-                Meteory is a leading manufacturer of firefighting products and a provider of
-                integrated solutions. For over 45 years, Meteory has been manufacturing and selling
-                fire extinguishers. We built a factory with cutting-edge assembly lines to make and
-                sell fire extinguishers to meet the growing demand in the Egyptian and African
-                markets.
+                Meteory is an Egyptian-based manufacturer of firefighting products and an integrated solutions provider. With roots going back to the 1970s, the company became a specialized distributor and importer of products from Italy and Germany in 1980. By 1986, Meteory built its factory with state-of-the-art assembly lines to manufacture and market fire extinguishers to cover the increasing demand in the Egyptian market.
               </p>
               <p className="text-lg text-muted-foreground mb-4">
-                Meteory acquired technology and international experience prior to the opening of its
-                flagship laboratory in 2001. To improve and create new products, the lab
-                collaborates with leading European laboratories.
+                Through continuous improvement, Meteory acquired technology and international experience and launched its flagship laboratory with focus on the stringiest quality measures. This led to Meteory becoming ISO 9001 certified with ongoing efforts to meet and exceed more international quality standards and certificates.
               </p>
               <p className="text-lg text-muted-foreground">
-                Meteory is now ISO 9001 certified and meets the highest Egyptian standards, with
-                ongoing efforts to meet and exceed additional international quality standards and
-                certificates.
+                The company became one of the top 3 in the market. A new goal was set with adding new products and solutions to become a regional integrated firefighting solutions provider. Meteory's lineup now covers FOAM, AEROSOL, WATER SPRAY, SPRINKLER, CO2, FM 200 and all types of fire cabinets.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-4">
@@ -111,10 +103,7 @@ export default function About() {
                 <Target className="h-12 w-12 text-primary mb-4" />
                 <h3 className="text-2xl font-bold mb-4">Our Mission</h3>
                 <p className="text-muted-foreground">
-                  To provide high-quality fire safety products and integrated solutions that protect
-                  lives and property. We aim to be the first choice for fire fighting solutions by
-                  delivering innovative, reliable, and certified products backed by exceptional
-                  customer service.
+                  "Continuous improvement with total solution convergence for your peace of mind."
                 </p>
               </CardContent>
             </Card>
@@ -123,10 +112,7 @@ export default function About() {
                 <Eye className="h-12 w-12 text-primary mb-4" />
                 <h3 className="text-2xl font-bold mb-4">Our Vision</h3>
                 <p className="text-muted-foreground">
-                  To elevate Egyptian industry on a global scale, positioning it as a symbol of
-                  quality and reliability. We strive to be recognized as the unrivaled leader in
-                  fire safety with a growing global network, while remaining environmentally
-                  responsible and giving back to our communities.
+                  "We work hard every day to make you safe. To create a better and safer tomorrow."
                 </p>
               </CardContent>
             </Card>
