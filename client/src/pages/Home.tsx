@@ -30,22 +30,22 @@ export default function Home() {
       title: "Fire Extinguishers",
       description:
         "Certified fire extinguishers including CO₂, Dry Powder, Water, Foam, Clean Agent and Wet Chemical types.",
-      image: "/images/meteory-full-product-line.webp",
-      link: "/products#extinguishers",
+      image: "/images/company/2.jpg",
+      link: "/products#dry-powder-stored",
     },
     {
       title: "Fire Cabinets",
       description:
         "Durable, ISO-approved fire cabinets with aesthetic design and chrome-plated handles.",
-      image: "/images/fire-hose-cabinet.jpg",
+      image: "/images/products/Cabinets/Meteory Double Fire Cabinet.png",
       link: "/products#cabinets",
     },
     {
       title: "Suppression Systems",
       description:
         "Advanced fire suppression systems for industrial and commercial applications.",
-      image: "/images/meteory-suppression-system.jpg",
-      link: "/products#systems",
+      image: "/images/products/Dry Powder  Automatic/Dry Powder  Automatic.png",
+      link: "/products#automatic-dry-powder",
     },
   ];
 
@@ -77,7 +77,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-secondary via-secondary/95 to-primary/20 text-white overflow-hidden">
         {/* Hero Background - Authentic Meteory Product Wall */}
-        <div className="absolute inset-0 bg-[url('/images/meteory-product-wall.jpg')] bg-cover bg-center"></div>
+        <div className="absolute inset-0 bg-[url('/images/company/25.jpg')] bg-cover bg-center"></div>
         {/* Strong dark overlay for excellent text readability */}
         <div className="absolute inset-0 bg-black/70"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/60"></div>
@@ -176,6 +176,161 @@ export default function Home() {
                 </CardContent>
               </Card>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3D Product Showcase Section */}
+      <section className="py-16 md:py-24 bg-gradient-to-br from-gray-50 to-white">
+        <div className="container">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <Badge className="mb-4 bg-primary/10 text-primary border-primary/20">Our Products</Badge>
+            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+              Meteory Product Excellence
+            </h2>
+            <p className="text-xl text-muted-foreground">
+              ISO 9001 certified fire safety equipment manufactured to the highest Egyptian and international standards
+            </p>
+          </div>
+
+          {/* 3D Product Grid */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            {/* Dry Powder Extinguishers */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="aspect-square bg-gradient-to-br from-red-50 to-white p-8 flex items-center justify-center overflow-hidden">
+                <img
+                  src="/images/products/Dry Powder Stored Pressure/Dry Powder Stored Pressure.png"
+                  alt="Dry Powder Fire Extinguisher"
+                  className="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <h3 className="font-bold text-lg mb-2">Dry Powder</h3>
+                <p className="text-sm text-muted-foreground mb-3">1-12 KG | Class ABC</p>
+                <Badge variant="outline" className="text-xs">ISO 9001</Badge>
+              </CardContent>
+            </Card>
+
+            {/* CO2 Extinguishers */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="aspect-square bg-gradient-to-br from-blue-50 to-white p-8 flex items-center justify-center overflow-hidden">
+                <img
+                  src="/images/products/Co2/Co2.png"
+                  alt="CO2 Fire Extinguisher"
+                  className="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <h3 className="font-bold text-lg mb-2">CO2</h3>
+                <p className="text-sm text-muted-foreground mb-3">2-50 KG | Class BC</p>
+                <Badge variant="outline" className="text-xs">ISO 9001</Badge>
+              </CardContent>
+            </Card>
+
+            {/* Foam Extinguishers */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="aspect-square bg-gradient-to-br from-amber-50 to-white p-8 flex items-center justify-center overflow-hidden">
+                <img
+                  src="/images/products/Foam/Foam.png"
+                  alt="Foam Fire Extinguisher"
+                  className="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <h3 className="font-bold text-lg mb-2">Foam</h3>
+                <p className="text-sm text-muted-foreground mb-3">9-100 L | Class AB</p>
+                <Badge variant="outline" className="text-xs">ISO 9001</Badge>
+              </CardContent>
+            </Card>
+
+            {/* Fire Cabinets */}
+            <Card className="group hover:shadow-2xl transition-all duration-500 hover:-translate-y-2">
+              <div className="aspect-square bg-gradient-to-br from-gray-50 to-white p-8 flex items-center justify-center overflow-hidden">
+                <img
+                  src="/images/products/Cabinets/Meteory Double Fire Cabinet.png"
+                  alt="Fire Cabinet"
+                  className="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-500"
+                />
+              </div>
+              <CardContent className="p-6 text-center">
+                <h3 className="font-bold text-lg mb-2">Fire Cabinets</h3>
+                <p className="text-sm text-muted-foreground mb-3">All Sizes | All Classes</p>
+                <Badge variant="outline" className="text-xs">ISO 9001</Badge>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Large Product Display */}
+          <div className="grid md:grid-cols-2 gap-8 mb-12">
+            <Card className="overflow-hidden">
+              <div className="aspect-video bg-gradient-to-br from-gray-100 to-white p-8 flex items-center justify-center">
+                <img
+                  src="/images/company/2.jpg"
+                  alt="Meteory Product Line"
+                  className="w-full h-full object-cover rounded-lg"
+                />
+              </div>
+              <CardContent className="p-6">
+                <h3 className="text-2xl font-bold mb-3">Complete Product Range</h3>
+                <p className="text-muted-foreground mb-4">
+                  From portable extinguishers to complete suppression systems, Meteory offers comprehensive fire safety solutions for every application.
+                </p>
+                <Button asChild className="w-full">
+                  <Link href="/products">View All Products</Link>
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="overflow-hidden">
+              <div className="aspect-video bg-gradient-to-br from-gray-100 to-white p-8 flex items-center justify-center">
+                <img
+                  src="/images/company/15.jpg"
+                  alt="Meteory Manufacturing"
+                  className="w-full h-full object-cover rounded-lg"
+                />
+              </div>
+              <CardContent className="p-6">
+                <h3 className="text-2xl font-bold mb-3">Egyptian Manufacturing Excellence</h3>
+                <p className="text-muted-foreground mb-4">
+                  State-of-the-art manufacturing facility established in 1986, producing world-class fire safety equipment for Egypt and Africa.
+                </p>
+                <Button asChild variant="outline" className="w-full">
+                  <Link href="/about">Learn About Us</Link>
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Product Gallery */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="aspect-square bg-gradient-to-br from-gray-100 to-white rounded-lg overflow-hidden p-4 flex items-center justify-center hover:shadow-lg transition-shadow">
+              <img
+                src="/images/products/Dry Powder Trolley External Cartidge/Dry Powder Trolley External Cartidge.png"
+                alt="Wheeled Unit"
+                className="max-w-full max-h-full object-contain"
+              />
+            </div>
+            <div className="aspect-square bg-gradient-to-br from-gray-100 to-white rounded-lg overflow-hidden p-4 flex items-center justify-center hover:shadow-lg transition-shadow">
+              <img
+                src="/images/products/Dry Powder  Automatic/Dry Powder  Automatic.png"
+                alt="Automatic System"
+                className="max-w-full max-h-full object-contain"
+              />
+            </div>
+            <div className="aspect-square bg-gradient-to-br from-gray-100 to-white rounded-lg overflow-hidden p-4 flex items-center justify-center hover:shadow-lg transition-shadow">
+              <img
+                src="/images/products/Co2 Fire Sense/Co2 Fire Sense -1.png"
+                alt="Fire Sense"
+                className="max-w-full max-h-full object-contain"
+              />
+            </div>
+            <div className="aspect-square bg-gradient-to-br from-gray-100 to-white rounded-lg overflow-hidden p-4 flex items-center justify-center hover:shadow-lg transition-shadow">
+              <img
+                src="/images/products/Dry Powder External Cartrige/Dry Powder External Cartrige.png"
+                alt="External Cartridge"
+                className="max-w-full max-h-full object-contain"
+              />
+            </div>
           </div>
         </div>
       </section>
