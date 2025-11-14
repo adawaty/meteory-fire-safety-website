@@ -76,20 +76,8 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-secondary via-secondary/95 to-primary/20 text-white overflow-hidden">
-        {/* Video Background */}
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute inset-0 w-full h-full object-cover opacity-20"
-          poster="/images/meteory-full-product-line.webp"
-        >
-          <source src="https://cdn.pixabay.com/video/2024/01/15/197305-905738050_large.mp4" type="video/mp4" />
-          {/* Fallback for browsers that don't support video */}
-        </video>
-        {/* Fallback background image */}
-        <div className="absolute inset-0 bg-[url('/images/meteory-full-product-line.webp')] bg-cover bg-center opacity-15 [video~&]:hidden"></div>
+        {/* Hero Background - Authentic Meteory Product Wall */}
+        <div className="absolute inset-0 bg-[url('/images/meteory-product-wall.jpg')] bg-cover bg-center"></div>
         {/* Strong dark overlay for excellent text readability */}
         <div className="absolute inset-0 bg-black/70"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/60"></div>
@@ -151,7 +139,7 @@ export default function Home() {
       {/* Welcome Section */}
       <section className="py-16 md:py-24">
         <div className="container">
-          <div className="text-center max-w-3xl mx-auto mb-12">
+          <div className="text-center max-w-3xl mx-auto mb-12 opacity-0 animate-fadeInUp" style={{ animationDelay: '0.2s', animationFillMode: 'forwards' }}>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-primary">
               Welcome to Meteory!
             </h2>
@@ -162,7 +150,14 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {products.map((product, index) => (
-              <Card key={index} className="overflow-hidden hover:shadow-xl transition-shadow">
+              <Card 
+                key={index} 
+                className="overflow-hidden hover:shadow-xl transition-all duration-500 opacity-0 animate-fadeInUp hover:scale-105"
+                style={{ 
+                  animationDelay: `${0.4 + index * 0.2}s`, 
+                  animationFillMode: 'forwards' 
+                }}
+              >
                 <div className="aspect-video overflow-hidden">
                   <img
                     src={product.image}

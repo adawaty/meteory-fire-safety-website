@@ -4,6 +4,7 @@ import NotFound from "@/pages/NotFound";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import Preloader from "./components/Preloader";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";
@@ -28,6 +29,7 @@ function Router() {
 function App() {
   return (
     <ErrorBoundary>
+      <Preloader />
       <ThemeProvider defaultTheme="light">
         <TooltipProvider>
           <Toaster />
