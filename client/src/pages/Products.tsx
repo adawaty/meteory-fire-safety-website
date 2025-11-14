@@ -4,130 +4,135 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { CheckCircle, FileText } from "lucide-react";
+import { CheckCircle, FileText, Phone } from "lucide-react";
 import { Link } from "wouter";
 
 export default function Products() {
   const productCategories = [
     {
-      id: "dry-powder-stored",
-      name: "Dry Powder Stored Pressure",
-      description: "Suitable for protecting warehouses, residential buildings, and vehicles",
+      id: "dry-powder",
+      name: "Dry Powder Fire Extinguishers",
+      description: "Multi-purpose dry powder extinguishers suitable for Class A, B, and C fires. Ideal for warehouses, residential buildings, and vehicles.",
       capacities: "1, 2, 3, 6, 9, 12 KG",
-      standard: "Egyptian standard specifications No: 8442/2021",
-      certification: "ISO 9001 certified",
+      standard: "Egyptian Standard Specifications No: 8442/2021",
+      certification: "ISO 9001:2015 Certified",
       fireClass: "ABC",
       images: [
-        "/images/products/Dry Powder Stored Pressure/Dry Powder Stored Pressure.png",
-        "/images/products/Dry Powder Stored Pressure/Dry Powder Stored Pressure-1.png",
-        "/images/products/Dry Powder Stored Pressure/Dry Powder Stored Pressure-2.png",
+        "/images/showcase/106688.png",
+        "/images/showcase/106687.png",
+        "/images/showcase/106685.png",
+      ],
+      features: [
+        "Stored pressure technology",
+        "Corrosion-resistant cylinder",
+        "Easy-to-read pressure gauge",
+        "Wall bracket included",
+        "5-year warranty",
       ],
     },
     {
       id: "co2",
       name: "CO2 Fire Extinguishers",
-      description: "Effective in fighting flammable liquids and electric fires",
+      description: "Clean agent CO2 extinguishers effective for electrical fires and flammable liquids. Leaves no residue.",
       capacities: "2, 3, 6, 10, 20, 30, 50 KG",
-      standard: "Egyptian standard specifications No. 734/2015 (2,6,9 Kg) & No. 2007/6115 (10,20,30,45 Kg)",
-      certification: "ISO 9001 certified",
+      standard: "Egyptian Standard Specifications No. 734/2015 & No. 2007/6115",
+      certification: "ISO 9001:2015 Certified",
       fireClass: "BC",
       images: [
-        "/images/products/Co2/Co2.png",
-        "/images/products/Co2/Co2 -1.png",
-        "/images/products/Co2/Co2 -2.png",
+        "/images/showcase/106684.png",
+        "/images/showcase/106682.png",
+        "/images/showcase/106681.png",
       ],
-    },
-    {
-      id: "automatic-dry-powder",
-      name: "Automatic Dry Powder",
-      description: "Automatic fire suppression system with stored pressure technology and multipurpose powder",
-      capacities: "6, 9, 12 KG",
-      standard: "Egyptian Standard Specification No 5680/2013",
-      certification: "ISO 9001 certified",
-      fireClass: "ABC",
-      images: [
-        "/images/products/Dry Powder  Automatic/Dry Powder  Automatic.png",
-      ],
-    },
-    {
-      id: "dry-powder-external",
-      name: "Dry Powder External Cartridge",
-      description: "Portable fire extinguishers with external cartridge system",
-      capacities: "6, 9, 12 KG",
-      standard: "Egyptian standard specifications No. 734/2013",
-      certification: "ISO 9001 certified",
-      fireClass: "ABC",
-      images: [
-        "/images/products/Dry Powder External Cartrige/Dry Powder External Cartrige.png",
-        "/images/products/Dry Powder External Cartrige/Dry Powder External Cartrige -1.png",
-      ],
-    },
-    {
-      id: "dry-powder-trolley",
-      name: "Dry Powder Trolley (Wheeled)",
-      description: "Heavy-duty wheeled fire extinguishers for large areas with external cartridge",
-      capacities: "30, 50, 75, 100 KG",
-      standard: "Egyptian standard specifications No: 1494 of 2007",
-      certification: "ISO 9001 certified",
-      fireClass: "ABC",
-      images: [
-        "/images/products/Dry Powder Trolley External Cartidge/Dry Powder Trolley External Cartidge.png",
-        "/images/products/Dry Powder Trolley External Cartidge/Dry Powder Trolley External Cartidge-1.png",
+      features: [
+        "Non-conductive agent",
+        "Suitable for electrical equipment",
+        "No residue after discharge",
+        "High-pressure steel cylinder",
+        "LPCB approved",
       ],
     },
     {
       id: "foam",
-      name: "Foam Fire Extinguishers",
-      description: "Effective in fighting flammable and combustible liquids and gases",
+      name: "Foam Fire Extinguishers (AFFF)",
+      description: "Aqueous Film Forming Foam extinguishers for flammable liquids and combustible materials.",
       capacities: "9, 30, 50, 75, 100 Liters",
-      standard: "Egyptian standard specifications No. 4105/2007 (9L) & No. 1686/2007 (30-50-75-100L)",
-      certification: "ISO 9001 certified",
+      standard: "Egyptian Standard Specifications No. 4105/2007 & No. 1686/2007",
+      certification: "ISO 9001:2015 Certified",
       fireClass: "AB",
       images: [
-        "/images/products/Foam/Foam.png",
-        "/images/products/Foam/Foam-1.png",
+        "/images/showcase/106680.png",
+        "/images/showcase/106678.png",
+        "/images/showcase/106677.png",
+      ],
+      features: [
+        "Film-forming technology",
+        "Prevents re-ignition",
+        "Environmentally friendly formula",
+        "Suitable for Class A & B fires",
+        "Biodegradable agent",
       ],
     },
     {
-      id: "fire-sense-co2",
-      name: "Fire Sense CO2 (Automatic)",
-      description: "Automatic CO2 fire suppression system",
-      capacities: "2, 3, 6, 10, 45 KG",
-      standard: "Egyptian specifications No. 735/2015 (2,3,6 Kg) & No. 6115/2007 (10,45 Kg)",
-      certification: "ISO 9001 certified",
-      fireClass: "BC",
+      id: "wheeled",
+      name: "Wheeled Fire Extinguishers",
+      description: "Heavy-duty mobile fire extinguishers on trolleys for large-scale fire protection in industrial facilities.",
+      capacities: "25, 30, 50, 75, 100 KG",
+      standard: "Egyptian Standard Specifications No: 1494/2007",
+      certification: "ISO 9001:2015 Certified",
+      fireClass: "ABC / BC",
       images: [
-        "/images/products/Co2 Fire Sense/Co2 Fire Sense -1.png",
-        "/images/products/Co2 Fire Sense/Co2 Fire Sense -2.png",
-        "/images/products/Co2 Fire Sense/Co2 Fire Sense -3.png",
+        "/images/showcase/106676.png",
+        "/images/showcase/106675.png",
+        "/images/showcase/106674.png",
       ],
-    },
-    {
-      id: "fire-sense-powder",
-      name: "Fire Sense Dry Powder (Automatic)",
-      description: "Automatic dry powder fire suppression system",
-      capacities: "6, 12 KG",
-      standard: "Egyptian specifications No. 735/2015 (2,3,6 Kg) & No. 6115/2007 (10,45 Kg)",
-      certification: "ISO 9001 certified",
-      fireClass: "ABC",
-      images: [
-        "/images/products/Dry Powder Fire Sense/Dry Powder Fire Sense -1.png",
-        "/images/products/Dry Powder Fire Sense/Dry Powder Fire Sense -2.png",
-        "/images/products/Dry Powder Fire Sense/Dry Powder Fire Sense -3.png",
+      features: [
+        "Heavy-duty steel construction",
+        "All-terrain wheels",
+        "Extended discharge hose",
+        "High capacity for large areas",
+        "Industrial grade components",
       ],
     },
     {
       id: "cabinets",
       name: "Fire Cabinets & Hose Reels",
-      description: "Complete fire cabinet solutions with hose reels and accessories. Meteory branded cabinets with professional finish.",
+      description: "Professional fire cabinets and hose reel systems with Meteory branding and premium finish.",
       capacities: "Various sizes and configurations",
-      standard: "Egyptian and international standards",
-      certification: "ISO 9001 certified",
+      standard: "Egyptian and International Standards",
+      certification: "ISO 9001:2015 Certified",
       fireClass: "All Classes",
       images: [
-        "/images/products/Cabinets/Meteory Double Fire Cabinet.png",
-        "/images/products/Cabinets/Meteory Double Fire Cabinet Open.png",
-        "/images/products/Cabinets/Meteory Horizontal Fire Cabinet.png",
+        "/images/showcase/106672.png",
+        "/images/showcase/106671.png",
+        "/images/showcase/106669.png",
+      ],
+      features: [
+        "Powder-coated steel construction",
+        "Chrome-plated handles",
+        "Aesthetic design",
+        "Weather-resistant finish",
+        "Complete with mounting hardware",
+      ],
+    },
+    {
+      id: "automatic",
+      name: "Automatic Fire Suppression Systems",
+      description: "Automatic fire detection and suppression systems for unmanned areas and critical facilities.",
+      capacities: "6, 9, 12 KG",
+      standard: "Egyptian Standard Specification No 5680/2013",
+      certification: "ISO 9001:2015 Certified",
+      fireClass: "ABC / BC",
+      images: [
+        "/images/showcase/106667.png",
+        "/images/showcase/106666.png",
+        "/images/showcase/106665.png",
+      ],
+      features: [
+        "Automatic activation",
+        "Heat detection technology",
+        "24/7 protection",
+        "No power required",
+        "Suitable for server rooms",
       ],
     },
   ];
@@ -137,46 +142,53 @@ export default function Products() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-20">
+      <section className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-24">
         <div className="container">
-          <Badge className="mb-4 bg-white/20 text-white border-white/30">Our Products</Badge>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">
-            Comprehensive Fire Safety Solutions
-          </h1>
-          <p className="text-xl max-w-3xl text-white/90">
-            ISO 9001 certified fire extinguishers and equipment manufactured to Egyptian and international standards
-          </p>
+          <div className="max-w-4xl">
+            <Badge className="mb-6 bg-white/20 text-white border-white/30 px-6 py-2 text-base">
+              Our Products
+            </Badge>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6">
+              Comprehensive Fire Safety Solutions
+            </h1>
+            <p className="text-xl md:text-2xl max-w-3xl text-white/95">
+              ISO 9001 certified fire extinguishers and equipment manufactured to Egyptian and international standards
+            </p>
+          </div>
         </div>
       </section>
 
       {/* Products Section */}
-      <section className="py-16 md:py-24">
+      <section className="py-20 md:py-32">
         <div className="container">
-          <Tabs defaultValue="dry-powder-stored" className="w-full">
-            <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 lg:grid-cols-5 mb-8 h-auto">
-              <TabsTrigger value="dry-powder-stored" className="text-xs md:text-sm py-3">
+          <Tabs defaultValue="dry-powder" className="w-full">
+            <TabsList className="grid w-full grid-cols-2 md:grid-cols-3 lg:grid-cols-6 mb-12 h-auto gap-2">
+              <TabsTrigger value="dry-powder" className="text-sm py-4 px-2">
                 Dry Powder
               </TabsTrigger>
-              <TabsTrigger value="co2" className="text-xs md:text-sm py-3">
+              <TabsTrigger value="co2" className="text-sm py-4 px-2">
                 CO2
               </TabsTrigger>
-              <TabsTrigger value="foam" className="text-xs md:text-sm py-3">
+              <TabsTrigger value="foam" className="text-sm py-4 px-2">
                 Foam
               </TabsTrigger>
-              <TabsTrigger value="automatic-dry-powder" className="text-xs md:text-sm py-3">
-                Automatic
+              <TabsTrigger value="wheeled" className="text-sm py-4 px-2">
+                Wheeled Units
               </TabsTrigger>
-              <TabsTrigger value="cabinets" className="text-xs md:text-sm py-3">
+              <TabsTrigger value="cabinets" className="text-sm py-4 px-2">
                 Cabinets
+              </TabsTrigger>
+              <TabsTrigger value="automatic" className="text-sm py-4 px-2">
+                Automatic
               </TabsTrigger>
             </TabsList>
 
             {productCategories.map((category) => (
-              <TabsContent key={category.id} value={category.id} className="space-y-8">
-                <div className="grid md:grid-cols-2 gap-8 items-start">
+              <TabsContent key={category.id} value={category.id} className="space-y-12">
+                <div className="grid md:grid-cols-2 gap-12 items-start">
                   {/* Product Images */}
-                  <div className="space-y-4">
-                    <div className="aspect-square bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg overflow-hidden flex items-center justify-center p-8">
+                  <div className="space-y-6">
+                    <div className="aspect-square bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl overflow-hidden flex items-center justify-center p-12 border-2">
                       <img
                         src={category.images[0]}
                         alt={category.name}
@@ -188,7 +200,7 @@ export default function Products() {
                         {category.images.slice(1).map((img, idx) => (
                           <div
                             key={idx}
-                            className="aspect-square bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg overflow-hidden flex items-center justify-center p-4"
+                            className="aspect-square bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl overflow-hidden flex items-center justify-center p-6 border-2 hover:border-primary transition-colors cursor-pointer"
                           >
                             <img
                               src={img}
@@ -202,58 +214,89 @@ export default function Products() {
                   </div>
 
                   {/* Product Details */}
-                  <div className="space-y-6">
+                  <div className="space-y-8">
                     <div>
-                      <h2 className="text-3xl font-bold mb-3">{category.name}</h2>
-                      <p className="text-lg text-muted-foreground">{category.description}</p>
+                      <h2 className="text-4xl font-bold mb-4">{category.name}</h2>
+                      <p className="text-xl text-muted-foreground leading-relaxed">{category.description}</p>
                     </div>
 
-                    <div className="space-y-4">
-                      <div className="flex items-start gap-3">
-                        <CheckCircle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                    <div className="space-y-6">
+                      <div className="flex items-start gap-4">
+                        <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                         <div>
-                          <div className="font-semibold">Capacities</div>
-                          <div className="text-muted-foreground">{category.capacities}</div>
+                          <div className="font-bold text-lg mb-1">Available Capacities</div>
+                          <div className="text-muted-foreground text-lg">{category.capacities}</div>
                         </div>
                       </div>
 
-                      <div className="flex items-start gap-3">
-                        <CheckCircle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                      <div className="flex items-start gap-4">
+                        <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                         <div>
-                          <div className="font-semibold">Fire Class</div>
-                          <Badge variant="outline" className="mt-1">
+                          <div className="font-bold text-lg mb-2">Fire Class Rating</div>
+                          <Badge variant="outline" className="text-base px-4 py-2">
                             Class {category.fireClass}
                           </Badge>
                         </div>
                       </div>
 
-                      <div className="flex items-start gap-3">
-                        <CheckCircle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                      <div className="flex items-start gap-4">
+                        <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                         <div>
-                          <div className="font-semibold">Standards</div>
+                          <div className="font-bold text-lg mb-1">Standards Compliance</div>
                           <div className="text-sm text-muted-foreground">{category.standard}</div>
                         </div>
                       </div>
 
-                      <div className="flex items-start gap-3">
-                        <CheckCircle className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                      <div className="flex items-start gap-4">
+                        <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                         <div>
-                          <div className="font-semibold">Certification</div>
+                          <div className="font-bold text-lg mb-1">Certification</div>
                           <div className="text-muted-foreground">{category.certification}</div>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-4">
+                        <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
+                        <div>
+                          <div className="font-bold text-lg mb-2">Key Features</div>
+                          <ul className="space-y-2">
+                            {category.features.map((feature, idx) => (
+                              <li key={idx} className="text-muted-foreground flex items-start gap-2">
+                                <span className="text-primary">•</span>
+                                <span>{feature}</span>
+                              </li>
+                            ))}
+                          </ul>
                         </div>
                       </div>
                     </div>
 
-                    <div className="flex gap-4 pt-4">
-                      <Button asChild size="lg">
+                    <div className="flex flex-col sm:flex-row gap-4 pt-6">
+                      <Button asChild size="lg" className="flex-1 text-lg py-6">
                         <Link href="/contact">Request Quote</Link>
                       </Button>
-                      <Button variant="outline" size="lg">
-                        <FileText className="mr-2 h-4 w-4" />
+                      <Button variant="outline" size="lg" className="flex-1 text-lg py-6">
+                        <FileText className="mr-2 h-5 w-5" />
                         Download Specs
                       </Button>
                     </div>
                   </div>
+                </div>
+
+                {/* Additional Product Images */}
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t">
+                  {[106664, 106662, 106658, 106657].map((num) => (
+                    <div 
+                      key={num}
+                      className="aspect-square bg-gradient-to-br from-gray-50 to-white rounded-xl overflow-hidden p-6 flex items-center justify-center border-2 hover:shadow-lg transition-shadow"
+                    >
+                      <img
+                        src={`/images/showcase/${num}.png`}
+                        alt="Product variant"
+                        className="max-w-full max-h-full object-contain"
+                      />
+                    </div>
+                  ))}
                 </div>
               </TabsContent>
             ))}
@@ -262,19 +305,20 @@ export default function Products() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-muted">
+      <section className="py-20 bg-primary text-white">
         <div className="container text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Need Help Choosing?</h2>
-          <p className="text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">Need Help Choosing?</h2>
+          <p className="text-xl md:text-2xl mb-10 text-white/90 max-w-3xl mx-auto">
             Our fire safety experts are ready to help you select the right equipment for your facility
           </p>
-          <div className="flex gap-4 justify-center">
-            <Button asChild size="lg">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
+            <Button asChild size="lg" variant="secondary" className="bg-white text-primary hover:bg-white/90 font-bold text-lg px-12 py-7">
               <Link href="/contact">Contact Us</Link>
             </Button>
-            <Button asChild variant="outline" size="lg">
+            <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-primary font-bold text-lg px-12 py-7">
               <a href="tel:+20224180101">
-                📞 Call Now: +20 2 24180101
+                <Phone className="mr-2 h-5 w-5" />
+                Call: +20 2 24180101
               </a>
             </Button>
           </div>
