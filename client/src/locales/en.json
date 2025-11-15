@@ -1,0 +1,170 @@
+{
+  "header": {
+    "topBar": {
+      "certified": "ISO 9001 Certified",
+      "phone": "Call Us: +20 2 2262 2127",
+      "email": "Email: info@meteory-eg.com"
+    },
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "products": "Products",
+      "industries": "Industries",
+      "contact": "Contact"
+    },
+    "cta": "Get Free Quote"
+  },
+  "hero": {
+    "badge": "Trusted Since 1979 | ISO 9001 Certified",
+    "title": "Egypt's Premier Fire Safety Solutions",
+    "subtitle": "Protect Your Business, Save Lives, Ensure Compliance",
+    "description": "We deliver world-class fire safety equipment and integrated solutions to Egyptian and international markets",
+    "ctaPrimary": "Get Free Quote Now",
+    "ctaSecondary": "Call Now",
+    "trustBadges": {
+      "iso": "ISO 9001 Certified",
+      "experience": "45+ Years Experience",
+      "clients": "1000+ Satisfied Clients"
+    }
+  },
+  "welcome": {
+    "badge": "Our Products",
+    "title": "World-Class Fire Safety Equipment",
+    "description": "We offer certified products manufactured in Egyptian and international factories, meeting the highest safety standards"
+  },
+  "products": {
+    "dryPowder": {
+      "title": "Dry Powder Extinguishers",
+      "description": "Versatile fire protection for Class A, B, and C fires"
+    },
+    "co2": {
+      "title": "CO2 Extinguishers",
+      "description": "Clean agent protection for electrical and sensitive equipment"
+    },
+    "foam": {
+      "title": "Foam Extinguishers",
+      "description": "Effective suppression for flammable liquid fires"
+    },
+    "wheeled": {
+      "title": "Wheeled Units",
+      "description": "High-capacity mobile firefighting solutions"
+    },
+    "cabinets": {
+      "title": "Fire Cabinets",
+      "description": "Professional storage and protection systems"
+    },
+    "automatic": {
+      "title": "Automatic Systems",
+      "description": "Advanced automatic fire suppression technology"
+    },
+    "hoseReel": {
+      "title": "Fire Hose Reel",
+      "description": "Complete hose reel systems for rapid response"
+    },
+    "systems": {
+      "title": "Suppression Systems",
+      "description": "Integrated fire protection for large facilities"
+    }
+  },
+  "showcase": {
+    "badge": "Product Showcase",
+    "title": "Meteory Fire Safety Products",
+    "description": "Comprehensive range of fire extinguishers and safety equipment"
+  },
+  "categories": {
+    "portable": "Portable Extinguishers",
+    "wheeled": "Wheeled Units",
+    "cabinets": "Fire Cabinets",
+    "automatic": "Automatic Systems"
+  },
+  "ceo": {
+    "badge": "Leadership Message",
+    "quote": "Best Protection is more than just a slogan. It is a way of life for METEORY. Keeping you safe and your property secured is our business. We METEORY has been recognized as the complete leader in the safety business for the long-term. We are friendly to the environment and give back to the communities in which we serve. It is a privilege of our company to be a part of the safety of the people and businesses of Egypt.",
+    "name": "Waleed A. Diab",
+    "title": "CEO & Founder"
+  },
+  "industries": {
+    "badge": "Industries We Serve",
+    "title": "Comprehensive Fire Safety Solutions",
+    "description": "Specialized fire protection for every sector",
+    "healthcare": "Healthcare Facilities",
+    "aviation": "Aviation",
+    "hospitality": "Hospitality",
+    "power": "Power Generation",
+    "oilGas": "Oil & Gas",
+    "construction": "Construction",
+    "telecom": "Telecom & Data Centers",
+    "cultural": "Cultural Properties",
+    "education": "Education",
+    "transportation": "Transportation",
+    "government": "Government"
+  },
+  "certifications": {
+    "badge": "Quality Assurance",
+    "title": "Certified Excellence",
+    "description": "International quality standards and Egyptian compliance"
+  },
+  "cta": {
+    "title": "Ready to Protect Your Business?",
+    "description": "Get a free consultation and customized fire safety solution",
+    "button": "Get Free Quote",
+    "phone": "Call: +20 2 2262 2127"
+  },
+  "footer": {
+    "description": "Egypt's leading manufacturer and provider of fire safety equipment since 1979. ISO 9001 certified quality.",
+    "quickLinks": "Quick Links",
+    "products": "Products",
+    "industries": "Industries",
+    "about": "About Us",
+    "contact": "Contact",
+    "contactInfo": "Contact Information",
+    "address": "81 Joseph Tito Street, El Nozha, Cairo, Egypt",
+    "phone": "+20 2 2262 2127",
+    "email": "info@meteory-eg.com",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe to receive fire safety tips and product updates",
+    "emailPlaceholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "copyright": "© 2024 Meteory Fire Safety Solutions. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "about": {
+    "title": "About Meteory",
+    "history": {
+      "title": "Our History",
+      "content": "Meteory has been at the forefront of fire safety in Egypt since the 1970s. Starting as a distributor in 1980, we established our own manufacturing facility in 1986, becoming one of Egypt's premier fire safety equipment manufacturers."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "content": "To be recognized as the leading fire safety solutions provider in Egypt and the Middle East, setting the standard for quality, innovation, and customer service."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "To protect lives and property by providing world-class fire safety equipment and integrated solutions, while maintaining the highest standards of quality and customer satisfaction."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "getInTouch": "Get In Touch",
+    "description": "Have questions? We're here to help with all your fire safety needs.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "company": "Company Name",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "office": "Head Office",
+    "hours": "Business Hours",
+    "hoursText": "Sunday - Thursday: 9:00 AM - 5:00 PM"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "viewAll": "View All Products",
+    "getQuote": "Get Quote",
+    "contactUs": "Contact Us",
+    "readMore": "Read More"
+  }
+}

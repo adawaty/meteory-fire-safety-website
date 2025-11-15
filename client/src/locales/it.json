@@ -1,0 +1,170 @@
+{
+  "header": {
+    "topBar": {
+      "certified": "Certificato ISO 9001",
+      "phone": "Chiamaci: +20 2 2262 2127",
+      "email": "Email: info@meteory-eg.com"
+    },
+    "nav": {
+      "home": "Home",
+      "about": "Chi Siamo",
+      "products": "Prodotti",
+      "industries": "Settori",
+      "contact": "Contatti"
+    },
+    "cta": "Preventivo Gratuito"
+  },
+  "hero": {
+    "badge": "Affidabile dal 1979 | Certificato ISO 9001",
+    "title": "Le Soluzioni Premier per la Sicurezza Antincendio dell'Egitto",
+    "subtitle": "Proteggi la Tua Azienda, Salva Vite, Garantisci la Conformità",
+    "description": "Forniamo attrezzature per la sicurezza antincendio e soluzioni integrate di livello mondiale ai mercati egiziano e internazionale",
+    "ctaPrimary": "Ottieni Preventivo Gratuito Ora",
+    "ctaSecondary": "Chiama Ora",
+    "trustBadges": {
+      "iso": "Certificato ISO 9001",
+      "experience": "Oltre 45 Anni di Esperienza",
+      "clients": "Oltre 1000 Clienti Soddisfatti"
+    }
+  },
+  "welcome": {
+    "badge": "I Nostri Prodotti",
+    "title": "Attrezzature per la Sicurezza Antincendio di Livello Mondiale",
+    "description": "Offriamo prodotti certificati fabbricati in stabilimenti egiziani e internazionali, conformi ai più alti standard di sicurezza"
+  },
+  "products": {
+    "dryPowder": {
+      "title": "Estintori a Polvere Secca",
+      "description": "Protezione versatile per incendi di Classe A, B e C"
+    },
+    "co2": {
+      "title": "Estintori a CO2",
+      "description": "Protezione ad agente pulito per apparecchiature elettriche e sensibili"
+    },
+    "foam": {
+      "title": "Estintori a Schiuma",
+      "description": "Soppressione efficace per incendi di liquidi infiammabili"
+    },
+    "wheeled": {
+      "title": "Unità su Ruote",
+      "description": "Soluzioni mobili ad alta capacità per la lotta antincendio"
+    },
+    "cabinets": {
+      "title": "Armadi Antincendio",
+      "description": "Sistemi professionali di stoccaggio e protezione"
+    },
+    "automatic": {
+      "title": "Sistemi Automatici",
+      "description": "Tecnologia avanzata di soppressione automatica degli incendi"
+    },
+    "hoseReel": {
+      "title": "Avvolgitubo Antincendio",
+      "description": "Sistemi completi di avvolgitubo per risposta rapida"
+    },
+    "systems": {
+      "title": "Sistemi di Soppressione",
+      "description": "Protezione integrata antincendio per grandi strutture"
+    }
+  },
+  "showcase": {
+    "badge": "Vetrina Prodotti",
+    "title": "Prodotti per la Sicurezza Antincendio Meteory",
+    "description": "Gamma completa di estintori e attrezzature di sicurezza"
+  },
+  "categories": {
+    "portable": "Estintori Portatili",
+    "wheeled": "Unità su Ruote",
+    "cabinets": "Armadi Antincendio",
+    "automatic": "Sistemi Automatici"
+  },
+  "ceo": {
+    "badge": "Messaggio della Direzione",
+    "quote": "La Migliore Protezione è più di uno slogan. È uno stile di vita per METEORY. Mantenerti al sicuro e proteggere la tua proprietà è il nostro business. METEORY è stata riconosciuta come leader completo nel settore della sicurezza a lungo termine. Siamo rispettosi dell'ambiente e restituiamo alle comunità che serviamo. È un privilegio della nostra azienda far parte della sicurezza delle persone e delle imprese dell'Egitto.",
+    "name": "Waleed A. Diab",
+    "title": "CEO e Fondatore"
+  },
+  "industries": {
+    "badge": "Settori che Serviamo",
+    "title": "Soluzioni Complete per la Sicurezza Antincendio",
+    "description": "Protezione specializzata antincendio per ogni settore",
+    "healthcare": "Strutture Sanitarie",
+    "aviation": "Aviazione",
+    "hospitality": "Ospitalità",
+    "power": "Generazione di Energia",
+    "oilGas": "Petrolio e Gas",
+    "construction": "Costruzione",
+    "telecom": "Telecomunicazioni e Data Center",
+    "cultural": "Proprietà Culturali",
+    "education": "Istruzione",
+    "transportation": "Trasporti",
+    "government": "Governo"
+  },
+  "certifications": {
+    "badge": "Garanzia di Qualità",
+    "title": "Eccellenza Certificata",
+    "description": "Standard di qualità internazionali e conformità egiziana"
+  },
+  "cta": {
+    "title": "Pronto a Proteggere la Tua Azienda?",
+    "description": "Ottieni una consulenza gratuita e una soluzione personalizzata per la sicurezza antincendio",
+    "button": "Ottieni Preventivo Gratuito",
+    "phone": "Chiama: +20 2 2262 2127"
+  },
+  "footer": {
+    "description": "Produttore e fornitore leader di attrezzature per la sicurezza antincendio dell'Egitto dal 1979. Qualità certificata ISO 9001.",
+    "quickLinks": "Link Rapidi",
+    "products": "Prodotti",
+    "industries": "Settori",
+    "about": "Chi Siamo",
+    "contact": "Contatti",
+    "contactInfo": "Informazioni di Contatto",
+    "address": "81 Via Joseph Tito, El Nozha, Il Cairo, Egitto",
+    "phone": "+20 2 2262 2127",
+    "email": "info@meteory-eg.com",
+    "newsletter": "Newsletter",
+    "newsletterText": "Iscriviti per ricevere consigli sulla sicurezza antincendio e aggiornamenti sui prodotti",
+    "emailPlaceholder": "Inserisci la tua email",
+    "subscribe": "Iscriviti",
+    "copyright": "© 2024 Meteory Soluzioni per la Sicurezza Antincendio. Tutti i diritti riservati.",
+    "privacy": "Informativa sulla Privacy",
+    "terms": "Termini di Servizio"
+  },
+  "about": {
+    "title": "Chi è Meteory",
+    "history": {
+      "title": "La Nostra Storia",
+      "content": "Meteory è stata all'avanguardia della sicurezza antincendio in Egitto dagli anni '70. Iniziando come distributore nel 1980, abbiamo stabilito la nostra struttura di produzione nel 1986, diventando uno dei principali produttori di attrezzature per la sicurezza antincendio dell'Egitto."
+    },
+    "vision": {
+      "title": "La Nostra Visione",
+      "content": "Essere riconosciuti come il fornitore leader di soluzioni per la sicurezza antincendio in Egitto e Medio Oriente, stabilendo lo standard per qualità, innovazione e servizio clienti."
+    },
+    "mission": {
+      "title": "La Nostra Missione",
+      "content": "Proteggere vite e proprietà fornendo attrezzature per la sicurezza antincendio e soluzioni integrate di livello mondiale, mantenendo i più alti standard di qualità e soddisfazione del cliente."
+    }
+  },
+  "contact": {
+    "title": "Contattaci",
+    "getInTouch": "Mettiti in Contatto",
+    "description": "Hai domande? Siamo qui per aiutarti con tutte le tue esigenze di sicurezza antincendio.",
+    "form": {
+      "name": "Nome Completo",
+      "email": "Indirizzo Email",
+      "phone": "Numero di Telefono",
+      "company": "Nome Azienda",
+      "message": "Messaggio",
+      "submit": "Invia Messaggio"
+    },
+    "office": "Ufficio Principale",
+    "hours": "Orari di Lavoro",
+    "hoursText": "Domenica - Giovedì: 9:00 - 17:00"
+  },
+  "common": {
+    "learnMore": "Scopri di Più",
+    "viewAll": "Visualizza Tutti i Prodotti",
+    "getQuote": "Ottieni Preventivo",
+    "contactUs": "Contattaci",
+    "readMore": "Leggi di Più"
+  }
+}

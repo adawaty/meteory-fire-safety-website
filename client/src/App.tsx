@@ -5,6 +5,7 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Preloader from "./components/Preloader";
+import './i18n';
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";

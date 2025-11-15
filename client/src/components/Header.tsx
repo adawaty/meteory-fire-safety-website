@@ -3,16 +3,19 @@ import { Link } from "wouter";
 import { Menu, X, Phone, Mail, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { APP_LOGO, APP_TITLE } from "@/const";
+import { useTranslation } from 'react-i18next';
+import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { t } = useTranslation();
 
   const navigation = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "/about" },
-    { name: "Products", href: "/products" },
-    { name: "Industries", href: "/industries" },
-    { name: "Contact", href: "/contact" },
+    { name: t('header.nav.home'), href: "/" },
+    { name: t('header.nav.about'), href: "/about" },
+    { name: t('header.nav.products'), href: "/products" },
+    { name: t('header.nav.industries'), href: "/industries" },
+    { name: t('header.nav.contact'), href: "/contact" },
   ];
 
   return (
@@ -22,24 +25,27 @@ export default function Header() {
         <div className="container flex items-center justify-between py-2.5 text-sm">
           <div className="flex items-center gap-6">
             <a 
-              href="tel:+20222905050" 
+              href="tel:+20222622127" 
               className="flex items-center gap-2 hover:text-primary transition-colors font-medium"
             >
               <Phone className="h-4 w-4" />
-              <span className="hidden sm:inline">+20 2 22905050</span>
+              <span className="hidden sm:inline">{t('header.topBar.phone')}</span>
             </a>
             <a 
               href="mailto:info@meteory-eg.com" 
               className="flex items-center gap-2 hover:text-primary transition-colors font-medium"
             >
               <Mail className="h-4 w-4" />
-              <span className="hidden md:inline">info@meteory-eg.com</span>
+              <span className="hidden md:inline">{t('header.topBar.email')}</span>
             </a>
           </div>
-          <div className="flex items-center gap-2 text-xs font-semibold">
-            <ShieldCheck className="h-4 w-4 text-primary" />
-            <span className="hidden md:inline">ISO 9001 Certified | 45+ Years Excellence</span>
-            <span className="md:hidden">ISO Certified</span>
+          <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 text-xs font-semibold">
+              <ShieldCheck className="h-4 w-4 text-primary" />
+              <span className="hidden md:inline">{t('header.topBar.certified')}</span>
+              <span className="md:hidden">ISO</span>
+            </div>
+            <LanguageSwitcher />
           </div>
         </div>
       </div>
@@ -79,7 +85,7 @@ export default function Header() {
               className="bg-primary hover:bg-primary/90 text-white font-semibold shadow-lg hover:shadow-xl transition-all"
             >
               <Link href="/contact">
-                Get Free Quote
+                <a>{t('header.cta')}</a>
               </Link>
             </Button>
           </div>
@@ -101,26 +107,26 @@ export default function Header() {
 
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="md:hidden border-t border-gray-200 bg-white shadow-lg">
-          <nav className="container py-4 flex flex-col space-y-2">
+        <div className="md:hidden border-t border-gray-200 bg-white">
+          <nav className="container py-4 space-y-1">
             {navigation.map((item) => (
               <Link key={item.name} href={item.href}>
-                <a
-                  className="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary rounded-md transition-colors font-medium"
+                <a 
+                  className="block px-4 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary rounded-md transition-all font-medium"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {item.name}
                 </a>
               </Link>
             ))}
-            <div className="pt-4 px-4">
+            <div className="pt-4">
               <Button 
                 asChild 
                 size="lg" 
                 className="w-full bg-primary hover:bg-primary/90 text-white font-semibold"
               >
                 <Link href="/contact">
-                  Get Free Quote
+                  <a onClick={() => setIsMenuOpen(false)}>{t('header.cta')}</a>
                 </Link>
               </Button>
             </div>

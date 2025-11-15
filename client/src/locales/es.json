@@ -1,0 +1,170 @@
+{
+  "header": {
+    "topBar": {
+      "certified": "Certificado ISO 9001",
+      "phone": "Llámenos: +20 2 2262 2127",
+      "email": "Correo: info@meteory-eg.com"
+    },
+    "nav": {
+      "home": "Inicio",
+      "about": "Nosotros",
+      "products": "Productos",
+      "industries": "Industrias",
+      "contact": "Contacto"
+    },
+    "cta": "Cotización Gratuita"
+  },
+  "hero": {
+    "badge": "Confianza desde 1979 | Certificado ISO 9001",
+    "title": "Soluciones Premier de Seguridad Contra Incendios de Egipto",
+    "subtitle": "Proteja Su Negocio, Salve Vidas, Garantice el Cumplimiento",
+    "description": "Ofrecemos equipos de seguridad contra incendios y soluciones integradas de clase mundial para los mercados egipcio e internacional",
+    "ctaPrimary": "Obtenga Cotización Gratuita Ahora",
+    "ctaSecondary": "Llame Ahora",
+    "trustBadges": {
+      "iso": "Certificado ISO 9001",
+      "experience": "Más de 45 Años de Experiencia",
+      "clients": "Más de 1000 Clientes Satisfechos"
+    }
+  },
+  "welcome": {
+    "badge": "Nuestros Productos",
+    "title": "Equipos de Seguridad Contra Incendios de Clase Mundial",
+    "description": "Ofrecemos productos certificados fabricados en fábricas egipcias e internacionales, cumpliendo con los más altos estándares de seguridad"
+  },
+  "products": {
+    "dryPowder": {
+      "title": "Extintores de Polvo Seco",
+      "description": "Protección versátil para incendios de Clase A, B y C"
+    },
+    "co2": {
+      "title": "Extintores de CO2",
+      "description": "Protección con agente limpio para equipos eléctricos y sensibles"
+    },
+    "foam": {
+      "title": "Extintores de Espuma",
+      "description": "Supresión efectiva para incendios de líquidos inflamables"
+    },
+    "wheeled": {
+      "title": "Unidades con Ruedas",
+      "description": "Soluciones móviles de alta capacidad para combatir incendios"
+    },
+    "cabinets": {
+      "title": "Gabinetes Contra Incendios",
+      "description": "Sistemas profesionales de almacenamiento y protección"
+    },
+    "automatic": {
+      "title": "Sistemas Automáticos",
+      "description": "Tecnología avanzada de supresión automática de incendios"
+    },
+    "hoseReel": {
+      "title": "Carrete de Manguera",
+      "description": "Sistemas completos de carretes de manguera para respuesta rápida"
+    },
+    "systems": {
+      "title": "Sistemas de Supresión",
+      "description": "Protección integrada contra incendios para instalaciones grandes"
+    }
+  },
+  "showcase": {
+    "badge": "Exhibición de Productos",
+    "title": "Productos de Seguridad Contra Incendios Meteory",
+    "description": "Gama completa de extintores y equipos de seguridad"
+  },
+  "categories": {
+    "portable": "Extintores Portátiles",
+    "wheeled": "Unidades con Ruedas",
+    "cabinets": "Gabinetes Contra Incendios",
+    "automatic": "Sistemas Automáticos"
+  },
+  "ceo": {
+    "badge": "Mensaje de Liderazgo",
+    "quote": "La Mejor Protección es más que un eslogan. Es una forma de vida para METEORY. Mantenerlo seguro y proteger su propiedad es nuestro negocio. METEORY ha sido reconocida como líder completo en el negocio de la seguridad a largo plazo. Somos amigables con el medio ambiente y devolvemos a las comunidades a las que servimos. Es un privilegio de nuestra empresa ser parte de la seguridad de las personas y empresas de Egipto.",
+    "name": "Waleed A. Diab",
+    "title": "CEO y Fundador"
+  },
+  "industries": {
+    "badge": "Industrias que Servimos",
+    "title": "Soluciones Integrales de Seguridad Contra Incendios",
+    "description": "Protección especializada contra incendios para cada sector",
+    "healthcare": "Instalaciones de Salud",
+    "aviation": "Aviación",
+    "hospitality": "Hospitalidad",
+    "power": "Generación de Energía",
+    "oilGas": "Petróleo y Gas",
+    "construction": "Construcción",
+    "telecom": "Telecomunicaciones y Centros de Datos",
+    "cultural": "Propiedades Culturales",
+    "education": "Educación",
+    "transportation": "Transporte",
+    "government": "Gobierno"
+  },
+  "certifications": {
+    "badge": "Aseguramiento de Calidad",
+    "title": "Excelencia Certificada",
+    "description": "Estándares de calidad internacional y cumplimiento egipcio"
+  },
+  "cta": {
+    "title": "¿Listo para Proteger Su Negocio?",
+    "description": "Obtenga una consulta gratuita y una solución personalizada de seguridad contra incendios",
+    "button": "Obtenga Cotización Gratuita",
+    "phone": "Llame: +20 2 2262 2127"
+  },
+  "footer": {
+    "description": "Fabricante y proveedor líder de equipos de seguridad contra incendios de Egipto desde 1979. Calidad certificada ISO 9001.",
+    "quickLinks": "Enlaces Rápidos",
+    "products": "Productos",
+    "industries": "Industrias",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "contactInfo": "Información de Contacto",
+    "address": "81 Calle Joseph Tito, El Nozha, El Cairo, Egipto",
+    "phone": "+20 2 2262 2127",
+    "email": "info@meteory-eg.com",
+    "newsletter": "Boletín",
+    "newsletterText": "Suscríbase para recibir consejos de seguridad contra incendios y actualizaciones de productos",
+    "emailPlaceholder": "Ingrese su correo electrónico",
+    "subscribe": "Suscribirse",
+    "copyright": "© 2024 Meteory Soluciones de Seguridad Contra Incendios. Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  },
+  "about": {
+    "title": "Acerca de Meteory",
+    "history": {
+      "title": "Nuestra Historia",
+      "content": "Meteory ha estado a la vanguardia de la seguridad contra incendios en Egipto desde la década de 1970. Comenzando como distribuidor en 1980, establecimos nuestra propia instalación de fabricación en 1986, convirtiéndonos en uno de los principales fabricantes de equipos de seguridad contra incendios de Egipto."
+    },
+    "vision": {
+      "title": "Nuestra Visión",
+      "content": "Ser reconocidos como el proveedor líder de soluciones de seguridad contra incendios en Egipto y Oriente Medio, estableciendo el estándar de calidad, innovación y servicio al cliente."
+    },
+    "mission": {
+      "title": "Nuestra Misión",
+      "content": "Proteger vidas y propiedades proporcionando equipos de seguridad contra incendios y soluciones integradas de clase mundial, manteniendo los más altos estándares de calidad y satisfacción del cliente."
+    }
+  },
+  "contact": {
+    "title": "Contáctenos",
+    "getInTouch": "Póngase en Contacto",
+    "description": "¿Tiene preguntas? Estamos aquí para ayudar con todas sus necesidades de seguridad contra incendios.",
+    "form": {
+      "name": "Nombre Completo",
+      "email": "Correo Electrónico",
+      "phone": "Número de Teléfono",
+      "company": "Nombre de la Empresa",
+      "message": "Mensaje",
+      "submit": "Enviar Mensaje"
+    },
+    "office": "Oficina Principal",
+    "hours": "Horario Comercial",
+    "hoursText": "Domingo - Jueves: 9:00 AM - 5:00 PM"
+  },
+  "common": {
+    "learnMore": "Más Información",
+    "viewAll": "Ver Todos los Productos",
+    "getQuote": "Obtener Cotización",
+    "contactUs": "Contáctenos",
+    "readMore": "Leer Más"
+  }
+}
