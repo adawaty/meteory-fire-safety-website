@@ -162,3 +162,14 @@
 - [x] Replace Industries page images with provided photos
 - [x] Ensure only authentic Meteory product photos are used
 - [x] Enhance design sophistication for B2B appeal
+
+## Fix Misplaced Product Images
+- [x] Review all 28 images and categorize by product type
+- [x] Identify which images are fire extinguishers
+- [x] Identify which images are fire cabinets
+- [x] Identify which images are wheeled units
+- [x] Identify which images are automatic systems
+- [x] Fix homepage product showcase with correct images
+- [x] Fix Products page categories with correct images
+- [x] Verify no fire extinguishers appear in cabinet sections
+- [x] Verify all product categories show correct products

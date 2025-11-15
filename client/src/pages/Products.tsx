@@ -18,9 +18,9 @@ export default function Products() {
       certification: "ISO 9001:2015 Certified",
       fireClass: "ABC",
       images: [
-        "/images/showcase/106688.png",
-        "/images/showcase/106687.png",
-        "/images/showcase/106685.png",
+        "/images/showcase/106651.png",
+        "/images/showcase/106652.png",
+        "/images/showcase/106653.png",
       ],
       features: [
         "Stored pressure technology",
@@ -39,9 +39,9 @@ export default function Products() {
       certification: "ISO 9001:2015 Certified",
       fireClass: "BC",
       images: [
-        "/images/showcase/106684.png",
-        "/images/showcase/106682.png",
-        "/images/showcase/106681.png",
+        "/images/showcase/106662.png",
+        "/images/showcase/106664.png",
+        "/images/showcase/106665.png",
       ],
       features: [
         "Non-conductive agent",
@@ -60,9 +60,9 @@ export default function Products() {
       certification: "ISO 9001:2015 Certified",
       fireClass: "AB",
       images: [
+        "/images/showcase/106688.png",
         "/images/showcase/106680.png",
         "/images/showcase/106678.png",
-        "/images/showcase/106677.png",
       ],
       features: [
         "Film-forming technology",
@@ -81,9 +81,9 @@ export default function Products() {
       certification: "ISO 9001:2015 Certified",
       fireClass: "ABC / BC",
       images: [
-        "/images/showcase/106676.png",
-        "/images/showcase/106675.png",
-        "/images/showcase/106674.png",
+        "/images/showcase/106687.png",
+        "/images/showcase/106685.png",
+        "/images/showcase/106684.png",
       ],
       features: [
         "Heavy-duty steel construction",
@@ -123,9 +123,9 @@ export default function Products() {
       certification: "ISO 9001:2015 Certified",
       fireClass: "ABC / BC",
       images: [
+        "/images/showcase/106681.png",
         "/images/showcase/106667.png",
         "/images/showcase/106666.png",
-        "/images/showcase/106665.png",
       ],
       features: [
         "Automatic activation",
@@ -285,7 +285,7 @@ export default function Products() {
 
                 {/* Additional Product Images */}
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t">
-                  {[106664, 106662, 106658, 106657].map((num) => (
+                  {[106654, 106655, 106656, 106657].map((num) => (
                     <div 
                       key={num}
                       className="aspect-square bg-gradient-to-br from-gray-50 to-white rounded-xl overflow-hidden p-6 flex items-center justify-center border-2 hover:shadow-lg transition-shadow"

@@ -27,14 +27,14 @@ export default function Home() {
   ];
 
   const showcaseProducts = [
-    { image: "/images/showcase/106688.png", name: "Dry Powder Extinguisher" },
-    { image: "/images/showcase/106687.png", name: "CO2 Extinguisher" },
-    { image: "/images/showcase/106685.png", name: "Foam Extinguisher" },
-    { image: "/images/showcase/106684.png", name: "Wheeled Unit" },
-    { image: "/images/showcase/106682.png", name: "Fire Cabinet" },
+    { image: "/images/showcase/106651.png", name: "Dry Powder Extinguisher" },
+    { image: "/images/showcase/106662.png", name: "CO2 Extinguisher" },
+    { image: "/images/showcase/106688.png", name: "Foam Extinguisher" },
+    { image: "/images/showcase/106687.png", name: "Wheeled Unit" },
+    { image: "/images/showcase/106672.png", name: "Fire Cabinet" },
     { image: "/images/showcase/106681.png", name: "Automatic System" },
-    { image: "/images/showcase/106680.png", name: "Fire Hose Reel" },
-    { image: "/images/showcase/106678.png", name: "Clean Agent" },
+    { image: "/images/showcase/106669.png", name: "Fire Hose Reel" },
+    { image: "/images/showcase/106667.png", name: "Automatic System" },
   ];
 
   const industries = [
@@ -181,7 +181,7 @@ export default function Home() {
             <Card className="overflow-hidden hover:shadow-2xl transition-shadow">
               <div className="aspect-square bg-gradient-to-br from-red-50 to-white p-12 flex items-center justify-center">
                 <img
-                  src="/images/showcase/106677.png"
+                  src="/images/showcase/106652.png"
                   alt="Portable Extinguishers"
                   className="max-w-full max-h-full object-contain"
                 />
@@ -200,7 +200,7 @@ export default function Home() {
             <Card className="overflow-hidden hover:shadow-2xl transition-shadow">
               <div className="aspect-square bg-gradient-to-br from-blue-50 to-white p-12 flex items-center justify-center">
                 <img
-                  src="/images/showcase/106676.png"
+                  src="/images/showcase/106685.png"
                   alt="Wheeled Units"
                   className="max-w-full max-h-full object-contain"
                 />
@@ -219,7 +219,7 @@ export default function Home() {
             <Card className="overflow-hidden hover:shadow-2xl transition-shadow">
               <div className="aspect-square bg-gradient-to-br from-amber-50 to-white p-12 flex items-center justify-center">
                 <img
-                  src="/images/showcase/106675.png"
+                  src="/images/showcase/106671.png"
                   alt="Fire Cabinets"
                   className="max-w-full max-h-full object-contain"
                 />
@@ -238,7 +238,7 @@ export default function Home() {
 
           {/* Product Gallery */}
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-            {[106674, 106672, 106671, 106669, 106667, 106666, 106665, 106664, 106662, 106658].map((num) => (
+            {[106653, 106654, 106655, 106656, 106657, 106658, 106664, 106665, 106666, 106680].map((num) => (
               <div 
                 key={num}
                 className="aspect-square bg-white border-2 rounded-lg overflow-hidden p-4 flex items-center justify-center hover:shadow-lg hover:border-primary transition-all cursor-pointer"
