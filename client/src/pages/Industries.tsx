@@ -1,325 +1,514 @@
+import { useState } from "react";
+import { Link } from "wouter";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Link } from "wouter";
-import {
-  Building2,
-  Plane,
-  Hotel,
-  Zap,
-  Droplet,
-  HardHat,
-  Server,
-  Landmark,
-  GraduationCap,
-  Bus,
-  Building,
-  ArrowRight,
+import { Card, CardContent } from "@/components/ui/card";
+import { 
+  Building2, 
+  Plane, 
+  Hotel, 
+  Zap, 
+  Droplet, 
+  HardHat, 
+  Wifi, 
+  Landmark, 
+  GraduationCap, 
+  Bus, 
+  Shield,
+  CheckCircle,
+  ArrowRight
 } from "lucide-react";
 
 export default function Industries() {
+  const [selectedIndustry, setSelectedIndustry] = useState<string | null>(null);
+
   const industries = [
     {
+      id: "healthcare",
       name: "Healthcare Facilities",
       icon: Building2,
-      description:
-        "Protecting patients, staff, and critical medical equipment with specialized fire safety solutions for hospitals, clinics, and healthcare centers.",
-      solutions: [
-        "Clean agent suppression systems",
-        "Medical gas cylinder storage protection",
-        "Operating room fire safety",
-        "Emergency evacuation systems",
+      description: "Comprehensive fire safety solutions for hospitals, clinics, and medical centers ensuring patient safety and regulatory compliance.",
+      image: "/images/showcase/106651.png",
+      challenges: [
+        "24/7 operation with vulnerable patients",
+        "Oxygen-rich environments",
+        "Sensitive medical equipment",
+        "Strict hygiene requirements"
       ],
-      image: "/images/meteory-product-showcase.webp",
+      solutions: [
+        "Clean agent extinguishers for equipment rooms",
+        "Automatic suppression systems",
+        "Hospital-grade fire cabinets",
+        "Emergency evacuation systems"
+      ],
+      recommendedProducts: [
+        { name: "CO2 Fire Extinguishers", image: "/images/showcase/106662.png" },
+        { name: "Automatic Systems", image: "/images/showcase/106681.png" },
+        { name: "Fire Cabinets", image: "/images/showcase/106672.png" }
+      ]
     },
     {
-      name: "Aviation",
+      id: "aviation",
+      name: "Aviation & Airports",
       icon: Plane,
-      description:
-        "Comprehensive fire protection for airports, hangars, and aircraft maintenance facilities meeting stringent aviation safety standards.",
-      solutions: [
-        "Aircraft hangar foam systems",
-        "Jet fuel fire suppression",
-        "Airport terminal protection",
-        "Aviation-grade fire extinguishers",
+      description: "Specialized fire protection for airports, hangars, and aviation facilities meeting international aviation safety standards.",
+      image: "/images/showcase/106687.png",
+      challenges: [
+        "Fuel storage and handling areas",
+        "Large open spaces (hangars)",
+        "High-value aircraft protection",
+        "International safety compliance"
       ],
-      image: "/images/meteory-fire-extinguisher-red.webp",
+      solutions: [
+        "Wheeled foam units for fuel fires",
+        "Large capacity dry powder systems",
+        "Specialized aircraft firefighting equipment",
+        "Automatic detection and suppression"
+      ],
+      recommendedProducts: [
+        { name: "Wheeled Foam Units", image: "/images/showcase/106687.png" },
+        { name: "Foam Extinguishers", image: "/images/showcase/106688.png" },
+        { name: "Dry Powder Units", image: "/images/showcase/106652.png" }
+      ]
     },
     {
-      name: "Hospitality",
+      id: "hospitality",
+      name: "Hospitality & Hotels",
       icon: Hotel,
-      description:
-        "Fire safety solutions for hotels, restaurants, and entertainment venues ensuring guest safety and business continuity.",
-      solutions: [
-        "Kitchen hood suppression systems",
-        "Guest room fire detection",
-        "Emergency lighting and signage",
-        "Sprinkler systems",
+      description: "Elegant fire safety solutions for hotels, resorts, and restaurants that blend safety with aesthetic design.",
+      image: "/images/showcase/106671.png",
+      challenges: [
+        "Guest safety and evacuation",
+        "Kitchen fire risks",
+        "Aesthetic integration requirements",
+        "Multiple occupancy levels"
       ],
-      image: "/images/meteory-showroom.webp",
+      solutions: [
+        "Designer fire cabinets for public areas",
+        "Kitchen suppression systems",
+        "Smoke detection and alarm systems",
+        "Emergency lighting and signage"
+      ],
+      recommendedProducts: [
+        { name: "Designer Fire Cabinets", image: "/images/showcase/106671.png" },
+        { name: "Portable Extinguishers", image: "/images/showcase/106653.png" },
+        { name: "Automatic Systems", image: "/images/showcase/106667.png" }
+      ]
     },
     {
+      id: "power",
       name: "Power Generation",
       icon: Zap,
-      description:
-        "Specialized fire protection for power plants, substations, and electrical facilities protecting critical infrastructure.",
-      solutions: [
-        "Transformer fire suppression",
-        "Control room protection",
-        "Cable tray fire barriers",
-        "Generator fire safety systems",
+      description: "Heavy-duty fire protection for power plants, substations, and energy facilities with high-risk electrical equipment.",
+      image: "/images/showcase/106664.png",
+      challenges: [
+        "High-voltage electrical equipment",
+        "Transformer fire risks",
+        "Continuous operation requirements",
+        "Large facility coverage"
       ],
-      image: "/images/meteory-store-display.webp",
+      solutions: [
+        "CO2 systems for electrical rooms",
+        "Wheeled units for large areas",
+        "Automatic suppression for transformers",
+        "Non-conductive fire protection"
+      ],
+      recommendedProducts: [
+        { name: "CO2 Extinguishers", image: "/images/showcase/106664.png" },
+        { name: "Wheeled Units", image: "/images/showcase/106685.png" },
+        { name: "Automatic Systems", image: "/images/showcase/106681.png" }
+      ]
     },
     {
+      id: "oil-gas",
       name: "Oil & Gas",
       icon: Droplet,
-      description:
-        "Robust fire safety systems for refineries, petrochemical plants, and offshore platforms in high-risk environments.",
-      solutions: [
-        "Foam concentrate systems",
-        "Flammable liquid storage protection",
-        "Explosion suppression",
-        "Offshore platform fire safety",
+      description: "Specialized fire safety systems for refineries, petrochemical plants, and oil storage facilities.",
+      image: "/images/showcase/106680.png",
+      challenges: [
+        "Flammable liquid storage",
+        "Explosive atmospheres",
+        "Large-scale fire risks",
+        "Remote locations"
       ],
-      image: "/images/meteory-mobile-unit.webp",
+      solutions: [
+        "Foam suppression systems",
+        "Wheeled foam units",
+        "Fixed fire protection systems",
+        "Emergency response equipment"
+      ],
+      recommendedProducts: [
+        { name: "Foam Extinguishers", image: "/images/showcase/106680.png" },
+        { name: "Wheeled Foam Units", image: "/images/showcase/106687.png" },
+        { name: "Large Capacity Units", image: "/images/showcase/106684.png" }
+      ]
     },
     {
+      id: "construction",
       name: "Construction Sites",
       icon: HardHat,
-      description:
-        "Mobile and temporary fire safety solutions for construction projects and temporary facilities.",
-      solutions: [
-        "Portable fire extinguishers",
-        "Temporary fire alarm systems",
-        "Fire watch services",
-        "Hot work permits and monitoring",
+      description: "Portable and durable fire safety equipment for construction sites and temporary facilities.",
+      image: "/images/showcase/106657.png",
+      challenges: [
+        "Temporary structures",
+        "Welding and hot work",
+        "Fuel and chemical storage",
+        "Limited water access"
       ],
-      image: "/images/meteory-wheeled-extinguisher.webp",
+      solutions: [
+        "Portable dry powder extinguishers",
+        "Wheeled units for large sites",
+        "Fire blankets for welding areas",
+        "Temporary fire cabinets"
+      ],
+      recommendedProducts: [
+        { name: "Portable Extinguishers", image: "/images/showcase/106657.png" },
+        { name: "Wheeled Units", image: "/images/showcase/106676.png" },
+        { name: "Fire Cabinets", image: "/images/showcase/106669.png" }
+      ]
     },
     {
-      name: "Telecommunication & Data Centers",
-      icon: Server,
-      description:
-        "Advanced fire suppression protecting critical IT infrastructure and telecommunications equipment with minimal downtime.",
-      solutions: [
-        "Clean agent gas suppression",
-        "VESDA early warning detection",
-        "Server room fire protection",
-        "Cable management fire safety",
+      id: "telecom",
+      name: "Telecom & Data Centers",
+      icon: Wifi,
+      description: "Clean agent fire suppression for data centers, server rooms, and telecommunications facilities.",
+      image: "/images/showcase/106665.png",
+      challenges: [
+        "Sensitive electronic equipment",
+        "24/7 uptime requirements",
+        "Clean suppression needed",
+        "Cooling system fire risks"
       ],
-      image: "/images/meteory-product-showcase.webp",
+      solutions: [
+        "CO2 systems for server rooms",
+        "Automatic detection systems",
+        "Clean agent extinguishers",
+        "Early warning systems"
+      ],
+      recommendedProducts: [
+        { name: "CO2 Extinguishers", image: "/images/showcase/106665.png" },
+        { name: "Automatic Systems", image: "/images/showcase/106667.png" },
+        { name: "Clean Agent Units", image: "/images/showcase/106666.png" }
+      ]
     },
     {
-      name: "Cultural & Historical Properties",
+      id: "cultural",
+      name: "Cultural & Historical",
       icon: Landmark,
-      description:
-        "Sensitive fire protection solutions preserving irreplaceable cultural heritage and historical artifacts.",
-      solutions: [
-        "Water mist systems",
-        "Smoke detection systems",
-        "Minimal-damage suppression",
-        "Heritage-sensitive installations",
+      description: "Specialized fire protection for museums, libraries, and heritage sites preserving irreplaceable artifacts.",
+      image: "/images/showcase/106678.png",
+      challenges: [
+        "Irreplaceable artifacts",
+        "Historic building constraints",
+        "Minimal water damage risk",
+        "Aesthetic considerations"
       ],
-      image: "/images/meteory-fire-extinguisher-red.webp",
+      solutions: [
+        "Clean agent suppression",
+        "Early detection systems",
+        "Minimal-damage extinguishers",
+        "Discreet fire cabinets"
+      ],
+      recommendedProducts: [
+        { name: "Foam Extinguishers", image: "/images/showcase/106678.png" },
+        { name: "CO2 Extinguishers", image: "/images/showcase/106662.png" },
+        { name: "Designer Cabinets", image: "/images/showcase/106671.png" }
+      ]
     },
     {
-      name: "Education",
+      id: "education",
+      name: "Education Facilities",
       icon: GraduationCap,
-      description:
-        "Comprehensive fire safety for schools, universities, and educational institutions protecting students and staff.",
-      solutions: [
-        "Campus-wide fire alarm systems",
-        "Laboratory fire suppression",
-        "Dormitory fire safety",
-        "Fire safety training programs",
+      description: "Comprehensive fire safety for schools, universities, and training centers protecting students and staff.",
+      image: "/images/showcase/106654.png",
+      challenges: [
+        "High occupancy levels",
+        "Young children present",
+        "Laboratory fire risks",
+        "Multiple building types"
       ],
-      image: "/images/meteory-showroom.webp",
+      solutions: [
+        "Portable extinguishers in corridors",
+        "Fire cabinets in common areas",
+        "Lab-specific suppression",
+        "Evacuation alarm systems"
+      ],
+      recommendedProducts: [
+        { name: "Portable Extinguishers", image: "/images/showcase/106654.png" },
+        { name: "Fire Cabinets", image: "/images/showcase/106672.png" },
+        { name: "CO2 for Labs", image: "/images/showcase/106664.png" }
+      ]
     },
     {
+      id: "transportation",
       name: "Transportation",
       icon: Bus,
-      description:
-        "Fire protection for transportation hubs, vehicle maintenance facilities, and public transit systems.",
-      solutions: [
-        "Bus depot fire systems",
-        "Rail maintenance facility protection",
-        "Vehicle fire suppression",
-        "Transit station fire safety",
+      description: "Fire safety solutions for metro stations, bus terminals, and transportation infrastructure.",
+      image: "/images/showcase/106675.png",
+      challenges: [
+        "High passenger volumes",
+        "Underground facilities",
+        "Vehicle fire risks",
+        "Rapid evacuation needs"
       ],
-      image: "/images/meteory-store-display.webp",
+      solutions: [
+        "Wheeled units for platforms",
+        "Fixed suppression systems",
+        "Emergency response equipment",
+        "Fire cabinets at stations"
+      ],
+      recommendedProducts: [
+        { name: "Wheeled Units", image: "/images/showcase/106675.png" },
+        { name: "Fire Cabinets", image: "/images/showcase/106669.png" },
+        { name: "Portable Units", image: "/images/showcase/106655.png" }
+      ]
     },
     {
-      name: "Government",
-      icon: Building,
-      description:
-        "Secure fire safety solutions for government buildings, military facilities, and public administration centers.",
-      solutions: [
-        "High-security fire systems",
-        "Emergency command center protection",
-        "Government facility compliance",
-        "Critical infrastructure protection",
+      id: "government",
+      name: "Government Buildings",
+      icon: Shield,
+      description: "High-security fire protection for government facilities, ministries, and public administration buildings.",
+      image: "/images/showcase/106656.png",
+      challenges: [
+        "High-security requirements",
+        "Critical document protection",
+        "Large building complexes",
+        "Public access areas"
       ],
-      image: "/images/meteory-mobile-unit.webp",
-    },
+      solutions: [
+        "Comprehensive fire detection",
+        "Automatic suppression systems",
+        "Fire-resistant cabinets",
+        "Emergency evacuation systems"
+      ],
+      recommendedProducts: [
+        { name: "Portable Extinguishers", image: "/images/showcase/106656.png" },
+        { name: "Automatic Systems", image: "/images/showcase/106681.png" },
+        { name: "Fire Cabinets", image: "/images/showcase/106672.png" }
+      ]
+    }
   ];
+
+  const selectedIndustryData = industries.find(ind => ind.id === selectedIndustry);
 
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
+      
+      <main className="flex-1">
+        {/* Hero Section */}
+        <section className="bg-gradient-to-br from-red-600 via-red-700 to-black text-white py-20">
+          <div className="container">
+            <div className="max-w-3xl mx-auto text-center">
+              <h1 className="text-4xl md:text-5xl font-bold mb-6">
+                Industry-Specific Fire Safety Solutions
+              </h1>
+              <p className="text-xl text-red-100 mb-8">
+                Tailored fire protection systems designed for your industry's unique challenges and regulatory requirements
+              </p>
+              <div className="flex flex-wrap gap-4 justify-center">
+                <Button size="lg" variant="outline" className="bg-white text-red-600 hover:bg-red-50">
+                  Get Industry Consultation
+                </Button>
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                  Download Industry Guide
+                </Button>
+              </div>
+            </div>
+          </div>
+        </section>
 
-      {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-20">
-        <div className="container">
-          <Badge className="mb-4 bg-white/20 text-white border-white/30">Industries</Badge>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">
-            Fire Safety Solutions Across All Sectors
-          </h1>
-          <p className="text-xl max-w-3xl text-white/90">
-            Meteory serves a diverse range of industries with tailored fire protection solutions
-            designed to meet specific safety requirements and regulatory standards.
-          </p>
-        </div>
-      </section>
+        {/* Industries Grid */}
+        <section className="py-20 bg-gray-50">
+          <div className="container">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                Industries We Serve
+              </h2>
+              <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+                Select an industry to learn about specific fire safety challenges and our specialized solutions
+              </p>
+            </div>
 
-      {/* Industries Grid */}
-      <section className="py-16 md:py-24">
-        <div className="container">
-          <div className="grid gap-8">
-            {industries.map((industry, index) => {
-              const Icon = industry.icon;
-              return (
-                <Card
-                  key={index}
-                  className="overflow-hidden border-none shadow-xl hover:shadow-2xl transition-shadow"
-                >
-                  <div
-                    className={`grid md:grid-cols-2 gap-8 ${
-                      index % 2 === 1 ? "md:grid-flow-dense" : ""
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {industries.map((industry) => {
+                const Icon = industry.icon;
+                return (
+                  <Card 
+                    key={industry.id}
+                    className={`cursor-pointer transition-all hover:shadow-xl ${
+                      selectedIndustry === industry.id ? 'ring-2 ring-primary shadow-xl' : ''
                     }`}
+                    onClick={() => setSelectedIndustry(industry.id)}
                   >
-                    <div className={`${index % 2 === 1 ? "md:col-start-2" : ""}`}>
-                      <div className="aspect-video overflow-hidden">
-                        <img
-                          src={industry.image}
+                    <CardContent className="p-6">
+                      <div className="flex items-start gap-4 mb-4">
+                        <div className="p-3 bg-red-100 rounded-lg">
+                          <Icon className="w-6 h-6 text-red-600" />
+                        </div>
+                        <div className="flex-1">
+                          <h3 className="text-xl font-bold mb-2">{industry.name}</h3>
+                          <p className="text-sm text-muted-foreground">
+                            {industry.description}
+                          </p>
+                        </div>
+                      </div>
+                      <div className="aspect-video bg-gradient-to-br from-gray-100 to-white rounded-lg overflow-hidden p-4 flex items-center justify-center">
+                        <img 
+                          src={industry.image} 
                           alt={industry.name}
-                          className="w-full h-full object-cover"
+                          className="max-w-full max-h-full object-contain"
                         />
                       </div>
-                    </div>
-                    <CardContent className="p-8 flex flex-col justify-center">
-                      <div className="flex items-center gap-3 mb-4">
-                        <Icon className="h-10 w-10 text-primary" />
-                        <h2 className="text-2xl md:text-3xl font-bold">{industry.name}</h2>
-                      </div>
-                      <p className="text-lg text-muted-foreground mb-6">{industry.description}</p>
-
-                      <div className="mb-6">
-                        <h3 className="font-bold text-lg mb-3">Our Solutions:</h3>
-                        <ul className="space-y-2">
-                          {industry.solutions.map((solution, i) => (
-                            <li key={i} className="flex items-start gap-2">
-                              <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                              <span>{solution}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-
-                      <Button asChild className="w-full sm:w-auto">
-                        <Link href="/contact">
-                          Get Industry-Specific Quote <ArrowRight className="ml-2 h-4 w-4" />
-                        </Link>
+                      <Button 
+                        className="w-full mt-4" 
+                        variant={selectedIndustry === industry.id ? "default" : "outline"}
+                      >
+                        Learn More <ArrowRight className="ml-2 w-4 h-4" />
                       </Button>
                     </CardContent>
+                  </Card>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* Selected Industry Details */}
+        {selectedIndustryData && (
+          <section className="py-20 bg-white">
+            <div className="container">
+              <div className="max-w-6xl mx-auto">
+                <div className="text-center mb-12">
+                  <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                    {selectedIndustryData.name} Fire Safety Solutions
+                  </h2>
+                  <p className="text-xl text-muted-foreground">
+                    {selectedIndustryData.description}
+                  </p>
+                </div>
+
+                <div className="grid md:grid-cols-2 gap-8 mb-12">
+                  {/* Challenges */}
+                  <Card>
+                    <CardContent className="p-8">
+                      <h3 className="text-2xl font-bold mb-6 flex items-center gap-2">
+                        <Shield className="w-6 h-6 text-red-600" />
+                        Industry Challenges
+                      </h3>
+                      <ul className="space-y-3">
+                        {selectedIndustryData.challenges.map((challenge, idx) => (
+                          <li key={idx} className="flex items-start gap-3">
+                            <CheckCircle className="w-5 h-5 text-red-600 mt-0.5 flex-shrink-0" />
+                            <span className="text-muted-foreground">{challenge}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </CardContent>
+                  </Card>
+
+                  {/* Solutions */}
+                  <Card>
+                    <CardContent className="p-8">
+                      <h3 className="text-2xl font-bold mb-6 flex items-center gap-2">
+                        <CheckCircle className="w-6 h-6 text-green-600" />
+                        Our Solutions
+                      </h3>
+                      <ul className="space-y-3">
+                        {selectedIndustryData.solutions.map((solution, idx) => (
+                          <li key={idx} className="flex items-start gap-3">
+                            <ArrowRight className="w-5 h-5 text-green-600 mt-0.5 flex-shrink-0" />
+                            <span className="text-muted-foreground">{solution}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </CardContent>
+                  </Card>
+                </div>
+
+                {/* Recommended Products */}
+                <div className="mb-12">
+                  <h3 className="text-2xl font-bold mb-6 text-center">
+                    Recommended Products for {selectedIndustryData.name}
+                  </h3>
+                  <div className="grid md:grid-cols-3 gap-6">
+                    {selectedIndustryData.recommendedProducts.map((product, idx) => (
+                      <Card key={idx} className="overflow-hidden hover:shadow-xl transition-shadow">
+                        <div className="aspect-square bg-gradient-to-br from-gray-50 to-white p-8 flex items-center justify-center">
+                          <img 
+                            src={product.image} 
+                            alt={product.name}
+                            className="max-w-full max-h-full object-contain"
+                          />
+                        </div>
+                        <CardContent className="p-6">
+                          <h4 className="font-bold text-lg mb-3">{product.name}</h4>
+                          <Link href="/products">
+                            <Button variant="outline" className="w-full">
+                              View Details
+                            </Button>
+                          </Link>
+                        </CardContent>
+                      </Card>
+                    ))}
                   </div>
+                </div>
+
+                {/* CTA */}
+                <Card className="bg-gradient-to-r from-red-600 to-red-700 text-white">
+                  <CardContent className="p-12 text-center">
+                    <h3 className="text-3xl font-bold mb-4">
+                      Ready to Protect Your {selectedIndustryData.name} Facility?
+                    </h3>
+                    <p className="text-xl text-red-100 mb-8 max-w-2xl mx-auto">
+                      Get a free consultation with our fire safety experts and receive a customized solution for your facility
+                    </p>
+                    <div className="flex flex-wrap gap-4 justify-center">
+                      <Link href="/contact">
+                        <Button size="lg" variant="outline" className="bg-white text-red-600 hover:bg-red-50">
+                          Request Free Consultation
+                        </Button>
+                      </Link>
+                      <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                        📞 Call: +20 2 2262 2127
+                      </Button>
+                    </div>
+                  </CardContent>
                 </Card>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+              </div>
+            </div>
+          </section>
+        )}
 
-      {/* Why Choose Us Section */}
-      <section className="py-16 bg-muted">
-        <div className="container">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Why Choose Meteory for Your Industry?
-            </h2>
-            <p className="text-xl text-muted-foreground">
-              Industry expertise backed by 45+ years of experience
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            <Card>
-              <CardContent className="p-6 text-center">
-                <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                  <Building2 className="h-8 w-8 text-primary" />
+        {/* Why Choose Meteory */}
+        <section className="py-20 bg-gray-50">
+          <div className="container">
+            <div className="max-w-4xl mx-auto text-center">
+              <h2 className="text-3xl md:text-4xl font-bold mb-12">
+                Why Leading Egyptian Companies Choose Meteory
+              </h2>
+              <div className="grid md:grid-cols-3 gap-8">
+                <div>
+                  <div className="text-4xl font-bold text-red-600 mb-2">45+</div>
+                  <div className="text-lg font-semibold mb-2">Years Experience</div>
+                  <p className="text-muted-foreground">Serving Egyptian industries since 1979</p>
                 </div>
-                <h3 className="font-bold text-xl mb-3">Industry Expertise</h3>
-                <p className="text-muted-foreground">
-                  Deep understanding of sector-specific fire safety challenges and regulatory
-                  requirements.
-                </p>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-6 text-center">
-                <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                  <Building className="h-8 w-8 text-primary" />
+                <div>
+                  <div className="text-4xl font-bold text-red-600 mb-2">ISO 9001</div>
+                  <div className="text-lg font-semibold mb-2">Certified Quality</div>
+                  <p className="text-muted-foreground">International quality standards</p>
                 </div>
-                <h3 className="font-bold text-xl mb-3">Custom Solutions</h3>
-                <p className="text-muted-foreground">
-                  Tailored fire protection systems designed specifically for your facility and
-                  operational needs.
-                </p>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-6 text-center">
-                <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                  <GraduationCap className="h-8 w-8 text-primary" />
+                <div>
+                  <div className="text-4xl font-bold text-red-600 mb-2">1000+</div>
+                  <div className="text-lg font-semibold mb-2">Projects Completed</div>
+                  <p className="text-muted-foreground">Across all major industries</p>
                 </div>
-                <h3 className="font-bold text-xl mb-3">Ongoing Support</h3>
-                <p className="text-muted-foreground">
-                  Comprehensive maintenance, training, and 24/7 emergency support for all installed
-                  systems.
-                </p>
-              </CardContent>
-            </Card>
+              </div>
+            </div>
           </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-16 md:py-24 bg-gradient-to-br from-primary to-primary/80 text-white">
-        <div className="container text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Ready to Protect Your Industry?
-          </h2>
-          <p className="text-xl mb-8 max-w-2xl mx-auto text-white/90">
-            Contact our industry specialists to discuss your specific fire safety requirements and
-            get a customized solution.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="bg-white text-primary hover:bg-white/90">
-              <Link href="/contact">Schedule Consultation</Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="border-white text-white hover:bg-white/10"
-            >
-              <a href="tel:+20222905050">Call: +20 2 22905050</a>
-            </Button>
-          </div>
-        </div>
-      </section>
+        </section>
+      </main>
 
       <Footer />
     </div>
