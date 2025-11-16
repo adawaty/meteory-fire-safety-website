@@ -10,6 +10,7 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const { t, i18n } = useTranslation();
 
+  // Logic to select the correct logo based on the current language
   const logoSrc = i18n.language === 'ar' ? LOGO_AR : LOGO_EN;
 
   const navigation = [
