@@ -91,7 +91,8 @@ export default function Home() {
     { name: "Government", icon: Building2 },
   ];
 
-  const certifications = t('home.hero.certifications', { returnObjects: true }) as string[];
+  const certificationsData = t('home.hero.certifications', { returnObjects: true });
+  const certifications = Array.isArray(certificationsData) ? certificationsData : [];
 
   const containerVariants = {
     hidden: { opacity: 0 },
