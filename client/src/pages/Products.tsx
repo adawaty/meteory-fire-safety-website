@@ -8,8 +8,11 @@ import { CheckCircle, FileText, Phone, Award } from "lucide-react";
 import { Link } from "wouter";
 import ProductGallery from "@/components/ProductGallery";
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
 
 export default function Products() {
+  const { t } = useTranslation();
+
   const productCategories = [
     {
       id: "portable",
@@ -230,11 +233,16 @@ export default function Products() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-24">
+      <motion.section 
+        className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-24"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.8 }}
+      >
         <div className="container">
           <div className="max-w-4xl">
             <Badge className="mb-6 bg-white/20 text-white border-white/30 px-6 py-2 text-base">
-              Our Products
+              {t('productsPage.hero.badge')}
             </Badge>
             <motion.h1 
               className="text-5xl md:text-6xl font-bold mb-6"
@@ -242,7 +250,7 @@ export default function Products() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
             >
-              Comprehensive Fire Safety Solutions
+              {t('productsPage.hero.title')}
             </motion.h1>
             <motion.p 
               className="text-xl md:text-2xl max-w-3xl text-white/95"
@@ -250,11 +258,11 @@ export default function Products() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
             >
-              ISO 9001 certified fire extinguishers and equipment manufactured to Egyptian and international standards
+              {t('productsPage.hero.description')}
             </motion.p>
           </div>
         </div>
-      </section>
+      </motion.section>
 
       {/* Products Section */}
       <section className="py-20 md:py-32">
@@ -262,31 +270,24 @@ export default function Products() {
           <Tabs defaultValue="portable" className="w-full">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.5 }}
               transition={{ duration: 0.6, delay: 0.3 }}
             >
               <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 mb-12 h-auto gap-2">
-                <TabsTrigger value="portable" className="text-sm py-4 px-2">
-                  Portable Extinguishers
-                </TabsTrigger>
-                <TabsTrigger value="wheeled" className="text-sm py-4 px-2">
-                  Wheeled Units
-                </TabsTrigger>
-                <TabsTrigger value="cabinets" className="text-sm py-4 px-2">
-                  Fire Cabinets
-                </TabsTrigger>
-                <TabsTrigger value="automatic" className="text-sm py-4 px-2">
-                  Automatic Systems
-                </TabsTrigger>
+                <TabsTrigger value="portable" className="text-sm py-4 px-2">{t('productsPage.tabs.portable')}</TabsTrigger>
+                <TabsTrigger value="wheeled" className="text-sm py-4 px-2">{t('productsPage.tabs.wheeled')}</TabsTrigger>
+                <TabsTrigger value="cabinets" className="text-sm py-4 px-2">{t('productsPage.tabs.cabinets')}</TabsTrigger>
+                <TabsTrigger value="automatic" className="text-sm py-4 px-2">{t('productsPage.tabs.automatic')}</TabsTrigger>
               </TabsList>
             </motion.div>
 
-            {productCategories.map((category, categoryIndex) => (
+            {productCategories.map((category) => (
               <TabsContent key={category.id} value={category.id} className="space-y-12">
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: categoryIndex * 0.1 }}
+                  transition={{ duration: 0.6 }}
                 >
                   {/* Category Hero Section */}
                   <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
@@ -320,7 +321,8 @@ export default function Products() {
                         key={product.name}
                         className="grid md:grid-cols-2 gap-12 items-start"
                         initial={{ opacity: 0, y: 50 }}
-                        animate={{ opacity: 1, y: 0 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.2 }}
                         transition={{ duration: 0.6, delay: productIndex * 0.2 }}
                       >
                         {/* Product Gallery */}
@@ -345,7 +347,7 @@ export default function Products() {
                             <div className="flex items-start gap-4">
                               <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                               <div>
-                                <div className="font-bold text-lg mb-1">Available Capacities</div>
+                                <div className="font-bold text-lg mb-1">{t('productsPage.details.capacities')}</div>
                                 <div className="text-muted-foreground text-lg">{product.capacities}</div>
                               </div>
                             </div>
@@ -353,7 +355,7 @@ export default function Products() {
                             <div className="flex items-start gap-4">
                               <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                               <div>
-                                <div className="font-bold text-lg mb-2">Fire Class Rating</div>
+                                <div className="font-bold text-lg mb-2">{t('productsPage.details.fireClass')}</div>
                                 <Badge variant="outline" className="text-base px-4 py-2">
                                   Class {product.fireClass}
                                 </Badge>
@@ -363,7 +365,7 @@ export default function Products() {
                             <div className="flex items-start gap-4">
                               <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                               <div>
-                                <div className="font-bold text-lg mb-1">Standards Compliance</div>
+                                <div className="font-bold text-lg mb-1">{t('productsPage.details.standards')}</div>
                                 <div className="text-sm text-muted-foreground">{product.standard}</div>
                               </div>
                             </div>
@@ -371,7 +373,7 @@ export default function Products() {
                             <div className="flex items-start gap-4">
                               <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                               <div>
-                                <div className="font-bold text-lg mb-1">Certification</div>
+                                <div className="font-bold text-lg mb-1">{t('productsPage.details.certification')}</div>
                                 <div className="flex items-center gap-2">
                                   <Award className="w-5 h-5 text-primary" />
                                   <span className="text-muted-foreground">{product.certification}</span>
@@ -382,7 +384,7 @@ export default function Products() {
                             <div className="flex items-start gap-4">
                               <CheckCircle className="h-6 w-6 text-primary mt-1 flex-shrink-0" />
                               <div>
-                                <div className="font-bold text-lg mb-2">Key Features</div>
+                                <div className="font-bold text-lg mb-2">{t('productsPage.details.features')}</div>
                                 <ul className="space-y-2">
                                   {product.features.map((feature, idx) => (
                                     <li key={idx} className="text-muted-foreground flex items-start gap-2">
@@ -402,7 +404,7 @@ export default function Products() {
                               className="flex-1"
                             >
                               <Button asChild size="lg" className="w-full text-lg py-6">
-                                <Link href="/contact">Request Quote</Link>
+                                <Link href="/contact">{t('productsPage.details.ctaQuote')}</Link>
                               </Button>
                             </motion.div>
                             <motion.div
@@ -412,7 +414,7 @@ export default function Products() {
                             >
                               <Button variant="outline" size="lg" className="w-full text-lg py-6">
                                 <FileText className="mr-2 h-5 w-5" />
-                                Download Specs
+                                {t('productsPage.details.ctaSpecs')}
                               </Button>
                             </motion.div>
                           </div>
@@ -433,15 +435,17 @@ export default function Products() {
           <motion.h2 
             className="text-4xl md:text-5xl font-bold mb-6"
             initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.6 }}
           >
-            Need Help Choosing?
+            {t('home.cta.title')}
           </motion.h2>
           <motion.p 
             className="text-xl md:text-2xl mb-10 text-white/90 max-w-3xl mx-auto"
             initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             Our fire safety experts are ready to help you select the right equipment for your facility
@@ -449,7 +453,8 @@ export default function Products() {
           <motion.div 
             className="flex flex-col sm:flex-row gap-6 justify-center"
             initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
@@ -461,7 +466,7 @@ export default function Products() {
               <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-primary font-bold text-lg px-12 py-7">
                 <a href="tel:+20224180101">
                   <Phone className="mr-2 h-5 w-5" />
-                  Call: +20 2 24180101
+                  {t('home.cta.ctaSecondary')}
                 </a>
               </Button>
             </motion.div>

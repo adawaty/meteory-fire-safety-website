@@ -9,8 +9,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
 import { MapPin, Phone, Mail, Clock, Globe } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
 
 export default function Contact() {
+  const { t } = useTranslation();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -22,7 +25,7 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    toast.success("Thank you! We'll contact you soon.");
+    toast.success(t('contactPage.form.success'));
     setFormData({
       name: "",
       email: "",
@@ -45,86 +48,99 @@ export default function Contact() {
   const contactInfo = [
     {
       icon: MapPin,
-      title: "Head Office",
-      details: ["81 Joseph Tito Street", "El Nozha, Cairo", "Egypt"],
+      title: t('contactPage.info.office'),
+      details: t('contactPage.info.officeAddress', { returnObjects: true }) as string[],
     },
     {
       icon: Phone,
-      title: "Phone",
+      title: t('contactPage.info.phone'),
       details: ["+20 2 22905050"],
       link: "tel:+20222905050",
     },
     {
       icon: Mail,
-      title: "Email",
+      title: t('contactPage.info.email'),
       details: ["info@meteory-eg.com"],
       link: "mailto:info@meteory-eg.com",
     },
     {
       icon: Clock,
-      title: "Business Hours",
-      details: ["Sunday - Thursday: 9:00 AM - 5:00 PM", "Friday - Saturday: Closed"],
+      title: t('contactPage.info.hours'),
+      details: t('contactPage.info.hoursDetails', { returnObjects: true }) as string[],
     },
   ];
 
   const locations = [
     {
-      country: "Egypt",
-      city: "Cairo (Head Office)",
-      address: "81 Joseph Tito Street, El Nozha",
+      country: t('contactPage.locations.egypt'),
+      city: t('contactPage.locations.cairo'),
+      address: t('contactPage.locations.cairoAddress'),
     },
     {
-      country: "UAE",
-      city: "Dubai",
-      address: "International presence",
+      country: t('contactPage.locations.uae'),
+      city: t('contactPage.locations.dubai'),
+      address: t('contactPage.locations.international'),
     },
     {
-      country: "Spain",
-      city: "Madrid",
-      address: "International presence",
+      country: t('contactPage.locations.spain'),
+      city: t('contactPage.locations.madrid'),
+      address: t('contactPage.locations.international'),
     },
   ];
+
+  const sectionVariants = {
+    hidden: { opacity: 0, y: 50 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: "easeOut" } },
+  };
 
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-20">
+      <motion.section 
+        className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-20"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.8 }}
+      >
         <div className="container">
-          <Badge className="mb-4 bg-white/20 text-white border-white/30">Contact Us</Badge>
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Get in Touch</h1>
-          <p className="text-xl max-w-3xl text-white/90">
-            Have questions about our products or need a custom fire safety solution? Our team of
-            experts is here to help.
-          </p>
+          <Badge className="mb-4 bg-white/20 text-white border-white/30">{t('contactPage.hero.badge')}</Badge>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">{t('contactPage.hero.title')}</h1>
+          <p className="text-xl max-w-3xl text-white/90">{t('contactPage.hero.description')}</p>
         </div>
-      </section>
+      </motion.section>
 
       {/* Contact Form & Info */}
-      <section className="py-16 md:py-24">
+      <motion.section 
+        className="py-16 md:py-24"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
         <div className="container">
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Contact Form */}
             <div>
-              <h2 className="text-3xl font-bold mb-6">Send Us a Message</h2>
+              <h2 className="text-3xl font-bold mb-6">{t('contactPage.form.title')}</h2>
               <Card className="border-none shadow-xl">
                 <CardContent className="p-8">
                   <form onSubmit={handleSubmit} className="space-y-6">
                     <div className="grid md:grid-cols-2 gap-4">
                       <div>
-                        <Label htmlFor="name">Full Name *</Label>
+                        <Label htmlFor="name">{t('contactPage.form.name')}</Label>
                         <Input
                           id="name"
                           name="name"
                           value={formData.name}
                           onChange={handleChange}
                           required
-                          placeholder="John Doe"
+                          placeholder={t('contactPage.form.namePlaceholder')}
                         />
                       </div>
                       <div>
-                        <Label htmlFor="email">Email *</Label>
+                        <Label htmlFor="email">{t('contactPage.form.email')}</Label>
                         <Input
                           id="email"
                           name="email"
@@ -132,37 +148,37 @@ export default function Contact() {
                           value={formData.email}
                           onChange={handleChange}
                           required
-                          placeholder="john@example.com"
+                          placeholder={t('contactPage.form.emailPlaceholder')}
                         />
                       </div>
                     </div>
 
                     <div className="grid md:grid-cols-2 gap-4">
                       <div>
-                        <Label htmlFor="phone">Phone Number</Label>
+                        <Label htmlFor="phone">{t('contactPage.form.phone')}</Label>
                         <Input
                           id="phone"
                           name="phone"
                           type="tel"
                           value={formData.phone}
                           onChange={handleChange}
-                          placeholder="+20 XXX XXX XXXX"
+                          placeholder={t('contactPage.form.phonePlaceholder')}
                         />
                       </div>
                       <div>
-                        <Label htmlFor="company">Company Name</Label>
+                        <Label htmlFor="company">{t('contactPage.form.company')}</Label>
                         <Input
                           id="company"
                           name="company"
                           value={formData.company}
                           onChange={handleChange}
-                          placeholder="Your Company"
+                          placeholder={t('contactPage.form.companyPlaceholder')}
                         />
                       </div>
                     </div>
 
                     <div>
-                      <Label htmlFor="industry">Industry</Label>
+                      <Label htmlFor="industry">{t('contactPage.form.industry')}</Label>
                       <select
                         id="industry"
                         name="industry"
@@ -170,7 +186,7 @@ export default function Contact() {
                         onChange={handleChange}
                         className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                       >
-                        <option value="">Select an industry</option>
+                        <option value="">{t('contactPage.form.selectIndustry')}</option>
                         <option value="healthcare">Healthcare</option>
                         <option value="aviation">Aviation</option>
                         <option value="hospitality">Hospitality</option>
@@ -185,7 +201,7 @@ export default function Contact() {
                     </div>
 
                     <div>
-                      <Label htmlFor="message">Message *</Label>
+                      <Label htmlFor="message">{t('contactPage.form.message')}</Label>
                       <Textarea
                         id="message"
                         name="message"
@@ -193,12 +209,12 @@ export default function Contact() {
                         onChange={handleChange}
                         required
                         rows={6}
-                        placeholder="Tell us about your fire safety needs..."
+                        placeholder={t('contactPage.form.messagePlaceholder')}
                       />
                     </div>
 
                     <Button type="submit" size="lg" className="w-full">
-                      Send Message
+                      {t('contactPage.form.submit')}
                     </Button>
                   </form>
                 </CardContent>
@@ -207,7 +223,7 @@ export default function Contact() {
 
             {/* Contact Information */}
             <div>
-              <h2 className="text-3xl font-bold mb-6">Contact Information</h2>
+              <h2 className="text-3xl font-bold mb-6">{t('contactPage.info.title')}</h2>
               <div className="space-y-6">
                 {contactInfo.map((info, index) => {
                   const Icon = info.icon;
@@ -247,29 +263,33 @@ export default function Contact() {
                 <Button asChild size="lg" className="w-full">
                   <a href="tel:+20222905050">
                     <Phone className="mr-2 h-5 w-5" />
-                    Call Us Now
+                    {t('contactPage.info.callButton')}
                   </a>
                 </Button>
                 <Button asChild size="lg" variant="outline" className="w-full">
                   <a href="mailto:info@meteory-eg.com">
                     <Mail className="mr-2 h-5 w-5" />
-                    Email Us
+                    {t('contactPage.info.emailButton')}
                   </a>
                 </Button>
               </div>
             </div>
           </div>
         </div>
-      </section>
+      </motion.section>
 
       {/* Locations */}
-      <section className="py-16 bg-muted">
+      <motion.section 
+        className="py-16 bg-muted"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Locations</h2>
-            <p className="text-xl text-muted-foreground">
-              Serving customers across Egypt, Africa, and internationally
-            </p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('contactPage.locations.title')}</h2>
+            <p className="text-xl text-muted-foreground">{t('contactPage.locations.description')}</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
@@ -286,39 +306,43 @@ export default function Contact() {
           </div>
 
           <div className="text-center mt-12">
-            <p className="text-lg text-muted-foreground">
-              Distribution network across <strong>17 governorates in Egypt</strong> and expanding
-              internationally
-            </p>
+            <p 
+              className="text-lg text-muted-foreground"
+              dangerouslySetInnerHTML={{ __html: t('contactPage.locations.network') }}
+            />
           </div>
         </div>
-      </section>
+      </motion.section>
 
       {/* Map Section */}
-      <section className="py-16">
+      <motion.section 
+        className="py-16"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
         <div className="container">
           <Card className="overflow-hidden border-none shadow-xl">
             <div className="aspect-video bg-muted flex items-center justify-center">
               <div className="text-center p-8">
                 <MapPin className="h-16 w-16 mx-auto mb-4 text-primary" />
-                <h3 className="text-2xl font-bold mb-2">Visit Our Head Office</h3>
-                <p className="text-muted-foreground mb-4">
-                  81 Joseph Tito Street, El Nozha, Cairo, Egypt
-                </p>
+                <h3 className="text-2xl font-bold mb-2">{t('contactPage.map.title')}</h3>
+                <p className="text-muted-foreground mb-4">{t('contactPage.map.address')}</p>
                 <Button asChild>
                   <a
                     href="https://maps.google.com/?q=81+Joseph+Tito+Street+El+Nozha+Cairo+Egypt"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Open in Google Maps
+                    {t('contactPage.map.button')}
                   </a>
                 </Button>
               </div>
             </div>
           </Card>
         </div>
-      </section>
+      </motion.section>
 
       <Footer />
     </div>

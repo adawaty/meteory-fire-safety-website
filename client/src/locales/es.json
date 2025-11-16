@@ -12,103 +12,8 @@
       "industries": "Industrias",
       "contact": "Contacto"
     },
-    "cta": "Cotización Gratuita"
-  },
-  "hero": {
-    "badge": "Confianza desde 1979 | Certificado ISO 9001",
-    "title": "Soluciones Premier de Seguridad Contra Incendios de Egipto",
-    "subtitle": "Proteja Su Negocio, Salve Vidas, Garantice el Cumplimiento",
-    "description": "Ofrecemos equipos de seguridad contra incendios y soluciones integradas de clase mundial para los mercados egipcio e internacional",
-    "ctaPrimary": "Obtenga Cotización Gratuita Ahora",
-    "ctaSecondary": "Llame Ahora",
-    "trustBadges": {
-      "iso": "Certificado ISO 9001",
-      "experience": "Más de 45 Años de Experiencia",
-      "clients": "Más de 1000 Clientes Satisfechos"
-    }
-  },
-  "welcome": {
-    "badge": "Nuestros Productos",
-    "title": "Equipos de Seguridad Contra Incendios de Clase Mundial",
-    "description": "Ofrecemos productos certificados fabricados en fábricas egipcias e internacionales, cumpliendo con los más altos estándares de seguridad"
-  },
-  "products": {
-    "dryPowder": {
-      "title": "Extintores de Polvo Seco",
-      "description": "Protección versátil para incendios de Clase A, B y C"
-    },
-    "co2": {
-      "title": "Extintores de CO2",
-      "description": "Protección con agente limpio para equipos eléctricos y sensibles"
-    },
-    "foam": {
-      "title": "Extintores de Espuma",
-      "description": "Supresión efectiva para incendios de líquidos inflamables"
-    },
-    "wheeled": {
-      "title": "Unidades con Ruedas",
-      "description": "Soluciones móviles de alta capacidad para combatir incendios"
-    },
-    "cabinets": {
-      "title": "Gabinetes Contra Incendios",
-      "description": "Sistemas profesionales de almacenamiento y protección"
-    },
-    "automatic": {
-      "title": "Sistemas Automáticos",
-      "description": "Tecnología avanzada de supresión automática de incendios"
-    },
-    "hoseReel": {
-      "title": "Carrete de Manguera",
-      "description": "Sistemas completos de carretes de manguera para respuesta rápida"
-    },
-    "systems": {
-      "title": "Sistemas de Supresión",
-      "description": "Protección integrada contra incendios para instalaciones grandes"
-    }
-  },
-  "showcase": {
-    "badge": "Exhibición de Productos",
-    "title": "Productos de Seguridad Contra Incendios Meteory",
-    "description": "Gama completa de extintores y equipos de seguridad"
-  },
-  "categories": {
-    "portable": "Extintores Portátiles",
-    "wheeled": "Unidades con Ruedas",
-    "cabinets": "Gabinetes Contra Incendios",
-    "automatic": "Sistemas Automáticos"
-  },
-  "ceo": {
-    "badge": "Mensaje de Liderazgo",
-    "quote": "La Mejor Protección es más que un eslogan. Es una forma de vida para METEORY. Mantenerlo seguro y proteger su propiedad es nuestro negocio. METEORY ha sido reconocida como líder completo en el negocio de la seguridad a largo plazo. Somos amigables con el medio ambiente y devolvemos a las comunidades a las que servimos. Es un privilegio de nuestra empresa ser parte de la seguridad de las personas y empresas de Egipto.",
-    "name": "Waleed A. Diab",
-    "title": "CEO y Fundador"
-  },
-  "industries": {
-    "badge": "Industrias que Servimos",
-    "title": "Soluciones Integrales de Seguridad Contra Incendios",
-    "description": "Protección especializada contra incendios para cada sector",
-    "healthcare": "Instalaciones de Salud",
-    "aviation": "Aviación",
-    "hospitality": "Hospitalidad",
-    "power": "Generación de Energía",
-    "oilGas": "Petróleo y Gas",
-    "construction": "Construcción",
-    "telecom": "Telecomunicaciones y Centros de Datos",
-    "cultural": "Propiedades Culturales",
-    "education": "Educación",
-    "transportation": "Transporte",
-    "government": "Gobierno"
-  },
-  "certifications": {
-    "badge": "Aseguramiento de Calidad",
-    "title": "Excelencia Certificada",
-    "description": "Estándares de calidad internacional y cumplimiento egipcio"
-  },
-  "cta": {
-    "title": "¿Listo para Proteger Su Negocio?",
-    "description": "Obtenga una consulta gratuita y una solución personalizada de seguridad contra incendios",
-    "button": "Obtenga Cotización Gratuita",
-    "phone": "Llame: +20 2 2262 2127"
+    "cta": "Obtener Cotización",
+    "subtitle": "Soluciones de Seguridad Contra Incendios"
   },
   "footer": {
     "description": "Fabricante y proveedor líder de equipos de seguridad contra incendios de Egipto desde 1979. Calidad certificada ISO 9001.",
@@ -118,7 +23,7 @@
     "about": "Nosotros",
     "contact": "Contacto",
     "contactInfo": "Información de Contacto",
-    "address": "81 Calle Joseph Tito, El Nozha, El Cairo, Egipto",
+    "address": "81 Joseph Tito Street, El Nozha, El Cairo, Egipto",
     "phone": "+20 2 2262 2127",
     "email": "info@meteory-eg.com",
     "newsletter": "Boletín",
@@ -129,42 +34,199 @@
     "privacy": "Política de Privacidad",
     "terms": "Términos de Servicio"
   },
-  "about": {
-    "title": "Acerca de Meteory",
-    "history": {
-      "title": "Nuestra Historia",
-      "content": "Meteory ha estado a la vanguardia de la seguridad contra incendios en Egipto desde la década de 1970. Comenzando como distribuidor en 1980, establecimos nuestra propia instalación de fabricación en 1986, convirtiéndonos en uno de los principales fabricantes de equipos de seguridad contra incendios de Egipto."
+  "home": {
+    "hero": {
+      "badge": "✓ Certificado ISO 9001 | +45 Años de Excelencia",
+      "title": "Soluciones de Seguridad Contra Incendios de Primera en Egipto",
+      "subtitle1": "Proteja su Negocio, Salve Vidas, Asegure el Cumplimiento",
+      "subtitle2": "Con la confianza de más de 1000 empresas egipcias. Sistemas completos de protección contra incendios, equipos certificados y servicios de instalación expertos.",
+      "ctaPrimary": "Obtener Cotización Gratis Ahora",
+      "ctaSecondary": "Llamar Ahora",
+      "certifications": [
+        "Certificado ISO 9001",
+        "Aprobado por LPCB",
+        "Cumple con Normas Europeas",
+        "Normas de Calidad Egipcias"
+      ]
     },
-    "vision": {
-      "title": "Nuestra Visión",
-      "content": "Ser reconocidos como el proveedor líder de soluciones de seguridad contra incendios en Egipto y Oriente Medio, estableciendo el estándar de calidad, innovación y servicio al cliente."
+    "stats": {
+      "workingHours": "Horas de Trabajo",
+      "certificates": "Certificados de Calidad",
+      "foundationYear": "Año de Fundación",
+      "products": "Productos"
     },
-    "mission": {
-      "title": "Nuestra Misión",
-      "content": "Proteger vidas y propiedades proporcionando equipos de seguridad contra incendios y soluciones integradas de clase mundial, manteniendo los más altos estándares de calidad y satisfacción del cliente."
+    "productShowcase": {
+      "badge": "Nuestros Productos",
+      "title": "Equipos de Seguridad Contra Incendios de Clase Mundial",
+      "description": "Productos certificados ISO 9001 fabricados según las normas egipcias e internacionales",
+      "cta": "Ver Todos los Productos"
+    },
+    "productCategories": {
+      "portable": "Extintores Portátiles",
+      "wheeled": "Unidades con Ruedas",
+      "cabinets": "Gabinetes de Incendios",
+      "automatic": "Sistemas Automáticos",
+      "productsCount": "{{count}} Productos"
+    },
+    "ceo": {
+      "quote": "<strong>La Mejor Protección</strong> es más que un eslogan, es una forma de vida para METEORY. Mantenerlo seguro y su propiedad protegida es nuestro negocio. METEORY ha sido reconocido como el líder indiscutible en seguridad, con una red global que abarca más de 10 países. Construimos nuestro negocio a largo plazo. Somos amigables con el medio ambiente y devolvemos a las comunidades en las que residimos como reconocimiento a nuestro destacado crecimiento.",
+      "name": "Waleed A. Diab",
+      "title": "Director Ejecutivo"
+    },
+    "industries": {
+      "badge": "Industrias que Servimos",
+      "title": "Soluciones Integrales de Seguridad Contra Incendios",
+      "description": "Protegiendo empresas en todos los principales sectores de Egipto y África",
+      "cta": "Ver Todas las Soluciones"
+    },
+    "cta": {
+      "title": "¿Listo para Proteger su Negocio?",
+      "description": "Obtenga una consulta y cotización gratuitas de los principales expertos en seguridad contra incendios de Egipto",
+      "ctaPrimary": "Obtener Cotización Gratis",
+      "ctaSecondary": "Llamar: +20 2 24180101"
     }
   },
-  "contact": {
-    "title": "Contáctenos",
-    "getInTouch": "Póngase en Contacto",
-    "description": "¿Tiene preguntas? Estamos aquí para ayudar con todas sus necesidades de seguridad contra incendios.",
-    "form": {
-      "name": "Nombre Completo",
-      "email": "Correo Electrónico",
-      "phone": "Número de Teléfono",
-      "company": "Nombre de la Empresa",
-      "message": "Mensaje",
-      "submit": "Enviar Mensaje"
+  "productsPage": {
+    "hero": {
+      "badge": "Nuestros Productos",
+      "title": "Soluciones Integrales de Seguridad Contra Incendios",
+      "description": "Extintores y equipos de incendios certificados ISO 9001 fabricados según las normas egipcias e internacionales"
     },
-    "office": "Oficina Principal",
-    "hours": "Horario Comercial",
-    "hoursText": "Domingo - Jueves: 9:00 AM - 5:00 PM"
+    "tabs": {
+      "portable": "Extintores Portátiles",
+      "wheeled": "Unidades con Ruedas",
+      "cabinets": "Gabinetes de Incendios",
+      "automatic": "Sistemas Automáticos"
+    },
+    "details": {
+      "capacities": "Capacidades Disponibles",
+      "fireClass": "Clasificación de Clase de Fuego",
+      "standards": "Cumplimiento de Normas",
+      "certification": "Certificación",
+      "features": "Características Clave",
+      "ctaQuote": "Solicitar Cotización",
+      "ctaSpecs": "Descargar Especificaciones"
+    }
   },
-  "common": {
-    "learnMore": "Más Información",
-    "viewAll": "Ver Todos los Productos",
-    "getQuote": "Obtener Cotización",
-    "contactUs": "Contáctenos",
-    "readMore": "Leer Más"
+  "industriesPage": {
+    "hero": {
+      "title": "Soluciones de Seguridad Contra Incendios Específicas de la Industria",
+      "description": "Sistemas de protección contra incendios a medida diseñados para los desafíos únicos y los requisitos regulatorios de su industria",
+      "ctaConsultation": "Obtener Consulta de la Industria",
+      "ctaGuide": "Descargar Guía de la Industria"
+    },
+    "grid": {
+      "title": "Industrias que Servimos",
+      "description": "Seleccione una industria para conocer los desafíos específicos de seguridad contra incendios y nuestras soluciones especializadas",
+      "learnMore": "Saber Más"
+    },
+    "details": {
+      "title": "Soluciones de Seguridad Contra Incendios para {{industryName}}",
+      "challengesTitle": "Desafíos de la Industria",
+      "solutionsTitle": "Nuestras Soluciones",
+      "productsTitle": "Productos Recomendados para {{industryName}}",
+      "productCta": "Ver Detalles",
+      "ctaTitle": "¿Listo para Proteger su Instalación de {{industryName}}?",
+      "ctaDescription": "Obtenga una consulta gratuita con nuestros expertos en seguridad contra incendios y reciba una solución personalizada para su instalación",
+      "ctaPrimary": "Solicitar Consulta Gratuita",
+      "ctaSecondary": "📞 Llamar: +20 2 2262 2127"
+    },
+    "whyUs": {
+      "title": "Por qué las Empresas Líderes de Egipto Eligen Meteory",
+      "experience": "Años de Experiencia",
+      "experienceSub": "Sirviendo a las industrias egipcias desde 1979",
+      "quality": "Calidad Certificada",
+      "qualitySub": "Normas de calidad internacionales",
+      "projects": "Proyectos Completados",
+      "projectsSub": "En todas las principales industrias"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "badge": "Sobre Nosotros",
+      "title": "Más de 45 Años de Excelencia en Seguridad Contra Incendios",
+      "description": "Fabricante líder de productos contra incendios y proveedor de soluciones integradas en Egipto, África y más allá."
+    },
+    "overview": {
+      "title": "Quiénes Somos",
+      "p1": "Meteory es un fabricante egipcio de productos contra incendios y un proveedor de soluciones integradas. Con raíces que se remontan a la década de 1970, la empresa se convirtió en un distribuidor e importador especializado de productos de Italia y Alemania en 1980. Para 1986, Meteory construyó su fábrica con líneas de ensamblaje de última generación para fabricar y comercializar extintores de incendios para cubrir la creciente demanda en el mercado egipcio.",
+      "p2": "A través de la mejora continua, Meteory adquirió tecnología y experiencia internacional y lanzó su laboratorio insignia con un enfoque en las medidas de calidad más estrictas. Esto llevó a que Meteory obtuviera la certificación ISO 9001 con esfuerzos continuos para cumplir y superar más estándares y certificados de calidad internacionales.",
+      "p3": "La empresa se convirtió en una de las 3 principales del mercado. Se estableció un nuevo objetivo con la adición de nuevos productos y soluciones para convertirse en un proveedor regional de soluciones integradas contra incendios. La línea de productos de Meteory ahora cubre ESPUMA, AEROSOL, ROCIADORES DE AGUA, ROCIADORES, CO2, FM 200 y todo tipo de gabinetes contra incendios.",
+      "stat1": "Años de Experiencia",
+      "stat2": "Países Atendidos",
+      "stat3": "Certificados de Calidad",
+      "stat4": "Horas de Trabajo"
+    },
+    "missionVision": {
+      "missionTitle": "Nuestra Misión",
+      "missionText": "\"Mejora continua con convergencia de soluciones totales para su tranquilidad.\"",
+      "visionTitle": "Nuestra Visión",
+      "visionText": "\"Trabajamos duro todos los días para mantenerlo seguro. Para crear un mañana mejor y más seguro.\""
+    },
+    "journey": {
+      "title": "Nuestra Trayectoria",
+      "description": "Hitos clave en nuestros más de 45 años de historia"
+    },
+    "partners": {
+      "title": "Nuestros Socios Estratégicos",
+      "description": "Colaborando con líderes mundiales en tecnología de seguridad contra incendios"
+    },
+    "certifications": {
+      "title": "Calidad y Certificaciones",
+      "description": "Cumpliendo y superando los estándares internacionales"
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "badge": "Contáctenos",
+      "title": "Póngase en Contacto",
+      "description": "¿Tiene preguntas sobre nuestros productos o necesita una solución de seguridad contra incendios personalizada? Nuestro equipo de expertos está aquí para ayudar."
+    },
+    "form": {
+      "title": "Envíenos un Mensaje",
+      "name": "Nombre Completo *",
+      "namePlaceholder": "Juan Pérez",
+      "email": "Correo Electrónico *",
+      "emailPlaceholder": "juan@ejemplo.com",
+      "phone": "Número de Teléfono",
+      "phonePlaceholder": "+20 XXX XXX XXXX",
+      "company": "Nombre de la Empresa",
+      "companyPlaceholder": "Su Empresa",
+      "industry": "Industria",
+      "selectIndustry": "Seleccione una industria",
+      "message": "Mensaje *",
+      "messagePlaceholder": "Cuéntenos sobre sus necesidades de seguridad contra incendios...",
+      "submit": "Enviar Mensaje",
+      "success": "¡Gracias! Nos pondremos en contacto con usted pronto."
+    },
+    "info": {
+      "title": "Información de Contacto",
+      "office": "Oficina Principal",
+      "officeAddress": ["81 Joseph Tito Street", "El Nozha, El Cairo", "Egipto"],
+      "phone": "Teléfono",
+      "email": "Correo Electrónico",
+      "hours": "Horario de Oficina",
+      "hoursDetails": ["Domingo - Jueves: 9:00 AM - 5:00 PM", "Viernes - Sábado: Cerrado"],
+      "callButton": "Llámenos Ahora",
+      "emailButton": "Envíenos un Correo"
+    },
+    "locations": {
+      "title": "Nuestras Ubicaciones",
+      "description": "Atendiendo a clientes en todo Egipto, África e internacionalmente",
+      "egypt": "Egipto",
+      "cairo": "El Cairo (Oficina Principal)",
+      "cairoAddress": "81 Joseph Tito Street, El Nozha",
+      "uae": "EAU",
+      "dubai": "Dubái",
+      "international": "Presencia internacional",
+      "spain": "España",
+      "madrid": "Madrid",
+      "network": "Red de distribución en <strong>17 gobernaciones en Egipto</strong> y en expansión internacional"
+    },
+    "map": {
+      "title": "Visite Nuestra Oficina Principal",
+      "address": "81 Joseph Tito Street, El Nozha, El Cairo, Egipto",
+      "button": "Abrir en Google Maps"
+    }
   }
 }

@@ -12,103 +12,8 @@
       "industries": "Industries",
       "contact": "Contact"
     },
-    "cta": "Get Free Quote"
-  },
-  "hero": {
-    "badge": "Trusted Since 1979 | ISO 9001 Certified",
-    "title": "Egypt's Premier Fire Safety Solutions",
-    "subtitle": "Protect Your Business, Save Lives, Ensure Compliance",
-    "description": "We deliver world-class fire safety equipment and integrated solutions to Egyptian and international markets",
-    "ctaPrimary": "Get Free Quote Now",
-    "ctaSecondary": "Call Now",
-    "trustBadges": {
-      "iso": "ISO 9001 Certified",
-      "experience": "45+ Years Experience",
-      "clients": "1000+ Satisfied Clients"
-    }
-  },
-  "welcome": {
-    "badge": "Our Products",
-    "title": "World-Class Fire Safety Equipment",
-    "description": "We offer certified products manufactured in Egyptian and international factories, meeting the highest safety standards"
-  },
-  "products": {
-    "dryPowder": {
-      "title": "Dry Powder Extinguishers",
-      "description": "Versatile fire protection for Class A, B, and C fires"
-    },
-    "co2": {
-      "title": "CO2 Extinguishers",
-      "description": "Clean agent protection for electrical and sensitive equipment"
-    },
-    "foam": {
-      "title": "Foam Extinguishers",
-      "description": "Effective suppression for flammable liquid fires"
-    },
-    "wheeled": {
-      "title": "Wheeled Units",
-      "description": "High-capacity mobile firefighting solutions"
-    },
-    "cabinets": {
-      "title": "Fire Cabinets",
-      "description": "Professional storage and protection systems"
-    },
-    "automatic": {
-      "title": "Automatic Systems",
-      "description": "Advanced automatic fire suppression technology"
-    },
-    "hoseReel": {
-      "title": "Fire Hose Reel",
-      "description": "Complete hose reel systems for rapid response"
-    },
-    "systems": {
-      "title": "Suppression Systems",
-      "description": "Integrated fire protection for large facilities"
-    }
-  },
-  "showcase": {
-    "badge": "Product Showcase",
-    "title": "Meteory Fire Safety Products",
-    "description": "Comprehensive range of fire extinguishers and safety equipment"
-  },
-  "categories": {
-    "portable": "Portable Extinguishers",
-    "wheeled": "Wheeled Units",
-    "cabinets": "Fire Cabinets",
-    "automatic": "Automatic Systems"
-  },
-  "ceo": {
-    "badge": "Leadership Message",
-    "quote": "Best Protection is more than just a slogan. It is a way of life for METEORY. Keeping you safe and your property secured is our business. We METEORY has been recognized as the complete leader in the safety business for the long-term. We are friendly to the environment and give back to the communities in which we serve. It is a privilege of our company to be a part of the safety of the people and businesses of Egypt.",
-    "name": "Waleed A. Diab",
-    "title": "CEO & Founder"
-  },
-  "industries": {
-    "badge": "Industries We Serve",
-    "title": "Comprehensive Fire Safety Solutions",
-    "description": "Specialized fire protection for every sector",
-    "healthcare": "Healthcare Facilities",
-    "aviation": "Aviation",
-    "hospitality": "Hospitality",
-    "power": "Power Generation",
-    "oilGas": "Oil & Gas",
-    "construction": "Construction",
-    "telecom": "Telecom & Data Centers",
-    "cultural": "Cultural Properties",
-    "education": "Education",
-    "transportation": "Transportation",
-    "government": "Government"
-  },
-  "certifications": {
-    "badge": "Quality Assurance",
-    "title": "Certified Excellence",
-    "description": "International quality standards and Egyptian compliance"
-  },
-  "cta": {
-    "title": "Ready to Protect Your Business?",
-    "description": "Get a free consultation and customized fire safety solution",
-    "button": "Get Free Quote",
-    "phone": "Call: +20 2 2262 2127"
+    "cta": "Get Free Quote",
+    "subtitle": "Fire Safety Solutions"
   },
   "footer": {
     "description": "Egypt's leading manufacturer and provider of fire safety equipment since 1979. ISO 9001 certified quality.",
@@ -129,42 +34,199 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service"
   },
-  "about": {
-    "title": "About Meteory",
-    "history": {
-      "title": "Our History",
-      "content": "Meteory has been at the forefront of fire safety in Egypt since the 1970s. Starting as a distributor in 1980, we established our own manufacturing facility in 1986, becoming one of Egypt's premier fire safety equipment manufacturers."
+  "home": {
+    "hero": {
+      "badge": "✓ ISO 9001 Certified | 45+ Years Excellence",
+      "title": "Egypt's Premier Fire Safety Solutions",
+      "subtitle1": "Protect Your Business, Save Lives, Ensure Compliance",
+      "subtitle2": "Trusted by 1000+ Egyptian businesses. Complete fire protection systems, certified equipment, and expert installation services.",
+      "ctaPrimary": "Get Free Quote Now",
+      "ctaSecondary": "Call Now",
+      "certifications": [
+        "ISO 9001 Certified",
+        "LPCB Approved",
+        "European Standards Compliant",
+        "Egyptian Quality Standards"
+      ]
     },
-    "vision": {
-      "title": "Our Vision",
-      "content": "To be recognized as the leading fire safety solutions provider in Egypt and the Middle East, setting the standard for quality, innovation, and customer service."
+    "stats": {
+      "workingHours": "Working Hours",
+      "certificates": "Quality Certificates",
+      "foundationYear": "Year of Foundation",
+      "products": "Products"
     },
-    "mission": {
-      "title": "Our Mission",
-      "content": "To protect lives and property by providing world-class fire safety equipment and integrated solutions, while maintaining the highest standards of quality and customer satisfaction."
+    "productShowcase": {
+      "badge": "Our Products",
+      "title": "World-Class Fire Safety Equipment",
+      "description": "ISO 9001 certified products manufactured to Egyptian and international standards",
+      "cta": "View All Products"
+    },
+    "productCategories": {
+      "portable": "Portable Extinguishers",
+      "wheeled": "Wheeled Units",
+      "cabinets": "Fire Cabinets",
+      "automatic": "Automatic Systems",
+      "productsCount": "{{count}} Products"
+    },
+    "ceo": {
+      "quote": "<strong>Best Protection</strong> is more than just a slogan, it's a way of life for METEORY. Keeping you safe and your property secure is our business. METEORY has been recognized as the unrivaled leader in fire safety, with a global network spanning more than 10 countries. We build our business for the long term. We are friendly to the environment and give back to the communities in which we reside as a recognition of our outstanding growth.",
+      "name": "Waleed A. Diab",
+      "title": "Chief Executive Officer"
+    },
+    "industries": {
+      "badge": "Industries We Serve",
+      "title": "Comprehensive Fire Safety Solutions",
+      "description": "Protecting businesses across all major sectors in Egypt and Africa",
+      "cta": "View All Solutions"
+    },
+    "cta": {
+      "title": "Ready to Protect Your Business?",
+      "description": "Get a free consultation and quote from Egypt's leading fire safety experts",
+      "ctaPrimary": "Get Free Quote",
+      "ctaSecondary": "Call: +20 2 24180101"
     }
   },
-  "contact": {
-    "title": "Contact Us",
-    "getInTouch": "Get In Touch",
-    "description": "Have questions? We're here to help with all your fire safety needs.",
-    "form": {
-      "name": "Full Name",
-      "email": "Email Address",
-      "phone": "Phone Number",
-      "company": "Company Name",
-      "message": "Message",
-      "submit": "Send Message"
+  "productsPage": {
+    "hero": {
+      "badge": "Our Products",
+      "title": "Comprehensive Fire Safety Solutions",
+      "description": "ISO 9001 certified fire extinguishers and equipment manufactured to Egyptian and international standards"
     },
-    "office": "Head Office",
-    "hours": "Business Hours",
-    "hoursText": "Sunday - Thursday: 9:00 AM - 5:00 PM"
+    "tabs": {
+      "portable": "Portable Extinguishers",
+      "wheeled": "Wheeled Units",
+      "cabinets": "Fire Cabinets",
+      "automatic": "Automatic Systems"
+    },
+    "details": {
+      "capacities": "Available Capacities",
+      "fireClass": "Fire Class Rating",
+      "standards": "Standards Compliance",
+      "certification": "Certification",
+      "features": "Key Features",
+      "ctaQuote": "Request Quote",
+      "ctaSpecs": "Download Specs"
+    }
   },
-  "common": {
-    "learnMore": "Learn More",
-    "viewAll": "View All Products",
-    "getQuote": "Get Quote",
-    "contactUs": "Contact Us",
-    "readMore": "Read More"
+  "industriesPage": {
+    "hero": {
+      "title": "Industry-Specific Fire Safety Solutions",
+      "description": "Tailored fire protection systems designed for your industry's unique challenges and regulatory requirements",
+      "ctaConsultation": "Get Industry Consultation",
+      "ctaGuide": "Download Industry Guide"
+    },
+    "grid": {
+      "title": "Industries We Serve",
+      "description": "Select an industry to learn about specific fire safety challenges and our specialized solutions",
+      "learnMore": "Learn More"
+    },
+    "details": {
+      "title": "{{industryName}} Fire Safety Solutions",
+      "challengesTitle": "Industry Challenges",
+      "solutionsTitle": "Our Solutions",
+      "productsTitle": "Recommended Products for {{industryName}}",
+      "productCta": "View Details",
+      "ctaTitle": "Ready to Protect Your {{industryName}} Facility?",
+      "ctaDescription": "Get a free consultation with our fire safety experts and receive a customized solution for your facility",
+      "ctaPrimary": "Request Free Consultation",
+      "ctaSecondary": "📞 Call: +20 2 2262 2127"
+    },
+    "whyUs": {
+      "title": "Why Leading Egyptian Companies Choose Meteory",
+      "experience": "Years Experience",
+      "experienceSub": "Serving Egyptian industries since 1979",
+      "quality": "Certified Quality",
+      "qualitySub": "International quality standards",
+      "projects": "Projects Completed",
+      "projectsSub": "Across all major industries"
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "badge": "About Us",
+      "title": "Over 45 Years of Fire Safety Excellence",
+      "description": "Leading manufacturer of firefighting products and provider of integrated solutions across Egypt, Africa, and beyond."
+    },
+    "overview": {
+      "title": "Who We Are",
+      "p1": "Meteory is an Egyptian-based manufacturer of firefighting products and an integrated solutions provider. With roots going back to the 1970s, the company became a specialized distributor and importer of products from Italy and Germany in 1980. By 1986, Meteory built its factory with state-of-the-art assembly lines to manufacture and market fire extinguishers to cover the increasing demand in the Egyptian market.",
+      "p2": "Through continuous improvement, Meteory acquired technology and international experience and launched its flagship laboratory with focus on the stringiest quality measures. This led to Meteory becoming ISO 9001 certified with ongoing efforts to meet and exceed more international quality standards and certificates.",
+      "p3": "The company became one of the top 3 in the market. A new goal was set with adding new products and solutions to become a regional integrated firefighting solutions provider. Meteory's lineup now covers FOAM, AEROSOL, WATER SPRAY, SPRINKLER, CO2, FM 200 and all types of fire cabinets.",
+      "stat1": "Years of Experience",
+      "stat2": "Countries Served",
+      "stat3": "Quality Certificates",
+      "stat4": "Working Hours"
+    },
+    "missionVision": {
+      "missionTitle": "Our Mission",
+      "missionText": "\"Continuous improvement with total solution convergence for your peace of mind.\"",
+      "visionTitle": "Our Vision",
+      "visionText": "\"We work hard every day to make you safe. To create a better and safer tomorrow.\""
+    },
+    "journey": {
+      "title": "Our Journey",
+      "description": "Key milestones in our 45+ year history"
+    },
+    "partners": {
+      "title": "Our Strategic Partners",
+      "description": "Collaborating with global leaders in fire safety technology"
+    },
+    "certifications": {
+      "title": "Quality & Certifications",
+      "description": "Meeting and exceeding international standards"
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "badge": "Contact Us",
+      "title": "Get in Touch",
+      "description": "Have questions about our products or need a custom fire safety solution? Our team of experts is here to help."
+    },
+    "form": {
+      "title": "Send Us a Message",
+      "name": "Full Name *",
+      "namePlaceholder": "John Doe",
+      "email": "Email *",
+      "emailPlaceholder": "john@example.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "+20 XXX XXX XXXX",
+      "company": "Company Name",
+      "companyPlaceholder": "Your Company",
+      "industry": "Industry",
+      "selectIndustry": "Select an industry",
+      "message": "Message *",
+      "messagePlaceholder": "Tell us about your fire safety needs...",
+      "submit": "Send Message",
+      "success": "Thank you! We'll contact you soon."
+    },
+    "info": {
+      "title": "Contact Information",
+      "office": "Head Office",
+      "officeAddress": ["81 Joseph Tito Street", "El Nozha, Cairo", "Egypt"],
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Business Hours",
+      "hoursDetails": ["Sunday - Thursday: 9:00 AM - 5:00 PM", "Friday - Saturday: Closed"],
+      "callButton": "Call Us Now",
+      "emailButton": "Email Us"
+    },
+    "locations": {
+      "title": "Our Locations",
+      "description": "Serving customers across Egypt, Africa, and internationally",
+      "egypt": "Egypt",
+      "cairo": "Cairo (Head Office)",
+      "cairoAddress": "81 Joseph Tito Street, El Nozha",
+      "uae": "UAE",
+      "dubai": "Dubai",
+      "international": "International presence",
+      "spain": "Spain",
+      "madrid": "Madrid",
+      "network": "Distribution network across <strong>17 governorates in Egypt</strong> and expanding internationally"
+    },
+    "map": {
+      "title": "Visit Our Head Office",
+      "address": "81 Joseph Tito Street, El Nozha, Cairo, Egypt",
+      "button": "Open in Google Maps"
+    }
   }
 }

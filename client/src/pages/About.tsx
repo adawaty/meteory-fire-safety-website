@@ -3,8 +3,12 @@ import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Award, Factory, Globe, Users, Target, Eye } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
 
 export default function About() {
+  const { t } = useTranslation();
+
   const milestones = [
     { year: "1970s", event: "Company Roots Established" },
     { year: "1980", event: "Became Specialized Distributor/Importer from Italy & Germany" },
@@ -26,114 +30,143 @@ export default function About() {
     },
   ];
 
+  const certifications = [
+    "ISO 9001 Certified",
+    "LPCB Approved",
+    "European Standards",
+    "Egyptian Quality Standards",
+  ];
+
+  const sectionVariants = {
+    hidden: { opacity: 0, y: 50 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: "easeOut" } },
+  };
+
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-20">
+      <motion.section 
+        className="relative bg-gradient-to-br from-secondary to-primary/20 text-white py-20"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.8 }}
+      >
         <div className="container">
-          <Badge className="mb-4 bg-white/20 text-white border-white/30">About Us</Badge>
+          <Badge className="mb-4 bg-white/20 text-white border-white/30">{t('aboutPage.hero.badge')}</Badge>
           <h1 className="text-4xl md:text-5xl font-bold mb-6">
-            Over 45 Years of Fire Safety Excellence
+            {t('aboutPage.hero.title')}
           </h1>
           <p className="text-xl max-w-3xl text-white/90">
-            Leading manufacturer of firefighting products and provider of integrated solutions
-            across Egypt, Africa, and beyond.
+            {t('aboutPage.hero.description')}
           </p>
         </div>
-      </section>
+      </motion.section>
 
       {/* Company Overview */}
-      <section className="py-16 md:py-24">
+      <motion.section 
+        className="py-16 md:py-24"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
         <div className="container">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">Who We Are</h2>
-              <p className="text-lg text-muted-foreground mb-4">
-                Meteory is an Egyptian-based manufacturer of firefighting products and an integrated solutions provider. With roots going back to the 1970s, the company became a specialized distributor and importer of products from Italy and Germany in 1980. By 1986, Meteory built its factory with state-of-the-art assembly lines to manufacture and market fire extinguishers to cover the increasing demand in the Egyptian market.
-              </p>
-              <p className="text-lg text-muted-foreground mb-4">
-                Through continuous improvement, Meteory acquired technology and international experience and launched its flagship laboratory with focus on the stringiest quality measures. This led to Meteory becoming ISO 9001 certified with ongoing efforts to meet and exceed more international quality standards and certificates.
-              </p>
-              <p className="text-lg text-muted-foreground">
-                The company became one of the top 3 in the market. A new goal was set with adding new products and solutions to become a regional integrated firefighting solutions provider. Meteory's lineup now covers FOAM, AEROSOL, WATER SPRAY, SPRINKLER, CO2, FM 200 and all types of fire cabinets.
-              </p>
+              <h2 className="text-3xl md:text-4xl font-bold mb-6">{t('aboutPage.overview.title')}</h2>
+              <p className="text-lg text-muted-foreground mb-4">{t('aboutPage.overview.p1')}</p>
+              <p className="text-lg text-muted-foreground mb-4">{t('aboutPage.overview.p2')}</p>
+              <p className="text-lg text-muted-foreground">{t('aboutPage.overview.p3')}</p>
             </div>
             <div className="grid grid-cols-2 gap-4">
               <Card className="text-center">
                 <CardContent className="pt-6">
                   <Factory className="h-12 w-12 mx-auto mb-3 text-primary" />
                   <div className="text-3xl font-bold text-primary mb-2">45+</div>
-                  <div className="text-sm text-muted-foreground">Years of Experience</div>
+                  <div className="text-sm text-muted-foreground">{t('aboutPage.overview.stat1')}</div>
                 </CardContent>
               </Card>
               <Card className="text-center">
                 <CardContent className="pt-6">
                   <Globe className="h-12 w-12 mx-auto mb-3 text-primary" />
                   <div className="text-3xl font-bold text-primary mb-2">10+</div>
-                  <div className="text-sm text-muted-foreground">Countries Served</div>
+                  <div className="text-sm text-muted-foreground">{t('aboutPage.overview.stat2')}</div>
                 </CardContent>
               </Card>
               <Card className="text-center">
                 <CardContent className="pt-6">
                   <Award className="h-12 w-12 mx-auto mb-3 text-primary" />
                   <div className="text-3xl font-bold text-primary mb-2">8</div>
-                  <div className="text-sm text-muted-foreground">Quality Certificates</div>
+                  <div className="text-sm text-muted-foreground">{t('aboutPage.overview.stat3')}</div>
                 </CardContent>
               </Card>
               <Card className="text-center">
                 <CardContent className="pt-6">
                   <Users className="h-12 w-12 mx-auto mb-3 text-primary" />
                   <div className="text-3xl font-bold text-primary mb-2">75K+</div>
-                  <div className="text-sm text-muted-foreground">Working Hours</div>
+                  <div className="text-sm text-muted-foreground">{t('aboutPage.overview.stat4')}</div>
                 </CardContent>
               </Card>
             </div>
           </div>
         </div>
-      </section>
+      </motion.section>
 
       {/* Mission & Vision */}
-      <section className="py-16 bg-muted">
+      <motion.section 
+        className="py-16 bg-muted"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.3 }}
+      >
         <div className="container">
           <div className="grid md:grid-cols-2 gap-8">
             <Card className="border-none shadow-lg">
               <CardContent className="p-8">
                 <Target className="h-12 w-12 text-primary mb-4" />
-                <h3 className="text-2xl font-bold mb-4">Our Mission</h3>
-                <p className="text-muted-foreground">
-                  "Continuous improvement with total solution convergence for your peace of mind."
-                </p>
+                <h3 className="text-2xl font-bold mb-4">{t('aboutPage.missionVision.missionTitle')}</h3>
+                <p className="text-muted-foreground">{t('aboutPage.missionVision.missionText')}</p>
               </CardContent>
             </Card>
             <Card className="border-none shadow-lg">
               <CardContent className="p-8">
                 <Eye className="h-12 w-12 text-primary mb-4" />
-                <h3 className="text-2xl font-bold mb-4">Our Vision</h3>
-                <p className="text-muted-foreground">
-                  "We work hard every day to make you safe. To create a better and safer tomorrow."
-                </p>
+                <h3 className="text-2xl font-bold mb-4">{t('aboutPage.missionVision.visionTitle')}</h3>
+                <p className="text-muted-foreground">{t('aboutPage.missionVision.visionText')}</p>
               </CardContent>
             </Card>
           </div>
         </div>
-      </section>
+      </motion.section>
 
       {/* Timeline */}
-      <section className="py-16 md:py-24">
+      <motion.section 
+        className="py-16 md:py-24"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Journey</h2>
-            <p className="text-xl text-muted-foreground">
-              Key milestones in our 45+ year history
-            </p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('aboutPage.journey.title')}</h2>
+            <p className="text-xl text-muted-foreground">{t('aboutPage.journey.description')}</p>
           </div>
 
           <div className="max-w-4xl mx-auto">
             <div className="space-y-8">
               {milestones.map((milestone, index) => (
-                <div key={index} className="flex gap-6 items-start">
+                <motion.div 
+                  key={index} 
+                  className="flex gap-6 items-start"
+                  initial={{ opacity: 0, x: -50 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true, amount: 0.5 }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                >
                   <div className="flex-shrink-0 w-24 text-right">
                     <div className="text-2xl font-bold text-primary">{milestone.year}</div>
                   </div>
@@ -148,21 +181,25 @@ export default function About() {
                       <p className="text-lg font-medium">{milestone.event}</p>
                     </CardContent>
                   </Card>
-                </div>
+                </motion.div>
               ))}
             </div>
           </div>
         </div>
-      </section>
+      </motion.section>
 
       {/* Partners */}
-      <section className="py-16 bg-muted">
+      <motion.section 
+        className="py-16 bg-muted"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.3 }}
+      >
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Strategic Partners</h2>
-            <p className="text-xl text-muted-foreground">
-              Collaborating with global leaders in fire safety technology
-            </p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('aboutPage.partners.title')}</h2>
+            <p className="text-xl text-muted-foreground">{t('aboutPage.partners.description')}</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
@@ -182,35 +219,42 @@ export default function About() {
             ))}
           </div>
         </div>
-      </section>
+      </motion.section>
 
       {/* Certifications */}
-      <section className="py-16 md:py-24">
+      <motion.section 
+        className="py-16 md:py-24"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.3 }}
+      >
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Quality & Certifications</h2>
-            <p className="text-xl text-muted-foreground">
-              Meeting and exceeding international standards
-            </p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('aboutPage.certifications.title')}</h2>
+            <p className="text-xl text-muted-foreground">{t('aboutPage.certifications.description')}</p>
           </div>
 
           <div className="grid md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-            {[
-              "ISO 9001 Certified",
-              "LPCB Approved",
-              "European Standards",
-              "Egyptian Quality Standards",
-            ].map((cert, index) => (
-              <Card key={index} className="text-center hover:shadow-lg transition-shadow">
-                <CardContent className="p-6">
-                  <Award className="h-12 w-12 mx-auto mb-3 text-primary" />
-                  <p className="font-medium">{cert}</p>
-                </CardContent>
-              </Card>
+            {certifications.map((cert, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true, amount: 0.5 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <Card className="text-center hover:shadow-lg transition-shadow">
+                  <CardContent className="p-6">
+                    <Award className="h-12 w-12 mx-auto mb-3 text-primary" />
+                    <p className="font-medium">{cert}</p>
+                  </CardContent>
+                </Card>
+              </motion.div>
             ))}
           </div>
         </div>
-      </section>
+      </motion.section>
 
       <Footer />
     </div>

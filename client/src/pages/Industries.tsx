@@ -19,9 +19,12 @@ import {
   CheckCircle,
   ArrowRight
 } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
 
 export default function Industries() {
-  const [selectedIndustry, setSelectedIndustry] = useState<string | null>(null);
+  const { t } = useTranslation();
+  const [selectedIndustry, setSelectedIndustry] = useState<string | null>("healthcare");
 
   const industries = [
     {
@@ -298,21 +301,26 @@ export default function Industries() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-gradient-to-br from-red-600 via-red-700 to-black text-white py-20">
+        <motion.section 
+          className="bg-gradient-to-br from-red-600 via-red-700 to-black text-white py-20"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8 }}
+        >
           <div className="container">
             <div className="max-w-3xl mx-auto text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Industry-Specific Fire Safety Solutions
+                {t('industriesPage.hero.title')}
               </h1>
               <p className="text-xl text-red-100 mb-8">
-                Tailored fire protection systems designed for your industry's unique challenges and regulatory requirements
+                {t('industriesPage.hero.description')}
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <Button size="lg" variant="outline" className="bg-white text-red-600 hover:bg-red-50">
-                  Get Industry Consultation
+                  {t('industriesPage.hero.ctaConsultation')}
                 </Button>
                 <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                  Download Industry Guide
+                  {t('industriesPage.hero.ctaGuide')}
                 </Button>
               </div>
             </div>
@@ -324,10 +332,10 @@ export default function Industries() {
           <div className="container">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Industries We Serve
+                {t('industriesPage.grid.title')}
               </h2>
               <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                Select an industry to learn about specific fire safety challenges and our specialized solutions
+                {t('industriesPage.grid.description')}
               </p>
             </div>
 
@@ -335,40 +343,47 @@ export default function Industries() {
               {industries.map((industry) => {
                 const Icon = industry.icon;
                 return (
-                  <Card 
+                  <motion.div
                     key={industry.id}
-                    className={`cursor-pointer transition-all hover:shadow-xl ${
-                      selectedIndustry === industry.id ? 'ring-2 ring-primary shadow-xl' : ''
-                    }`}
-                    onClick={() => setSelectedIndustry(industry.id)}
+                    initial={{ opacity: 0, y: 50 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.3 }}
+                    transition={{ duration: 0.6 }}
                   >
-                    <CardContent className="p-6">
-                      <div className="flex items-start gap-4 mb-4">
-                        <div className="p-3 bg-red-100 rounded-lg">
-                          <Icon className="w-6 h-6 text-red-600" />
+                    <Card 
+                      className={`cursor-pointer transition-all h-full flex flex-col hover:shadow-xl ${
+                        selectedIndustry === industry.id ? 'ring-2 ring-primary shadow-xl' : ''
+                      }`}
+                      onClick={() => setSelectedIndustry(industry.id)}
+                    >
+                      <CardContent className="p-6 flex flex-col flex-1">
+                        <div className="flex items-start gap-4 mb-4">
+                          <div className="p-3 bg-red-100 rounded-lg">
+                            <Icon className="w-6 h-6 text-red-600" />
+                          </div>
+                          <div className="flex-1">
+                            <h3 className="text-xl font-bold mb-2">{industry.name}</h3>
+                            <p className="text-sm text-muted-foreground">
+                              {industry.description}
+                            </p>
+                          </div>
                         </div>
-                        <div className="flex-1">
-                          <h3 className="text-xl font-bold mb-2">{industry.name}</h3>
-                          <p className="text-sm text-muted-foreground">
-                            {industry.description}
-                          </p>
+                        <div className="aspect-video bg-gradient-to-br from-gray-100 to-white rounded-lg overflow-hidden p-4 flex items-center justify-center mt-auto">
+                          <img 
+                            src={industry.image} 
+                            alt={industry.name}
+                            className="max-w-full max-h-full object-contain"
+                          />
                         </div>
-                      </div>
-                      <div className="aspect-video bg-gradient-to-br from-gray-100 to-white rounded-lg overflow-hidden p-4 flex items-center justify-center">
-                        <img 
-                          src={industry.image} 
-                          alt={industry.name}
-                          className="max-w-full max-h-full object-contain"
-                        />
-                      </div>
-                      <Button 
-                        className="w-full mt-4" 
-                        variant={selectedIndustry === industry.id ? "default" : "outline"}
-                      >
-                        Learn More <ArrowRight className="ml-2 w-4 h-4" />
-                      </Button>
-                    </CardContent>
-                  </Card>
+                        <Button 
+                          className="w-full mt-4" 
+                          variant={selectedIndustry === industry.id ? "default" : "outline"}
+                        >
+                          {t('industriesPage.grid.learnMore')} <ArrowRight className="ml-2 w-4 h-4" />
+                        </Button>
+                      </CardContent>
+                    </Card>
+                  </motion.div>
                 );
               })}
             </div>
@@ -379,10 +394,16 @@ export default function Industries() {
         {selectedIndustryData && (
           <section className="py-20 bg-white">
             <div className="container">
-              <div className="max-w-6xl mx-auto">
+              <motion.div 
+                className="max-w-6xl mx-auto"
+                key={selectedIndustry}
+                initial={{ opacity: 0, y: 50 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8 }}
+              >
                 <div className="text-center mb-12">
                   <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                    {selectedIndustryData.name} Fire Safety Solutions
+                    {t('industriesPage.details.title', { industryName: selectedIndustryData.name })}
                   </h2>
                   <p className="text-xl text-muted-foreground">
                     {selectedIndustryData.description}
@@ -395,7 +416,7 @@ export default function Industries() {
                     <CardContent className="p-8">
                       <h3 className="text-2xl font-bold mb-6 flex items-center gap-2">
                         <Shield className="w-6 h-6 text-red-600" />
-                        Industry Challenges
+                        {t('industriesPage.details.challengesTitle')}
                       </h3>
                       <ul className="space-y-3">
                         {selectedIndustryData.challenges.map((challenge, idx) => (
@@ -413,7 +434,7 @@ export default function Industries() {
                     <CardContent className="p-8">
                       <h3 className="text-2xl font-bold mb-6 flex items-center gap-2">
                         <CheckCircle className="w-6 h-6 text-green-600" />
-                        Our Solutions
+                        {t('industriesPage.details.solutionsTitle')}
                       </h3>
                       <ul className="space-y-3">
                         {selectedIndustryData.solutions.map((solution, idx) => (
@@ -430,7 +451,7 @@ export default function Industries() {
                 {/* Recommended Products */}
                 <div className="mb-12">
                   <h3 className="text-2xl font-bold mb-6 text-center">
-                    Recommended Products for {selectedIndustryData.name}
+                    {t('industriesPage.details.productsTitle', { industryName: selectedIndustryData.name })}
                   </h3>
                   <div className="grid md:grid-cols-3 gap-6">
                     {selectedIndustryData.recommendedProducts.map((product, idx) => (
@@ -446,7 +467,7 @@ export default function Industries() {
                           <h4 className="font-bold text-lg mb-3">{product.name}</h4>
                           <Link href="/products">
                             <Button variant="outline" className="w-full">
-                              View Details
+                              {t('industriesPage.details.productCta')}
                             </Button>
                           </Link>
                         </CardContent>
@@ -459,19 +480,19 @@ export default function Industries() {
                 <Card className="bg-gradient-to-r from-red-600 to-red-700 text-white">
                   <CardContent className="p-12 text-center">
                     <h3 className="text-3xl font-bold mb-4">
-                      Ready to Protect Your {selectedIndustryData.name} Facility?
+                      {t('industriesPage.details.ctaTitle', { industryName: selectedIndustryData.name })}
                     </h3>
                     <p className="text-xl text-red-100 mb-8 max-w-2xl mx-auto">
-                      Get a free consultation with our fire safety experts and receive a customized solution for your facility
+                      {t('industriesPage.details.ctaDescription')}
                     </p>
                     <div className="flex flex-wrap gap-4 justify-center">
                       <Link href="/contact">
                         <Button size="lg" variant="outline" className="bg-white text-red-600 hover:bg-red-50">
-                          Request Free Consultation
+                          {t('industriesPage.details.ctaPrimary')}
                         </Button>
                       </Link>
                       <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                        📞 Call: +20 2 2262 2127
+                        {t('industriesPage.details.ctaSecondary')}
                       </Button>
                     </div>
                   </CardContent>
@@ -486,23 +507,23 @@ export default function Industries() {
           <div className="container">
             <div className="max-w-4xl mx-auto text-center">
               <h2 className="text-3xl md:text-4xl font-bold mb-12">
-                Why Leading Egyptian Companies Choose Meteory
+                {t('industriesPage.whyUs.title')}
               </h2>
               <div className="grid md:grid-cols-3 gap-8">
                 <div>
                   <div className="text-4xl font-bold text-red-600 mb-2">45+</div>
-                  <div className="text-lg font-semibold mb-2">Years Experience</div>
-                  <p className="text-muted-foreground">Serving Egyptian industries since 1979</p>
+                  <div className="text-lg font-semibold mb-2">{t('industriesPage.whyUs.experience')}</div>
+                  <p className="text-muted-foreground">{t('industriesPage.whyUs.experienceSub')}</p>
                 </div>
                 <div>
                   <div className="text-4xl font-bold text-red-600 mb-2">ISO 9001</div>
-                  <div className="text-lg font-semibold mb-2">Certified Quality</div>
-                  <p className="text-muted-foreground">International quality standards</p>
+                  <div className="text-lg font-semibold mb-2">{t('industriesPage.whyUs.quality')}</div>
+                  <p className="text-muted-foreground">{t('industriesPage.whyUs.qualitySub')}</p>
                 </div>
                 <div>
                   <div className="text-4xl font-bold text-red-600 mb-2">1000+</div>
-                  <div className="text-lg font-semibold mb-2">Projects Completed</div>
-                  <p className="text-muted-foreground">Across all major industries</p>
+                  <div className="text-lg font-semibold mb-2">{t('industriesPage.whyUs.projects')}</div>
+                  <p className="text-muted-foreground">{t('industriesPage.whyUs.projectsSub')}</p>
                 </div>
               </div>
             </div>

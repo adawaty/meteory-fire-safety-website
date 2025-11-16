@@ -61,7 +61,7 @@ export default function Header() {
                 {APP_TITLE}
               </span>
               <span className="text-xs text-gray-600 font-medium hidden lg:inline">
-                Fire Safety Solutions
+                {t('header.subtitle')}
               </span>
             </div>
           </Link>
