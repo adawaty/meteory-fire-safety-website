@@ -19,7 +19,7 @@ import {
   Clock,
   Phone,
 } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
 export default function Home() {
@@ -94,7 +94,7 @@ export default function Home() {
   const certificationsData = t('home.hero.certifications', { returnObjects: true });
   const certifications = Array.isArray(certificationsData) ? certificationsData : [];
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -104,7 +104,7 @@ export default function Home() {
     },
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { y: 20, opacity: 0 },
     visible: {
       y: 0,
@@ -313,7 +313,7 @@ export default function Home() {
                       </div>
                       <h3 className="font-bold text-lg mb-2">{category.name}</h3>
                       <Badge variant="outline" className="text-primary">
-                        {t('home.productCategories.productsCount', { count: category.count })}
+                        {t('home.productCategories.productsCount', { num: category.count })}
                       </Badge>
                     </CardContent>
                   </Card>

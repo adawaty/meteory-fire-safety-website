@@ -20,7 +20,7 @@ import {
   ArrowRight
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 export default function Industries() {
   const { t } = useTranslation();
@@ -325,7 +325,7 @@ export default function Industries() {
               </div>
             </div>
           </div>
-        </section>
+        </motion.section>
 
         {/* Industries Grid */}
         <section className="py-20 bg-gray-50">
@@ -497,7 +497,7 @@ export default function Industries() {
                     </div>
                   </CardContent>
                 </Card>
-              </div>
+              </motion.div>
             </div>
           </section>
         )}

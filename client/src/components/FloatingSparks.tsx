@@ -1,9 +1,9 @@
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 const FloatingSparks = () => {
   const sparks = Array.from({ length: 25 });
 
-  const sparkVariants = {
+  const sparkVariants: Variants = {
     initial: {
       opacity: 0,
       scale: 0,
