@@ -303,6 +303,11 @@
     "facility": {
       "title": "Nuestra Planta de Fabricación",
       "description": "Líneas de ensamblaje de última generación y un laboratorio insignia centrado en las más estrictas medidas de calidad."
+    },
+    "resources": {
+      "title": "Descargar el Perfil de Nuestra Empresa",
+      "description": "Obtenga una visión general completa de nuestra historia, capacidades y productos.",
+      "button": "Descargar PDF"
     }
   },
   "contactPage": {

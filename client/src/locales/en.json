@@ -303,6 +303,11 @@
     "facility": {
       "title": "Our Manufacturing Facility",
       "description": "State-of-the-art assembly lines and a flagship laboratory focused on the strictest quality measures."
+    },
+    "resources": {
+      "title": "Download Our Company Profile",
+      "description": "Get a comprehensive overview of our history, capabilities, and products.",
+      "button": "Download PDF"
     }
   },
   "contactPage": {

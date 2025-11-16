@@ -303,6 +303,11 @@
     "facility": {
       "title": "Il Nostro Stabilimento di Produzione",
       "description": "Linee di assemblaggio all'avanguardia e un laboratorio di punta focalizzato sulle più rigorose misure di qualità."
+    },
+    "resources": {
+      "title": "Scarica il Profilo della Nostra Azienda",
+      "description": "Ottieni una panoramica completa della nostra storia, delle nostre capacità e dei nostri prodotti.",
+      "button": "Scarica PDF"
     }
   },
   "contactPage": {
