@@ -106,6 +106,131 @@
       "features": "Características Clave",
       "ctaQuote": "Solicitar Cotización",
       "ctaSpecs": "Descargar Especificaciones"
+    },
+    "categories": {
+      "portable": {
+        "name": "Extintores Portátiles",
+        "description": "Extintores de incendios portátiles para una respuesta inmediata a incendios pequeños. Disponibles en varios tipos y capacidades para diferentes clases de fuego.",
+        "products": [
+          {
+            "name": "Extintores de Polvo Químico Seco",
+            "description": "Extintores de polvo químico seco multiusos adecuados para fuegos de Clase A, B y C. Ideales para almacenes, edificios residenciales y vehículos.",
+            "features": [
+              "Tecnología de presión almacenada",
+              "Cilindro resistente a la corrosión",
+              "Manómetro de fácil lectura",
+              "Soporte de pared incluido",
+              "5 años de garantía"
+            ]
+          },
+          {
+            "name": "Extintores de CO2",
+            "description": "Extintores de CO2 de agente limpio eficaces para fuegos eléctricos y líquidos inflamables. No deja residuos.",
+            "features": [
+              "Agente no conductor",
+              "Adecuado para equipos eléctricos",
+              "Sin residuos después de la descarga",
+              "Cilindro de acero de alta presión",
+              "Aprobado por LPCB"
+            ]
+          },
+          {
+            "name": "Extintores de Espuma (AFFF)",
+            "description": "Extintores de Espuma Formadora de Película Acuosa para líquidos inflamables y materiales combustibles.",
+            "features": [
+              "Tecnología de formación de película",
+              "Previene la reignición",
+              "Fórmula respetuosa con el medio ambiente",
+              "Adecuado para fuegos de Clase A y B",
+              "Agente biodegradable"
+            ]
+          }
+        ]
+      },
+      "wheeled": {
+        "name": "Extintores con Ruedas",
+        "description": "Extintores de incendios móviles de servicio pesado sobre carros para protección contra incendios a gran escala en instalaciones industriales.",
+        "products": [
+          {
+            "name": "Unidades de Polvo Químico Seco con Ruedas",
+            "description": "Extintores de polvo químico seco móviles de alta capacidad para aplicaciones industriales y comerciales.",
+            "features": [
+              "Construcción de acero de servicio pesado",
+              "Ruedas todo terreno",
+              "Manguera de descarga extendida",
+              "Alta capacidad para grandes áreas",
+              "Componentes de grado industrial"
+            ]
+          },
+          {
+            "name": "Unidades de CO2 con Ruedas",
+            "description": "Extintores de CO2 móviles para grandes instalaciones eléctricas y salas de servidores.",
+            "features": [
+              "Almacenamiento de CO2 de gran capacidad",
+              "Diseño de carro móvil",
+              "Agente no conductor",
+              "Adecuado para grandes incendios eléctricos",
+              "Construcción de grado profesional"
+            ]
+          }
+        ]
+      },
+      "cabinets": {
+        "name": "Gabinetes de Incendios y Carretes de Manguera",
+        "description": "Gabinetes de incendios y sistemas de carretes de manguera profesionales con la marca Meteory y acabado de primera calidad.",
+        "products": [
+          {
+            "name": "Gabinetes de Incendios de una Puerta",
+            "description": "Gabinetes de incendios de una puerta de primera calidad para montaje en pared con acabado profesional.",
+            "features": [
+              "Construcción de acero con recubrimiento en polvo",
+              "Manijas cromadas",
+              "Diseño estético",
+              "Acabado resistente a la intemperie",
+              "Completo con herrajes de montaje"
+            ]
+          },
+          {
+            "name": "Gabinetes de Incendios de Doble Puerta",
+            "description": "Gabinetes de incendios de doble puerta para extintores más grandes y sistemas de carretes de manguera.",
+            "features": [
+              "Acceso de doble puerta",
+              "Almacenamiento de gran capacidad",
+              "Apariencia profesional",
+              "Construcción duradera",
+              "Múltiples configuraciones disponibles"
+            ]
+          }
+        ]
+      },
+      "automatic": {
+        "name": "Supresión Automática de Incendios",
+        "description": "Sistemas automáticos de detección y supresión de incendios para áreas desatendidas e instalaciones críticas.",
+        "products": [
+          {
+            "name": "Sistemas Automáticos de Polvo Químico Seco",
+            "description": "Sistemas automáticos de detección y supresión de incendios que utilizan polvo químico seco para áreas desatendidas.",
+            "features": [
+              "Activación automática",
+              "Tecnología de detección de calor",
+              "Protección 24/7",
+              "No requiere energía",
+              "Adecuado para salas de servidores"
+            ]
+          },
+          {
+            "name": "Sistemas Automáticos de CO2",
+            "description": "Sistemas de supresión automática de agente limpio para equipos eléctricos y sensibles.",
+            "features": [
+              "Tecnología de agente limpio",
+              "Sin residuos después de la descarga",
+              "Detección automática",
+              "Adecuado para incendios eléctricos",
+              "Respetuoso con el medio ambiente"
+            ]
+          }
+        ]
+      }
     }
   },
   "industriesPage": {

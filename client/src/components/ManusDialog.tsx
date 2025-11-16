@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/button";
-import { APP_LOGO, APP_TITLE } from "@/const";
+import { LOGO_EN, APP_TITLE } from "@/const";
 import {
   Dialog,
   DialogContent,
@@ -21,7 +21,7 @@ interface ManusDialogProps {
 
 export function ManusDialog({
   title = APP_TITLE,
-  logo = APP_LOGO,
+  logo = LOGO_EN,
   open = false,
   onLogin,
   onOpenChange,

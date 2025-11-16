@@ -106,6 +106,131 @@
       "features": "Key Features",
       "ctaQuote": "Request Quote",
       "ctaSpecs": "Download Specs"
+    },
+    "categories": {
+      "portable": {
+        "name": "Portable Fire Extinguishers",
+        "description": "Hand-held fire extinguishers for immediate response to small fires. Available in various types and capacities for different fire classes.",
+        "products": [
+          {
+            "name": "Dry Powder Fire Extinguishers",
+            "description": "Multi-purpose dry powder extinguishers suitable for Class A, B, and C fires. Ideal for warehouses, residential buildings, and vehicles.",
+            "features": [
+              "Stored pressure technology",
+              "Corrosion-resistant cylinder",
+              "Easy-to-read pressure gauge",
+              "Wall bracket included",
+              "5-year warranty"
+            ]
+          },
+          {
+            "name": "CO2 Fire Extinguishers",
+            "description": "Clean agent CO2 extinguishers effective for electrical fires and flammable liquids. Leaves no residue.",
+            "features": [
+              "Non-conductive agent",
+              "Suitable for electrical equipment",
+              "No residue after discharge",
+              "High-pressure steel cylinder",
+              "LPCB approved"
+            ]
+          },
+          {
+            "name": "Foam Fire Extinguishers (AFFF)",
+            "description": "Aqueous Film Forming Foam extinguishers for flammable liquids and combustible materials.",
+            "features": [
+              "Film-forming technology",
+              "Prevents re-ignition",
+              "Environmentally friendly formula",
+              "Suitable for Class A & B fires",
+              "Biodegradable agent"
+            ]
+          }
+        ]
+      },
+      "wheeled": {
+        "name": "Wheeled Fire Extinguishers",
+        "description": "Heavy-duty mobile fire extinguishers on trolleys for large-scale fire protection in industrial facilities.",
+        "products": [
+          {
+            "name": "Wheeled Dry Powder Units",
+            "description": "High-capacity mobile dry powder extinguishers for industrial and commercial applications.",
+            "features": [
+              "Heavy-duty steel construction",
+              "All-terrain wheels",
+              "Extended discharge hose",
+              "High capacity for large areas",
+              "Industrial grade components"
+            ]
+          },
+          {
+            "name": "Wheeled CO2 Units",
+            "description": "Mobile CO2 extinguishers for large electrical installations and server rooms.",
+            "features": [
+              "Large capacity CO2 storage",
+              "Mobile trolley design",
+              "Non-conductive agent",
+              "Suitable for large electrical fires",
+              "Professional grade construction"
+            ]
+          }
+        ]
+      },
+      "cabinets": {
+        "name": "Fire Cabinets & Hose Reels",
+        "description": "Professional fire cabinets and hose reel systems with Meteory branding and premium finish.",
+        "products": [
+          {
+            "name": "Single Door Fire Cabinets",
+            "description": "Premium single-door fire cabinets for wall mounting with professional finish.",
+            "features": [
+              "Powder-coated steel construction",
+              "Chrome-plated handles",
+              "Aesthetic design",
+              "Weather-resistant finish",
+              "Complete with mounting hardware"
+            ]
+          },
+          {
+            "name": "Double Door Fire Cabinets",
+            "description": "Double-door fire cabinets for larger extinguishers and hose reel systems.",
+            "features": [
+              "Double door access",
+              "Large capacity storage",
+              "Professional appearance",
+              "Durable construction",
+              "Multiple configurations available"
+            ]
+          }
+        ]
+      },
+      "automatic": {
+        "name": "Automatic Fire Suppression",
+        "description": "Automatic fire detection and suppression systems for unmanned areas and critical facilities.",
+        "products": [
+          {
+            "name": "Automatic Dry Powder Systems",
+            "description": "Automatic fire detection and suppression systems using dry powder for unmanned areas.",
+            "features": [
+              "Automatic activation",
+              "Heat detection technology",
+              "24/7 protection",
+              "No power required",
+              "Suitable for server rooms"
+            ]
+          },
+          {
+            "name": "Automatic CO2 Systems",
+            "description": "Clean agent automatic suppression systems for electrical and sensitive equipment.",
+            "features": [
+              "Clean agent technology",
+              "No residue after discharge",
+              "Automatic detection",
+              "Suitable for electrical fires",
+              "Environmentally friendly"
+            ]
+          }
+        ]
+      }
     }
   },
   "industriesPage": {

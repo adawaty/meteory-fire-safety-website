@@ -106,6 +106,131 @@
       "features": "Caratteristiche Principali",
       "ctaQuote": "Richiedi Preventivo",
       "ctaSpecs": "Scarica Specifiche"
+    },
+    "categories": {
+      "portable": {
+        "name": "Estintori Portatili",
+        "description": "Estintori portatili per una risposta immediata a piccoli incendi. Disponibili in vari tipi e capacità per diverse classi di fuoco.",
+        "products": [
+          {
+            "name": "Estintori a Polvere Secca",
+            "description": "Estintori a polvere secca multiuso adatti per fuochi di Classe A, B e C. Ideali per magazzini, edifici residenziali e veicoli.",
+            "features": [
+              "Tecnologia a pressione permanente",
+              "Cilindro resistente alla corrosione",
+              "Manometro di facile lettura",
+              "Supporto a muro incluso",
+              "5 anni di garanzia"
+            ]
+          },
+          {
+            "name": "Estintori a CO2",
+            "description": "Estintori a CO2 con agente pulito, efficaci per incendi di apparecchiature elettriche e liquidi infiammabili. Non lascia residui.",
+            "features": [
+              "Agente non conduttore",
+              "Adatto per apparecchiature elettriche",
+              "Nessun residuo dopo l'uso",
+              "Cilindro in acciaio ad alta pressione",
+              "Approvato LPCB"
+            ]
+          },
+          {
+            "name": "Estintori a Schiuma (AFFF)",
+            "description": "Estintori a Schiuma Formante Film Acquoso per liquidi infiammabili e materiali combustibili.",
+            "features": [
+              "Tecnologia filmante",
+              "Previene la riaccensione",
+              "Formula ecologica",
+              "Adatto per fuochi di Classe A e B",
+              "Agente biodegradabile"
+            ]
+          }
+        ]
+      },
+      "wheeled": {
+        "name": "Estintori Carrellati",
+        "description": "Estintori mobili per uso intensivo su carrelli per la protezione antincendio su larga scala in impianti industriali.",
+        "products": [
+          {
+            "name": "Unità Carrellate a Polvere Secca",
+            "description": "Estintori a polvere secca mobili ad alta capacità per applicazioni industriali e commerciali.",
+            "features": [
+              "Costruzione in acciaio per uso intensivo",
+              "Ruote per tutti i terreni",
+              "Tubo di scarico esteso",
+              "Alta capacità per grandi aree",
+              "Componenti di grado industriale"
+            ]
+          },
+          {
+            "name": "Unità Carrellate a CO2",
+            "description": "Estintori a CO2 mobili per grandi installazioni elettriche e sale server.",
+            "features": [
+              "Stoccaggio di CO2 ad alta capacità",
+              "Design a carrello mobile",
+              "Agente non conduttore",
+              "Adatto per grandi incendi elettrici",
+              "Costruzione di livello professionale"
+            ]
+          }
+        ]
+      },
+      "cabinets": {
+        "name": "Armadi Antincendio e Naspi",
+        "description": "Armadi antincendio e sistemi di naspi professionali con marchio Meteory e finiture di pregio.",
+        "products": [
+          {
+            "name": "Armadi Antincendio a Porta Singola",
+            "description": "Armadi antincendio a porta singola di alta qualità per montaggio a parete con finiture professionali.",
+            "features": [
+              "Costruzione in acciaio verniciato a polvere",
+              "Maniglie cromate",
+              "Design estetico",
+              "Finitura resistente alle intemperie",
+              "Completo di hardware di montaggio"
+            ]
+          },
+          {
+            "name": "Armadi Antincendio a Doppia Porta",
+            "description": "Armadi antincendio a doppia porta per estintori più grandi e sistemi di naspi.",
+            "features": [
+              "Accesso a doppia porta",
+              "Stoccaggio di grande capacità",
+              "Aspetto professionale",
+              "Costruzione durevole",
+              "Configurazioni multiple disponibili"
+            ]
+          }
+        ]
+      },
+      "automatic": {
+        "name": "Sistemi di Estinzione Automatica",
+        "description": "Sistemi automatici di rilevamento ed estinzione incendi per aree non presidiate e strutture critiche.",
+        "products": [
+          {
+            "name": "Sistemi Automatici a Polvere Secca",
+            "description": "Sistemi automatici di rilevamento ed estinzione incendi che utilizzano polvere secca per aree non presidiate.",
+            "features": [
+              "Attivazione automatica",
+              "Tecnologia di rilevamento del calore",
+              "Protezione 24/7",
+              "Nessuna alimentazione richiesta",
+              "Adatto per sale server"
+            ]
+          },
+          {
+            "name": "Sistemi Automatici a CO2",
+            "description": "Sistemi di estinzione automatica ad agente pulito per apparecchiature elettriche e sensibili.",
+            "features": [
+              "Tecnologia ad agente pulito",
+              "Nessun residuo dopo l'uso",
+              "Rilevamento automatico",
+              "Adatto per incendi elettrici",
+              "Ecologico"
+            ]
+          }
+        ]
+      }
     }
   },
   "industriesPage": {

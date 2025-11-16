@@ -2,13 +2,15 @@ import { useState } from "react";
 import { Link } from "wouter";
 import { Menu, X, Phone, Mail, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { APP_LOGO, APP_TITLE } from "@/const";
+import { LOGO_AR, LOGO_EN, APP_TITLE } from "@/const";
 import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+
+  const logoSrc = i18n.language === 'ar' ? LOGO_AR : LOGO_EN;
 
   const navigation = [
     { name: t('header.nav.home'), href: "/" },
@@ -55,7 +57,7 @@ export default function Header() {
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 hover:opacity-90 transition-opacity">
-            <img src={APP_LOGO} alt={APP_TITLE} className="h-12 w-auto" />
+            <img src={logoSrc} alt={APP_TITLE} className="h-12 w-auto" />
             <div className="flex flex-col">
               <span className="font-bold text-2xl text-gray-900 leading-tight hidden sm:inline">
                 {APP_TITLE}

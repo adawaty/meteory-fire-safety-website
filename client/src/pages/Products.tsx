@@ -1,6 +1,5 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -10,223 +9,80 @@ import ProductGallery from "@/components/ProductGallery";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 
+interface Product {
+  name: string;
+  description: string;
+  capacities: string;
+  standard: string;
+  certification: string;
+  fireClass: string;
+  images: string[];
+  features: string[];
+}
+
+interface ProductCategory {
+  id: string;
+  heroImage: string;
+  name: string;
+  description: string;
+  products: Product[];
+}
+
 export default function Products() {
   const { t } = useTranslation();
 
-  const productCategories = [
-    {
+  const staticData = {
+    portable: {
       id: "portable",
-      name: "Portable Fire Extinguishers",
-      description: "Hand-held fire extinguishers for immediate response to small fires. Available in various types and capacities for different fire classes.",
       heroImage: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png",
       products: [
-        {
-          name: "Dry Powder Fire Extinguishers",
-          description: "Multi-purpose dry powder extinguishers suitable for Class A, B, and C fires. Ideal for warehouses, residential buildings, and vehicles.",
-          capacities: "1, 2, 3, 6, 9, 12 KG",
-          standard: "Egyptian Standard Specifications No: 8442/2021",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "ABC",
-          images: [
-            "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png",
-            "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-1.png",
-            "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-2.png",
-            "/images/products/DryPowderExternalCartridge/Dry Powder External Cartrige.png",
-          ],
-          features: [
-            "Stored pressure technology",
-            "Corrosion-resistant cylinder",
-            "Easy-to-read pressure gauge",
-            "Wall bracket included",
-            "5-year warranty",
-          ],
-        },
-        {
-          name: "CO2 Fire Extinguishers",
-          description: "Clean agent CO2 extinguishers effective for electrical fires and flammable liquids. Leaves no residue.",
-          capacities: "2, 3, 6, 10 KG",
-          standard: "Egyptian Standard Specifications No. 734/2015 & No. 2007/6115",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "BC",
-          images: [
-            "/images/products/Co2/Co2 -1.png",
-            "/images/products/Co2/Co2 -2.png",
-          ],
-          features: [
-            "Non-conductive agent",
-            "Suitable for electrical equipment",
-            "No residue after discharge",
-            "High-pressure steel cylinder",
-            "LPCB approved",
-          ],
-        },
-        {
-          name: "Foam Fire Extinguishers (AFFF)",
-          description: "Aqueous Film Forming Foam extinguishers for flammable liquids and combustible materials.",
-          capacities: "9, 30, 50, 75, 100 Liters",
-          standard: "Egyptian Standard Specifications No. 4105/2007 & No. 1686/2007",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "AB",
-          images: [
-            "/images/products/Foam/Foam.png",
-            "/images/products/Foam/Foam-1.png",
-          ],
-          features: [
-            "Film-forming technology",
-            "Prevents re-ignition",
-            "Environmentally friendly formula",
-            "Suitable for Class A & B fires",
-            "Biodegradable agent",
-          ],
-        },
-      ],
+        { capacities: "1, 2, 3, 6, 9, 12 KG", standard: "Egyptian Standard Specifications No: 8442/2021", certification: "ISO 9001:2015 Certified", fireClass: "ABC", images: ["/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png", "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-1.png", "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-2.png", "/images/products/DryPowderExternalCartridge/Dry Powder External Cartrige.png"] },
+        { capacities: "2, 3, 6, 10 KG", standard: "Egyptian Standard Specifications No. 734/2015 & No. 2007/6115", certification: "ISO 9001:2015 Certified", fireClass: "BC", images: ["/images/products/Co2/Co2 -1.png", "/images/products/Co2/Co2 -2.png"] },
+        { capacities: "9, 30, 50, 75, 100 Liters", standard: "Egyptian Standard Specifications No. 4105/2007 & No. 1686/2007", certification: "ISO 9001:2015 Certified", fireClass: "AB", images: ["/images/products/Foam/Foam.png", "/images/products/Foam/Foam-1.png"] }
+      ]
     },
-    {
+    wheeled: {
       id: "wheeled",
-      name: "Wheeled Fire Extinguishers",
-      description: "Heavy-duty mobile fire extinguishers on trolleys for large-scale fire protection in industrial facilities.",
       heroImage: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png",
       products: [
-        {
-          name: "Wheeled Dry Powder Units",
-          description: "High-capacity mobile dry powder extinguishers for industrial and commercial applications.",
-          capacities: "25, 30, 50, 75, 100 KG",
-          standard: "Egyptian Standard Specifications No: 1494/2007",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "ABC",
-          images: [
-            "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png",
-            "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge-1.png",
-          ],
-          features: [
-            "Heavy-duty steel construction",
-            "All-terrain wheels",
-            "Extended discharge hose",
-            "High capacity for large areas",
-            "Industrial grade components",
-          ],
-        },
-        {
-          name: "Wheeled CO2 Units",
-          description: "Mobile CO2 extinguishers for large electrical installations and server rooms.",
-          capacities: "20, 30, 50 KG",
-          standard: "Egyptian Standard Specifications",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "BC",
-          images: [
-            "/images/products/Co2/Co2.png",
-          ],
-          features: [
-            "Large capacity CO2 storage",
-            "Mobile trolley design",
-            "Non-conductive agent",
-            "Suitable for large electrical fires",
-            "Professional grade construction",
-          ],
-        },
-      ],
+        { capacities: "25, 30, 50, 75, 100 KG", standard: "Egyptian Standard Specifications No: 1494/2007", certification: "ISO 9001:2015 Certified", fireClass: "ABC", images: ["/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png", "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge-1.png"] },
+        { capacities: "20, 30, 50 KG", standard: "Egyptian Standard Specifications", certification: "ISO 9001:2015 Certified", fireClass: "BC", images: ["/images/products/Co2/Co2.png"] }
+      ]
     },
-    {
+    cabinets: {
       id: "cabinets",
-      name: "Fire Cabinets & Hose Reels",
-      description: "Professional fire cabinets and hose reel systems with Meteory branding and premium finish.",
       heroImage: "/images/products/Cabinets/Meteory Double Fire Cabinet.png",
       products: [
-        {
-          name: "Single Door Fire Cabinets",
-          description: "Premium single-door fire cabinets for wall mounting with professional finish.",
-          capacities: "Various sizes for 6-12 KG extinguishers",
-          standard: "Egyptian and International Standards",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "All Classes",
-          images: [
-            "/images/products/Cabinets/Meteory Single Fire Cabinet.png",
-            "/images/products/Cabinets/Meteory Single Fire Cabinet Open.png",
-            "/images/products/Cabinets/Meteory Stainless Steel Single Fire Cabinet.png",
-            "/images/products/Cabinets/Meteory Stainless Steel Single Fire Cabinet Open.png",
-          ],
-          features: [
-            "Powder-coated steel construction",
-            "Chrome-plated handles",
-            "Aesthetic design",
-            "Weather-resistant finish",
-            "Complete with mounting hardware",
-          ],
-        },
-        {
-          name: "Double Door Fire Cabinets",
-          description: "Double-door fire cabinets for larger extinguishers and hose reel systems.",
-          capacities: "Various sizes for 25-100 KG units",
-          standard: "Egyptian and International Standards",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "All Classes",
-          images: [
-            "/images/products/Cabinets/Meteory Double Fire Cabinet.png",
-            "/images/products/Cabinets/Meteory Double Fire Cabinet Open.png",
-            "/images/products/Cabinets/Meteory Stainless Steel Double Fire Cabinet.png",
-            "/images/products/Cabinets/Meteory Horizontal Fire Cabinet.png",
-          ],
-          features: [
-            "Double door access",
-            "Large capacity storage",
-            "Professional appearance",
-            "Durable construction",
-            "Multiple configurations available",
-          ],
-        },
-      ],
+        { capacities: "Various sizes for 6-12 KG extinguishers", standard: "Egyptian and International Standards", certification: "ISO 9001:2015 Certified", fireClass: "All Classes", images: ["/images/products/Cabinets/Meteory Single Fire Cabinet.png", "/images/products/Cabinets/Meteory Single Fire Cabinet Open.png", "/images/products/Cabinets/Meteory Stainless Steel Single Fire Cabinet.png", "/images/products/Cabinets/Meteory Stainless Steel Single Fire Cabinet Open.png"] },
+        { capacities: "Various sizes for 25-100 KG units", standard: "Egyptian and International Standards", certification: "ISO 9001:2015 Certified", fireClass: "All Classes", images: ["/images/products/Cabinets/Meteory Double Fire Cabinet.png", "/images/products/Cabinets/Meteory Double Fire Cabinet Open.png", "/images/products/Cabinets/Meteory Stainless Steel Double Fire Cabinet.png", "/images/products/Cabinets/Meteory Horizontal Fire Cabinet.png"] }
+      ]
     },
-    {
+    automatic: {
       id: "automatic",
-      name: "Automatic Fire Suppression",
-      description: "Automatic fire detection and suppression systems for unmanned areas and critical facilities.",
       heroImage: "/images/products/DryPowderAutomatic/Dry Powder  Automatic.png",
       products: [
-        {
-          name: "Automatic Dry Powder Systems",
-          description: "Automatic fire detection and suppression systems using dry powder for unmanned areas.",
-          capacities: "6, 9, 12 KG",
-          standard: "Egyptian Standard Specification No 5680/2013",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "ABC",
-          images: [
-            "/images/products/DryPowderAutomatic/Dry Powder  Automatic.png",
-            "/images/products/DryPowderFireSense/Dry Powder Fire Sense.png",
-            "/images/products/DryPowderFireSense/Dry Powder Fire Sense-1.png",
-            "/images/products/DryPowderFireSense/Dry Powder Fire Sense-2.png",
-          ],
-          features: [
-            "Automatic activation",
-            "Heat detection technology",
-            "24/7 protection",
-            "No power required",
-            "Suitable for server rooms",
-          ],
-        },
-        {
-          name: "Automatic CO2 Systems",
-          description: "Clean agent automatic suppression systems for electrical and sensitive equipment.",
-          capacities: "6, 9, 12 KG",
-          standard: "International Standards",
-          certification: "ISO 9001:2015 Certified",
-          fireClass: "BC",
-          images: [
-            "/images/products/Co2FireSense/Co2 Fire Sense.png",
-            "/images/products/Co2FireSense/Co2 Fire Sense -1.png",
-            "/images/products/Co2FireSense/Co2 Fire Sense -2.png",
-            "/images/products/Co2FireSense/Co2 Fire Sense -3.png",
-          ],
-          features: [
-            "Clean agent technology",
-            "No residue after discharge",
-            "Automatic detection",
-            "Suitable for electrical fires",
-            "Environmentally friendly",
-          ],
-        },
-      ],
-    },
-  ];
+        { capacities: "6, 9, 12 KG", standard: "Egyptian Standard Specification No 5680/2013", certification: "ISO 9001:2015 Certified", fireClass: "ABC", images: ["/images/products/DryPowderAutomatic/Dry Powder  Automatic.png", "/images/products/DryPowderFireSense/Dry Powder Fire Sense.png", "/images/products/DryPowderFireSense/Dry Powder Fire Sense-1.png", "/images/products/DryPowderFireSense/Dry Powder Fire Sense-2.png"] },
+        { capacities: "6, 9, 12 KG", standard: "International Standards", certification: "ISO 9001:2015 Certified", fireClass: "BC", images: ["/images/products/Co2FireSense/Co2 Fire Sense.png", "/images/products/Co2FireSense/Co2 Fire Sense -1.png", "/images/products/Co2FireSense/Co2 Fire Sense -2.png", "/images/products/Co2FireSense/Co2 Fire Sense -3.png"] }
+      ]
+    }
+  };
+
+  const translatedCategories = t('productsPage.categories', { returnObjects: true }) as any;
+
+  const productCategories: ProductCategory[] = Object.keys(staticData).map(key => {
+    const staticCategory = staticData[key as keyof typeof staticData];
+    const translatedCategory = translatedCategories[key];
+    
+    return {
+      ...staticCategory,
+      name: translatedCategory.name,
+      description: translatedCategory.description,
+      products: staticCategory.products.map((prod, index) => ({
+        ...prod,
+        ...translatedCategory.products[index]
+      }))
+    };
+  });
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -464,7 +320,7 @@ export default function Products() {
             </motion.div>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-primary font-bold text-lg px-12 py-7">
-                <a href="tel:+20224180101">
+                <a href="tel:+20222622127">
                   <Phone className="mr-2 h-5 w-5" />
                   {t('home.cta.ctaSecondary')}
                 </a>
