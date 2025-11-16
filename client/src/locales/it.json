@@ -59,7 +59,39 @@
       "badge": "I Nostri Prodotti",
       "title": "Attrezzature Antincendio di Classe Mondiale",
       "description": "Prodotti certificati ISO 9001 realizzati secondo gli standard egiziani e internazionali",
-      "cta": "Vedi Tutti i Prodotti"
+      "cta": "Vedi Tutti i Prodotti",
+      "products": {
+        "dryPowderExtinguisher": {
+          "name": "Estintore a Polvere Secca",
+          "description": "Protezione antincendio multiuso per fuochi di Classe A, B e C",
+          "features": ["Tecnologia a pressione permanente", "Cilindro resistente alla corrosione", "5 anni di garanzia"]
+        },
+        "co2Extinguisher": {
+          "name": "Estintore a CO2",
+          "description": "Protezione ad agente pulito per apparecchiature elettriche e sensibili",
+          "features": ["Agente non conduttore", "Nessun residuo dopo l'uso", "Approvato LPCB"]
+        },
+        "foamExtinguisher": {
+          "name": "Estintore a Schiuma",
+          "description": "Estinzione efficace per incendi di liquidi infiammabili",
+          "features": ["Tecnologia filmante", "Previene la riaccensione", "Agente biodegradabile"]
+        },
+        "wheeledUnit": {
+          "name": "Unità Carrellata",
+          "description": "Soluzioni mobili antincendio ad alta capacità",
+          "features": ["Costruzione per impieghi gravosi", "Ruote per tutti i terreni", "Grado industriale"]
+        },
+        "fireCabinet": {
+          "name": "Armadio Antincendio",
+          "description": "Sistemi professionali di stoccaggio e protezione",
+          "features": ["Acciaio verniciato a polvere", "Maniglie cromate", "Finitura resistente alle intemperie"]
+        },
+        "automaticSystem": {
+          "name": "Sistema Automatico",
+          "description": "Tecnologia avanzata di estinzione automatica degli incendi",
+          "features": ["Attivazione automatica", "Rilevamento del calore", "Protezione 24/7"]
+        }
+      }
     },
     "productCategories": {
       "portable": "Estintori Portatili",

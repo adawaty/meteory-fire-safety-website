@@ -34,46 +34,34 @@ export default function Home() {
 
   const showcaseProducts = [
     { 
-      name: "Dry Powder Extinguisher", 
+      key: "dryPowderExtinguisher",
       image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png",
-      category: t('home.productCategories.portable'),
-      description: "Multi-purpose fire protection for Class A, B, and C fires",
-      features: ["Stored pressure technology", "Corrosion-resistant cylinder", "5-year warranty"]
+      category: t('home.productCategories.portable')
     },
     { 
-      name: "CO2 Extinguisher", 
+      key: "co2Extinguisher",
       image: "/images/products/Co2/Co2 -1.png",
-      category: t('home.productCategories.portable'),
-      description: "Clean agent protection for electrical and sensitive equipment",
-      features: ["Non-conductive agent", "No residue after discharge", "LPCB approved"]
+      category: t('home.productCategories.portable')
     },
     { 
-      name: "Foam Extinguisher", 
+      key: "foamExtinguisher",
       image: "/images/products/Foam/Foam.png",
-      category: t('home.productCategories.portable'),
-      description: "Effective suppression for flammable liquid fires",
-      features: ["Film-forming technology", "Prevents re-ignition", "Biodegradable agent"]
+      category: t('home.productCategories.portable')
     },
     { 
-      name: "Wheeled Unit", 
+      key: "wheeledUnit",
       image: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png",
-      category: t('home.productCategories.wheeled'),
-      description: "High-capacity mobile firefighting solutions",
-      features: ["Heavy-duty construction", "All-terrain wheels", "Industrial grade"]
+      category: t('home.productCategories.wheeled')
     },
     { 
-      name: "Fire Cabinet", 
+      key: "fireCabinet",
       image: "/images/products/Cabinets/Meteory Single Fire Cabinet.png",
-      category: t('home.productCategories.cabinets'),
-      description: "Professional storage and protection systems",
-      features: ["Powder-coated steel", "Chrome-plated handles", "Weather-resistant finish"]
+      category: t('home.productCategories.cabinets')
     },
     { 
-      name: "Automatic System", 
+      key: "automaticSystem",
       image: "/images/products/DryPowderAutomatic/Dry Powder  Automatic.png",
-      category: t('home.productCategories.automatic'),
-      description: "Advanced automatic fire suppression technology",
-      features: ["Automatic activation", "Heat detection", "24/7 protection"]
+      category: t('home.productCategories.automatic')
     },
   ];
 
@@ -270,16 +258,16 @@ export default function Home() {
           >
             {showcaseProducts.map((product) => (
               <motion.div
-                key={product.name}
+                key={product.key}
                 variants={itemVariants}
                 whileHover={{ y: -5 }}
               >
                 <ProductCard
-                  name={product.name}
-                  description={product.description}
+                  name={t(`home.productShowcase.products.${product.key}.name`)}
+                  description={t(`home.productShowcase.products.${product.key}.description`)}
                   image={product.image}
                   category={product.category}
-                  features={product.features}
+                  features={t(`home.productShowcase.products.${product.key}.features`, { returnObjects: true }) as string[]}
                   variant="featured"
                 />
               </motion.div>
@@ -484,7 +472,7 @@ export default function Home() {
             </motion.div>
           </motion.div>
         </div>
-      </section>
+      </motion.section>
 
       <Footer />
     </div>

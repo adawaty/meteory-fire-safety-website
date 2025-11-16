@@ -59,7 +59,39 @@
       "badge": "Nuestros Productos",
       "title": "Equipos de Seguridad Contra Incendios de Clase Mundial",
       "description": "Productos certificados ISO 9001 fabricados según las normas egipcias e internacionales",
-      "cta": "Ver Todos los Productos"
+      "cta": "Ver Todos los Productos",
+      "products": {
+        "dryPowderExtinguisher": {
+          "name": "Extintor de Polvo Químico Seco",
+          "description": "Protección contra incendios multiusos para fuegos de Clase A, B y C",
+          "features": ["Tecnología de presión almacenada", "Cilindro resistente a la corrosión", "5 años de garantía"]
+        },
+        "co2Extinguisher": {
+          "name": "Extintor de CO2",
+          "description": "Protección de agente limpio para equipos eléctricos y sensibles",
+          "features": ["Agente no conductor", "Sin residuos después de la descarga", "Aprobado por LPCB"]
+        },
+        "foamExtinguisher": {
+          "name": "Extintor de Espuma",
+          "description": "Supresión eficaz para incendios de líquidos inflamables",
+          "features": ["Tecnología de formación de película", "Previene la reignición", "Agente biodegradable"]
+        },
+        "wheeledUnit": {
+          "name": "Unidad con Ruedas",
+          "description": "Soluciones móviles de extinción de incendios de alta capacidad",
+          "features": ["Construcción de alta resistencia", "Ruedas todo terreno", "Grado industrial"]
+        },
+        "fireCabinet": {
+          "name": "Gabinete de Incendios",
+          "description": "Sistemas profesionales de almacenamiento y protección",
+          "features": ["Acero con recubrimiento en polvo", "Manijas cromadas", "Acabado resistente a la intemperie"]
+        },
+        "automaticSystem": {
+          "name": "Sistema Automático",
+          "description": "Tecnología avanzada de supresión automática de incendios",
+          "features": ["Activación automática", "Detección de calor", "Protección 24/7"]
+        }
+      }
     },
     "productCategories": {
       "portable": "Extintores Portátiles",

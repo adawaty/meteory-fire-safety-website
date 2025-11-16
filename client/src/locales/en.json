@@ -59,7 +59,39 @@
       "badge": "Our Products",
       "title": "World-Class Fire Safety Equipment",
       "description": "ISO 9001 certified products manufactured to Egyptian and international standards",
-      "cta": "View All Products"
+      "cta": "View All Products",
+      "products": {
+        "dryPowderExtinguisher": {
+          "name": "Dry Powder Extinguisher",
+          "description": "Multi-purpose fire protection for Class A, B, and C fires",
+          "features": ["Stored pressure technology", "Corrosion-resistant cylinder", "5-year warranty"]
+        },
+        "co2Extinguisher": {
+          "name": "CO2 Extinguisher",
+          "description": "Clean agent protection for electrical and sensitive equipment",
+          "features": ["Non-conductive agent", "No residue after discharge", "LPCB approved"]
+        },
+        "foamExtinguisher": {
+          "name": "Foam Extinguisher",
+          "description": "Effective suppression for flammable liquid fires",
+          "features": ["Film-forming technology", "Prevents re-ignition", "Biodegradable agent"]
+        },
+        "wheeledUnit": {
+          "name": "Wheeled Unit",
+          "description": "High-capacity mobile firefighting solutions",
+          "features": ["Heavy-duty construction", "All-terrain wheels", "Industrial grade"]
+        },
+        "fireCabinet": {
+          "name": "Fire Cabinet",
+          "description": "Professional storage and protection systems",
+          "features": ["Powder-coated steel", "Chrome-plated handles", "Weather-resistant finish"]
+        },
+        "automaticSystem": {
+          "name": "Automatic System",
+          "description": "Advanced automatic fire suppression technology",
+          "features": ["Automatic activation", "Heat detection", "24/7 protection"]
+        }
+      }
     },
     "productCategories": {
       "portable": "Portable Extinguishers",
