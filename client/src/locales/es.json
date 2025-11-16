@@ -83,7 +83,7 @@
       "title": "¿Listo para Proteger su Negocio?",
       "description": "Obtenga una consulta y cotización gratuitas de los principales expertos en seguridad contra incendios de Egipto",
       "ctaPrimary": "Obtener Cotización Gratis",
-      "ctaSecondary": "Llamar: +20 2 24180101"
+      "ctaSecondary": "Llamar: +20 2 2262 2127"
     }
   },
   "productsPage": {
@@ -174,6 +174,10 @@
     "certifications": {
       "title": "Calidad y Certificaciones",
       "description": "Cumpliendo y superando los estándares internacionales"
+    },
+    "facility": {
+      "title": "Nuestra Planta de Fabricación",
+      "description": "Líneas de ensamblaje de última generación y un laboratorio insignia centrado en las más estrictas medidas de calidad."
     }
   },
   "contactPage": {

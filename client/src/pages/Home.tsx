@@ -163,7 +163,7 @@ export default function Home() {
                 </motion.div>
                 <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                   <Button asChild size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-secondary font-bold text-lg px-10 py-7">
-                    <a href="tel:+20224180101">
+                    <a href="tel:+20222622127">
                       <Phone className="mr-2 h-5 w-5" />
                       {t('home.hero.ctaSecondary')}
                     </a>
@@ -476,7 +476,7 @@ export default function Home() {
             </motion.div>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Button asChild variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-primary font-bold text-lg px-12 py-7">
-                <a href="tel:+20224180101">
+                <a href="tel:+20222622127">
                   <Phone className="mr-2 h-5 w-5" />
                   {t('home.cta.ctaSecondary')}
                 </a>

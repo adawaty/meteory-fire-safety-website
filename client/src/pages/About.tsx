@@ -37,6 +37,15 @@ export default function About() {
     "Egyptian Quality Standards",
   ];
 
+  const facilityImages = [
+    "/images/company/1.png",
+    "/images/company/2.jpg",
+    "/images/company/3.jpg",
+    "/images/company/4.jpg",
+    "/images/company/5.jpg",
+    "/images/company/6.jpg",
+  ];
+
   const sectionVariants: Variants = {
     hidden: { opacity: 0, y: 50 },
     visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: "easeOut" } },
@@ -142,9 +151,40 @@ export default function About() {
         </div>
       </motion.section>
 
+      {/* Facility Section */}
+      <motion.section
+        className="py-16 md:py-24"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
+        <div className="container">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('aboutPage.facility.title')}</h2>
+            <p className="text-xl text-muted-foreground max-w-3xl mx-auto">{t('aboutPage.facility.description')}</p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+            {facilityImages.map((img, index) => (
+              <motion.div
+                key={index}
+                className="overflow-hidden rounded-lg shadow-lg"
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true, amount: 0.5 }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                whileHover={{ scale: 1.05, zIndex: 10 }}
+              >
+                <img src={img} alt={`Meteory Facility ${index + 1}`} className="w-full h-full object-cover aspect-video" />
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </motion.section>
+
       {/* Timeline */}
       <motion.section 
-        className="py-16 md:py-24"
+        className="py-16 md:py-24 bg-muted"
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"
@@ -190,7 +230,7 @@ export default function About() {
 
       {/* Partners */}
       <motion.section 
-        className="py-16 bg-muted"
+        className="py-16"
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"
@@ -223,7 +263,7 @@ export default function About() {
 
       {/* Certifications */}
       <motion.section 
-        className="py-16 md:py-24"
+        className="py-16 md:py-24 bg-muted"
         variants={sectionVariants}
         initial="hidden"
         whileInView="visible"

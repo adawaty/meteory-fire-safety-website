@@ -54,8 +54,8 @@ export default function Contact() {
     {
       icon: Phone,
       title: t('contactPage.info.phone'),
-      details: ["+20 2 22905050"],
-      link: "tel:+20222905050",
+      details: ["+20 2 2262 2127"],
+      link: "tel:+20222622127",
     },
     {
       icon: Mail,
@@ -261,7 +261,7 @@ export default function Contact() {
               {/* Quick Contact Buttons */}
               <div className="mt-8 space-y-4">
                 <Button asChild size="lg" className="w-full">
-                  <a href="tel:+20222905050">
+                  <a href="tel:+20222622127">
                     <Phone className="mr-2 h-5 w-5" />
                     {t('contactPage.info.callButton')}
                   </a>
