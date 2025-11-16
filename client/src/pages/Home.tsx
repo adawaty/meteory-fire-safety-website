@@ -31,42 +31,42 @@ export default function Home() {
   const showcaseProducts = [
     { 
       name: "Dry Powder Extinguisher", 
-      image: "/images/showcase/106651.png",
+      image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png",
       category: "Portable Extinguishers",
       description: "Multi-purpose fire protection for Class A, B, and C fires",
       features: ["Stored pressure technology", "Corrosion-resistant cylinder", "5-year warranty"]
     },
     { 
       name: "CO2 Extinguisher", 
-      image: "/images/showcase/106662.png",
+      image: "/images/products/Co2/Co2 -1.png",
       category: "Portable Extinguishers",
       description: "Clean agent protection for electrical and sensitive equipment",
       features: ["Non-conductive agent", "No residue after discharge", "LPCB approved"]
     },
     { 
       name: "Foam Extinguisher", 
-      image: "/images/showcase/106688.png",
+      image: "/images/products/Foam/Foam.png",
       category: "Portable Extinguishers",
       description: "Effective suppression for flammable liquid fires",
       features: ["Film-forming technology", "Prevents re-ignition", "Biodegradable agent"]
     },
     { 
       name: "Wheeled Unit", 
-      image: "/images/showcase/106687.png",
+      image: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png",
       category: "Wheeled Units",
       description: "High-capacity mobile firefighting solutions",
       features: ["Heavy-duty construction", "All-terrain wheels", "Industrial grade"]
     },
     { 
       name: "Fire Cabinet", 
-      image: "/images/showcase/106671.png",
+      image: "/images/products/Cabinets/Meteory Single Fire Cabinet.png",
       category: "Fire Cabinets",
       description: "Professional storage and protection systems",
       features: ["Powder-coated steel", "Chrome-plated handles", "Weather-resistant finish"]
     },
     { 
       name: "Automatic System", 
-      image: "/images/showcase/106681.png",
+      image: "/images/products/DryPowderAutomatic/Dry Powder  Automatic.png",
       category: "Automatic Systems",
       description: "Advanced automatic fire suppression technology",
       features: ["Automatic activation", "Heat detection", "24/7 protection"]
@@ -101,7 +101,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-secondary via-secondary/95 to-primary/20 text-white overflow-hidden min-h-[90vh] flex items-center">
         {/* Hero Background */}
-        <div className="absolute inset-0 bg-[url('/images/showcase/106688.png')] bg-cover bg-center opacity-10"></div>
+        <div className="absolute inset-0 bg-[url('/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png')] bg-cover bg-center opacity-10"></div>
         {/* Strong dark overlay */}
         <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-black/70 to-black/80"></div>
         
@@ -193,7 +193,7 @@ export default function Home() {
               >
                 <div className="absolute inset-0 bg-primary/20 rounded-3xl blur-3xl"></div>
                 <motion.img
-                  src="/images/showcase/106688.png"
+                  src="/images/products/Foam/Foam.png"
                   alt="Meteory Fire Extinguisher"
                   className="relative w-full h-auto drop-shadow-2xl"
                   whileHover={{ scale: 1.05, rotate: 2 }}
@@ -303,10 +303,10 @@ export default function Home() {
           >
             <div className="grid md:grid-cols-4 gap-6 mb-12">
               {[
-                { name: "Portable Extinguishers", icon: "/images/showcase/106651.png", count: "15+" },
-                { name: "Wheeled Units", icon: "/images/showcase/106687.png", count: "8+" },
-                { name: "Fire Cabinets", icon: "/images/showcase/106671.png", count: "12+" },
-                { name: "Automatic Systems", icon: "/images/showcase/106681.png", count: "10+" }
+                { name: "Portable Extinguishers", icon: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png", count: "15+" },
+                { name: "Wheeled Units", icon: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png", count: "8+" },
+                { name: "Fire Cabinets", icon: "/images/products/Cabinets/Meteory Single Fire Cabinet.png", count: "12+" },
+                { name: "Automatic Systems", icon: "/images/products/DryPowderAutomatic/Dry Powder  Automatic.png", count: "10+" }
               ].map((category, index) => (
                 <motion.div
                   key={category.name}

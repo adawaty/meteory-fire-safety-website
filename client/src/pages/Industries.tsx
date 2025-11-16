@@ -29,7 +29,7 @@ export default function Industries() {
       name: "Healthcare Facilities",
       icon: Building2,
       description: "Comprehensive fire safety solutions for hospitals, clinics, and medical centers ensuring patient safety and regulatory compliance.",
-      image: "/images/showcase/106651.png",
+      image: "/images/products/Cabinets/Meteory Single Fire Cabinet.png",
       challenges: [
         "24/7 operation with vulnerable patients",
         "Oxygen-rich environments",
@@ -43,9 +43,9 @@ export default function Industries() {
         "Emergency evacuation systems"
       ],
       recommendedProducts: [
-        { name: "CO2 Fire Extinguishers", image: "/images/showcase/106662.png" },
-        { name: "Automatic Systems", image: "/images/showcase/106681.png" },
-        { name: "Fire Cabinets", image: "/images/showcase/106672.png" }
+        { name: "CO2 Fire Extinguishers", image: "/images/products/Co2/Co2 -1.png" },
+        { name: "Automatic Systems", image: "/images/products/DryPowderAutomatic/Dry Powder  Automatic.png" },
+        { name: "Fire Cabinets", image: "/images/products/Cabinets/Meteory Single Fire Cabinet.png" }
       ]
     },
     {
@@ -53,7 +53,7 @@ export default function Industries() {
       name: "Aviation & Airports",
       icon: Plane,
       description: "Specialized fire protection for airports, hangars, and aviation facilities meeting international aviation safety standards.",
-      image: "/images/showcase/106687.png",
+      image: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png",
       challenges: [
         "Fuel storage and handling areas",
         "Large open spaces (hangars)",
@@ -67,9 +67,9 @@ export default function Industries() {
         "Automatic detection and suppression"
       ],
       recommendedProducts: [
-        { name: "Wheeled Foam Units", image: "/images/showcase/106687.png" },
-        { name: "Foam Extinguishers", image: "/images/showcase/106688.png" },
-        { name: "Dry Powder Units", image: "/images/showcase/106652.png" }
+        { name: "Wheeled Foam Units", image: "/images/products/Foam/Foam-1.png" },
+        { name: "Foam Extinguishers", image: "/images/products/Foam/Foam.png" },
+        { name: "Dry Powder Units", image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png" }
       ]
     },
     {
@@ -77,7 +77,7 @@ export default function Industries() {
       name: "Hospitality & Hotels",
       icon: Hotel,
       description: "Elegant fire safety solutions for hotels, resorts, and restaurants that blend safety with aesthetic design.",
-      image: "/images/showcase/106671.png",
+      image: "/images/products/Cabinets/Meteory Stainless Steel Single Fire Cabinet.png",
       challenges: [
         "Guest safety and evacuation",
         "Kitchen fire risks",
@@ -91,9 +91,9 @@ export default function Industries() {
         "Emergency lighting and signage"
       ],
       recommendedProducts: [
-        { name: "Designer Fire Cabinets", image: "/images/showcase/106671.png" },
-        { name: "Portable Extinguishers", image: "/images/showcase/106653.png" },
-        { name: "Automatic Systems", image: "/images/showcase/106667.png" }
+        { name: "Designer Fire Cabinets", image: "/images/products/Cabinets/Meteory Stainless Steel Single Fire Cabinet.png" },
+        { name: "Portable Extinguishers", image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-2.png" },
+        { name: "Automatic Systems", image: "/images/products/Co2FireSense/Co2 Fire Sense.png" }
       ]
     },
     {
@@ -101,7 +101,7 @@ export default function Industries() {
       name: "Power Generation",
       icon: Zap,
       description: "Heavy-duty fire protection for power plants, substations, and energy facilities with high-risk electrical equipment.",
-      image: "/images/showcase/106664.png",
+      image: "/images/products/Co2/Co2.png",
       challenges: [
         "High-voltage electrical equipment",
         "Transformer fire risks",
@@ -115,9 +115,9 @@ export default function Industries() {
         "Non-conductive fire protection"
       ],
       recommendedProducts: [
-        { name: "CO2 Extinguishers", image: "/images/showcase/106664.png" },
-        { name: "Wheeled Units", image: "/images/showcase/106685.png" },
-        { name: "Automatic Systems", image: "/images/showcase/106681.png" }
+        { name: "CO2 Extinguishers", image: "/images/products/Co2/Co2 -1.png" },
+        { name: "Wheeled Units", image: "/images/products/Co2/Co2.png" },
+        { name: "Automatic Systems", image: "/images/products/Co2FireSense/Co2 Fire Sense.png" }
       ]
     },
     {
@@ -125,7 +125,7 @@ export default function Industries() {
       name: "Oil & Gas",
       icon: Droplet,
       description: "Specialized fire safety systems for refineries, petrochemical plants, and oil storage facilities.",
-      image: "/images/showcase/106680.png",
+      image: "/images/products/Foam/Foam-1.png",
       challenges: [
         "Flammable liquid storage",
         "Explosive atmospheres",
@@ -139,9 +139,9 @@ export default function Industries() {
         "Emergency response equipment"
       ],
       recommendedProducts: [
-        { name: "Foam Extinguishers", image: "/images/showcase/106680.png" },
-        { name: "Wheeled Foam Units", image: "/images/showcase/106687.png" },
-        { name: "Large Capacity Units", image: "/images/showcase/106684.png" }
+        { name: "Foam Extinguishers", image: "/images/products/Foam/Foam.png" },
+        { name: "Wheeled Foam Units", image: "/images/products/Foam/Foam-1.png" },
+        { name: "Large Capacity Units", image: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png" }
       ]
     },
     {
@@ -149,7 +149,7 @@ export default function Industries() {
       name: "Construction Sites",
       icon: HardHat,
       description: "Portable and durable fire safety equipment for construction sites and temporary facilities.",
-      image: "/images/showcase/106657.png",
+      image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png",
       challenges: [
         "Temporary structures",
         "Welding and hot work",
@@ -163,9 +163,9 @@ export default function Industries() {
         "Temporary fire cabinets"
       ],
       recommendedProducts: [
-        { name: "Portable Extinguishers", image: "/images/showcase/106657.png" },
-        { name: "Wheeled Units", image: "/images/showcase/106676.png" },
-        { name: "Fire Cabinets", image: "/images/showcase/106669.png" }
+        { name: "Portable Extinguishers", image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png" },
+        { name: "Wheeled Units", image: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge.png" },
+        { name: "Fire Cabinets", image: "/images/products/Cabinets/Meteory Single Fire Cabinet.png" }
       ]
     },
     {
@@ -173,7 +173,7 @@ export default function Industries() {
       name: "Telecom & Data Centers",
       icon: Wifi,
       description: "Clean agent fire suppression for data centers, server rooms, and telecommunications facilities.",
-      image: "/images/showcase/106665.png",
+      image: "/images/products/Co2FireSense/Co2 Fire Sense.png",
       challenges: [
         "Sensitive electronic equipment",
         "24/7 uptime requirements",
@@ -187,9 +187,9 @@ export default function Industries() {
         "Early warning systems"
       ],
       recommendedProducts: [
-        { name: "CO2 Extinguishers", image: "/images/showcase/106665.png" },
-        { name: "Automatic Systems", image: "/images/showcase/106667.png" },
-        { name: "Clean Agent Units", image: "/images/showcase/106666.png" }
+        { name: "CO2 Extinguishers", image: "/images/products/Co2/Co2 -1.png" },
+        { name: "Automatic Systems", image: "/images/products/Co2FireSense/Co2 Fire Sense.png" },
+        { name: "Clean Agent Units", image: "/images/products/Co2/Co2 -2.png" }
       ]
     },
     {
@@ -197,7 +197,7 @@ export default function Industries() {
       name: "Cultural & Historical",
       icon: Landmark,
       description: "Specialized fire protection for museums, libraries, and heritage sites preserving irreplaceable artifacts.",
-      image: "/images/showcase/106678.png",
+      image: "/images/products/Cabinets/Meteory Horizontal Fire Cabinet.png",
       challenges: [
         "Irreplaceable artifacts",
         "Historic building constraints",
@@ -211,9 +211,9 @@ export default function Industries() {
         "Discreet fire cabinets"
       ],
       recommendedProducts: [
-        { name: "Foam Extinguishers", image: "/images/showcase/106678.png" },
-        { name: "CO2 Extinguishers", image: "/images/showcase/106662.png" },
-        { name: "Designer Cabinets", image: "/images/showcase/106671.png" }
+        { name: "Foam Extinguishers", image: "/images/products/Foam/Foam.png" },
+        { name: "CO2 Extinguishers", image: "/images/products/Co2/Co2 -1.png" },
+        { name: "Designer Cabinets", image: "/images/products/Cabinets/Meteory Stainless Steel Single Fire Cabinet.png" }
       ]
     },
     {
@@ -221,7 +221,7 @@ export default function Industries() {
       name: "Education Facilities",
       icon: GraduationCap,
       description: "Comprehensive fire safety for schools, universities, and training centers protecting students and staff.",
-      image: "/images/showcase/106654.png",
+      image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-1.png",
       challenges: [
         "High occupancy levels",
         "Young children present",
@@ -235,9 +235,9 @@ export default function Industries() {
         "Evacuation alarm systems"
       ],
       recommendedProducts: [
-        { name: "Portable Extinguishers", image: "/images/showcase/106654.png" },
-        { name: "Fire Cabinets", image: "/images/showcase/106672.png" },
-        { name: "CO2 for Labs", image: "/images/showcase/106664.png" }
+        { name: "Portable Extinguishers", image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-1.png" },
+        { name: "Fire Cabinets", image: "/images/products/Cabinets/Meteory Single Fire Cabinet.png" },
+        { name: "CO2 for Labs", image: "/images/products/Co2/Co2 -1.png" }
       ]
     },
     {
@@ -245,7 +245,7 @@ export default function Industries() {
       name: "Transportation",
       icon: Bus,
       description: "Fire safety solutions for metro stations, bus terminals, and transportation infrastructure.",
-      image: "/images/showcase/106675.png",
+      image: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge-1.png",
       challenges: [
         "High passenger volumes",
         "Underground facilities",
@@ -259,9 +259,9 @@ export default function Industries() {
         "Fire cabinets at stations"
       ],
       recommendedProducts: [
-        { name: "Wheeled Units", image: "/images/showcase/106675.png" },
-        { name: "Fire Cabinets", image: "/images/showcase/106669.png" },
-        { name: "Portable Units", image: "/images/showcase/106655.png" }
+        { name: "Wheeled Units", image: "/images/products/DryPowderTrolley/Dry Powder Trolley External Cartidge-1.png" },
+        { name: "Fire Cabinets", image: "/images/products/Cabinets/Meteory Double Fire Cabinet.png" },
+        { name: "Portable Units", image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure.png" }
       ]
     },
     {
@@ -269,7 +269,7 @@ export default function Industries() {
       name: "Government Buildings",
       icon: Shield,
       description: "High-security fire protection for government facilities, ministries, and public administration buildings.",
-      image: "/images/showcase/106656.png",
+      image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-2.png",
       challenges: [
         "High-security requirements",
         "Critical document protection",
@@ -283,9 +283,9 @@ export default function Industries() {
         "Emergency evacuation systems"
       ],
       recommendedProducts: [
-        { name: "Portable Extinguishers", image: "/images/showcase/106656.png" },
-        { name: "Automatic Systems", image: "/images/showcase/106681.png" },
-        { name: "Fire Cabinets", image: "/images/showcase/106672.png" }
+        { name: "Portable Extinguishers", image: "/images/products/DryPowderStoredPressure/Dry Powder Stored Pressure-2.png" },
+        { name: "Automatic Systems", image: "/images/products/DryPowderAutomatic/Dry Powder  Automatic.png" },
+        { name: "Fire Cabinets", image: "/images/products/Cabinets/Meteory Double Fire Cabinet.png" }
       ]
     }
   ];
