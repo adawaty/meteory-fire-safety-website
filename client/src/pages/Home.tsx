@@ -472,7 +472,7 @@ export default function Home() {
             </motion.div>
           </motion.div>
         </div>
-      </motion.section>
+      </section>
 
       <Footer />
     </div>
