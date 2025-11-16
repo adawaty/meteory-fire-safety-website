@@ -15,7 +15,7 @@ export default function Products() {
       id: "portable",
       name: "Portable Fire Extinguishers",
       description: "Hand-held fire extinguishers for immediate response to small fires. Available in various types and capacities for different fire classes.",
-      heroImage: "/images/showcase/106651.png",
+      heroImage: "/images/company/1.jpg",
       products: [
         {
           name: "Dry Powder Fire Extinguishers",
@@ -25,10 +25,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "ABC",
           images: [
-            "/images/showcase/106651.png",
-            "/images/showcase/106652.png",
-            "/images/showcase/106653.png",
-            "/images/showcase/106654.png",
+            "/images/company/1.jpg",
+            "/images/company/2.jpg",
+            "/images/company/3.jpg",
+            "/images/company/4.jpg",
           ],
           features: [
             "Stored pressure technology",
@@ -46,10 +46,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "BC",
           images: [
-            "/images/showcase/106662.png",
-            "/images/showcase/106664.png",
-            "/images/showcase/106665.png",
-            "/images/showcase/106666.png",
+            "/images/company/5.jpg",
+            "/images/company/6.jpg",
+            "/images/company/7.jpg",
+            "/images/company/8.jpg",
           ],
           features: [
             "Non-conductive agent",
@@ -67,10 +67,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "AB",
           images: [
-            "/images/showcase/106688.png",
-            "/images/showcase/106680.png",
-            "/images/showcase/106678.png",
-            "/images/showcase/106677.png",
+            "/images/company/9.jpg",
+            "/images/company/10.jpg",
+            "/images/company/11.jpg",
+            "/images/company/12.jpg",
           ],
           features: [
             "Film-forming technology",
@@ -86,7 +86,7 @@ export default function Products() {
       id: "wheeled",
       name: "Wheeled Fire Extinguishers",
       description: "Heavy-duty mobile fire extinguishers on trolleys for large-scale fire protection in industrial facilities.",
-      heroImage: "/images/showcase/106687.png",
+      heroImage: "/images/company/13.jpg",
       products: [
         {
           name: "Wheeled Dry Powder Units",
@@ -96,10 +96,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "ABC",
           images: [
-            "/images/showcase/106687.png",
-            "/images/showcase/106685.png",
-            "/images/showcase/106684.png",
-            "/images/showcase/106676.png",
+            "/images/company/13.jpg",
+            "/images/company/14.jpg",
+            "/images/company/15.jpg",
+            "/images/company/16.png",
           ],
           features: [
             "Heavy-duty steel construction",
@@ -117,10 +117,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "BC",
           images: [
-            "/images/showcase/106683.png",
-            "/images/showcase/106682.png",
-            "/images/showcase/106681.png",
-            "/images/showcase/106679.png",
+            "/images/company/17.jpg",
+            "/images/company/18.jpg",
+            "/images/company/19.jpg",
+            "/images/company/20.jpg",
           ],
           features: [
             "Large capacity CO2 storage",
@@ -136,7 +136,7 @@ export default function Products() {
       id: "cabinets",
       name: "Fire Cabinets & Hose Reels",
       description: "Professional fire cabinets and hose reel systems with Meteory branding and premium finish.",
-      heroImage: "/images/showcase/106671.png",
+      heroImage: "/images/company/21.jpg",
       products: [
         {
           name: "Single Door Fire Cabinets",
@@ -146,10 +146,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "All Classes",
           images: [
-            "/images/showcase/106671.png",
-            "/images/showcase/106672.png",
-            "/images/showcase/106669.png",
-            "/images/showcase/106670.png",
+            "/images/company/21.jpg",
+            "/images/company/22.png",
+            "/images/company/23.jpg",
+            "/images/company/24.png",
           ],
           features: [
             "Powder-coated steel construction",
@@ -167,10 +167,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "All Classes",
           images: [
-            "/images/showcase/106673.png",
-            "/images/showcase/106674.png",
-            "/images/showcase/106675.png",
-            "/images/showcase/106676.png",
+            "/images/company/25.jpg",
+            "/images/company/26.jpg",
+            "/images/company/27.png",
+            "/images/company/28.jpg",
           ],
           features: [
             "Double door access",
@@ -186,7 +186,7 @@ export default function Products() {
       id: "automatic",
       name: "Automatic Fire Suppression",
       description: "Automatic fire detection and suppression systems for unmanned areas and critical facilities.",
-      heroImage: "/images/showcase/106681.png",
+      heroImage: "/images/company/29.jpg",
       products: [
         {
           name: "Automatic Dry Powder Systems",
@@ -196,10 +196,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "ABC",
           images: [
-            "/images/showcase/106681.png",
-            "/images/showcase/106667.png",
-            "/images/showcase/106666.png",
-            "/images/showcase/106665.png",
+            "/images/company/29.jpg",
+            "/images/company/30.jpg",
+            "/images/meteory-suppression-system.jpg",
+            "/images/meteory-suppression-pipes.jpeg",
           ],
           features: [
             "Automatic activation",
@@ -217,10 +217,10 @@ export default function Products() {
           certification: "ISO 9001:2015 Certified",
           fireClass: "BC",
           images: [
-            "/images/showcase/106679.png",
-            "/images/showcase/106678.png",
-            "/images/showcase/106677.png",
-            "/images/showcase/106680.png",
+            "/images/meteory-suppression-system.jpg",
+            "/images/meteory-suppression-pipes.jpeg",
+            "/images/meteory-full-product-line.jpeg",
+            "/images/meteory-full-product-line.webp",
           ],
           features: [
             "Clean agent technology",
